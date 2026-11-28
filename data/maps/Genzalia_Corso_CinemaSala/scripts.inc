@@ -32,12 +32,12 @@ Genzalia_Corso_CinemaSala_EventScript_RejectUnscheduledEntry::
 	end
 
 Genzalia_Corso_CinemaSala_Movement_ToSeat:
-	walk_north
-	walk_north
-	walk_east
-	walk_east
-	walk_east
-	face_east
+	walk_up
+	walk_up
+	walk_right
+	walk_right
+	walk_right
+	face_right
 	step_end
 
 Genzalia_Corso_CinemaSala_Text_Thanks:
