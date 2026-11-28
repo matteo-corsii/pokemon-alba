@@ -461,14 +461,21 @@ struct SpeciesInfo /*0xC4*/
     u8 frontPicSizeFemale; // The dimensions of this drawn pixel area.
     u8 backPicSizeFemale; // The dimensions of this drawn pixel area.
 #endif //P_GENDER_DIFFERENCES
-    u8 iconPalIndex:3;
+    u8 iconPalIndex:4;
 #if P_GENDER_DIFFERENCES
-    u8 iconPalIndexFemale:3;
+    u8 iconPalIndexFemale:4;
 #else
-    u8 paddingF:3;
+    u8 paddingF:2;
 #endif //P_GENDER_DIFFERENCES
+#if !P_GENDER_DIFFERENCES
     u8 pokemonJumpType:2; // According to the clerk, the Pokémon allowed in Pokémon Jump are all <= 28 inches/71 cm, and do not only swim, burrow, or fly.
     u8 enemyMonElevation; // This determines how much higher above the usual position the enemy Pokémon is during battle. Species that float or fly have nonzero values.
+#endif // !P_GENDER_DIFFERENCES
+#if P_GENDER_DIFFERENCES
+    u8 pokemonJumpType:2;
+    u8 enemyMonElevation:6;
+    u8 paddingElevation:2;
+#endif // P_GENDER_DIFFERENCES
     // Flags
     u32 isRestrictedLegendary:1;
     u32 isSubLegendary:1;
