@@ -2,7 +2,7 @@
   "id": "MAP_GENZALIA_CORSO_CONDOMINIO1F",
   "name": "Genzalia_Corso_Condominio1F",
   "layout": "LAYOUT_GENZALIA_CORSO_CONDOMINIO1F",
-  "music": "MUS_LILYCOVE_CITY",
+  "music": "MUS_LILYCOVE",
   "region_map_section": "MAPSEC_GENZALIA",
   "requires_flash": false,
   "weather": "WEATHER_NONE",

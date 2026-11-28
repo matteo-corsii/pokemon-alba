@@ -2,7 +2,7 @@
     "id":  "MAP_GENZALIA_CORSO_POKEMON_CENTER",
     "name":  "Genzalia_Corso_PokemonCenter",
     "layout":  "LAYOUT_GENZALIA_CORSO_POKEMON_CENTER",
-    "music":  "MUS_POKEMON_CENTER",
+    "music":  "MUS_POKE_CENTER",
     "region_map_section":  "MAPSEC_GENZALIA",
     "requires_flash":  false,
     "weather":  "WEATHER_NONE",

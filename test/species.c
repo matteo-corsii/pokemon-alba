@@ -1760,7 +1760,7 @@ TEST("Ausonia early falcon fauna teachables Egg Moves graphics and auxiliary pla
         EXPECT_EQ((u32)info->cryId, (u32)placeholder->cryId);
         EXPECT_EQ(info->frontAnimId, placeholder->frontAnimId);
         EXPECT_EQ(info->backAnimId, placeholder->backAnimId);
-        EXPECT_EQ(info->enemyMonElevation, placeholder->enemyMonElevation);
+        EXPECT_EQ((u32)info->enemyMonElevation, (u32)placeholder->enemyMonElevation);
         EXPECT_EQ(info->enemyShadowXOffset, placeholder->enemyShadowXOffset);
         EXPECT_EQ(info->enemyShadowYOffset, placeholder->enemyShadowYOffset);
         EXPECT_EQ((u32)info->enemyShadowSize, (u32)placeholder->enemyShadowSize);
@@ -1805,7 +1805,7 @@ TEST("Ausonia early magpie fauna graphics retain only approved auxiliary placeho
         EXPECT(info->frontAnimFrames != placeholder->frontAnimFrames);
         EXPECT_EQ(info->frontAnimId, placeholder->frontAnimId);
         EXPECT_EQ(info->backAnimId, placeholder->backAnimId);
-        EXPECT_EQ(info->enemyMonElevation, placeholder->enemyMonElevation);
+        EXPECT_EQ((u32)info->enemyMonElevation, (u32)placeholder->enemyMonElevation);
         EXPECT_EQ(info->enemyShadowXOffset, placeholder->enemyShadowXOffset);
         EXPECT_EQ(info->enemyShadowYOffset, placeholder->enemyShadowYOffset);
         EXPECT_EQ((u32)info->enemyShadowSize, (u32)placeholder->enemyShadowSize);

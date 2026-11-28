@@ -2,7 +2,7 @@
   "id": "MAP_GENZALIA_CORSO_CASA1",
   "name": "Genzalia_Corso_Casa1",
   "layout": "LAYOUT_GENZALIA_CORSO_CASA1",
-  "music": "MUS_LITTLEROOT_TOWN",
+  "music": "MUS_LITTLEROOT",
   "region_map_section": "MAPSEC_GENZALIA",
   "requires_flash": false,
   "weather": "WEATHER_NONE",
