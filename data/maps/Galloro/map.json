@@ -372,6 +372,27 @@
       "elevation": 3,
       "dest_map": "MAP_LARICIA",
       "dest_warp_id": "12"
+    },
+    {
+      "x": 47,
+      "y": 26,
+      "elevation": 3,
+      "dest_map": "MAP_GENZALIA_CORSO",
+      "dest_warp_id": "11"
+    },
+    {
+      "x": 47,
+      "y": 27,
+      "elevation": 3,
+      "dest_map": "MAP_GENZALIA_CORSO",
+      "dest_warp_id": "12"
+    },
+    {
+      "x": 47,
+      "y": 28,
+      "elevation": 3,
+      "dest_map": "MAP_GENZALIA_CORSO",
+      "dest_warp_id": "13"
     }
   ],
   "coord_events": [],

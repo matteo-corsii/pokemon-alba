@@ -145,7 +145,8 @@
     "PonteValleLaricia",
     "Laricia",
     "Galloro",
-    "ViaDellUccelliera"
+    "ViaDellUccelliera",
+    "Genzalia_Corso"
   ],
   "gMapGroup_IndoorLittleroot": [
     "LittlerootTown_BrendansHouse_1F",
@@ -208,7 +209,25 @@
     "Laricia_House5",
     "ValleLaricia_Casale1",
     "ValleLaricia_Casale2",
-    "ValleLaricia_CasettaAgricola"
+    "ValleLaricia_CasettaAgricola",
+    "Genzalia_Corso_PokemonCenter",
+    "Genzalia_Corso_NegozioBacche",
+    "Genzalia_Corso_CasinaRoserade",
+    "Genzalia_Corso_Casa1",
+    "Genzalia_Corso_Casa2",
+    "Genzalia_Corso_Casa3",
+    "Genzalia_Corso_Casa4",
+    "Genzalia_Corso_Condominio1F",
+    "Genzalia_Corso_Condominio1_2F",
+    "Genzalia_Corso_CinemaHall",
+    "Genzalia_Corso_CinemaSala",
+    "Genzalia_Corso_CentroCommerciale_1F",
+    "Genzalia_Corso_CentroCommerciale_2F",
+    "Genzalia_Corso_CentroCommerciale_3F",
+    "Genzalia_Corso_CentroCommerciale_4F",
+    "Genzalia_Corso_CentroCommerciale_5F",
+    "Genzalia_Corso_CentroCommerciale_Terrazza",
+    "Genzalia_Corso_CentroCommerciale_Ascensore"
   ],
   "gMapGroup_IndoorLariciaGym": [
     "Laricia_Gym_Lobby",

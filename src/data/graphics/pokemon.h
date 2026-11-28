@@ -120,6 +120,46 @@ const u32 gMonFrontPic_SudowoodoAusonia[] = INCGFX_U32("graphics/pokemon/sudowoo
 const u16 gMonPalette_SudowoodoAusonia[] = INCGFX_U16("graphics/pokemon/sudowoodo_ausonia/normal_gba.pal", ".gbapal");
 const u32 gMonBackPic_SudowoodoAusonia[] = INCGFX_U32("graphics/pokemon/sudowoodo_ausonia/back_gba.png", ".4bpp.smol");
 
+// Pokémon Alba: Ausonia regional Budew/Roselia/Roserade graphics.
+const u32 gMonFrontPic_BudewAusonia[] = INCGFX_U32("graphics/pokemon/budew_ausonia/anim_front.png", ".4bpp.smol");
+const u16 gMonPalette_BudewAusonia[] = INCGFX_U16("graphics/pokemon/budew_ausonia/normal.pal", ".gbapal");
+const u16 gMonShinyPalette_BudewAusonia[] = INCGFX_U16("graphics/pokemon/budew_ausonia/shiny.pal", ".gbapal");
+const u32 gMonBackPic_BudewAusonia[] = INCGFX_U32("graphics/pokemon/budew_ausonia/back.png", ".4bpp.smol");
+const u8 gMonIcon_BudewAusonia[] = INCGFX_U8("graphics/pokemon/budew_ausonia/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_BudewAusonia[] = INCGFX_COMP("graphics/pokemon/budew_ausonia/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+const u16 gOverworldPalette_BudewAusonia[] = INCGFX_U16("graphics/pokemon/budew_ausonia/overworld_normal.pal", ".gbapal");
+const u16 gShinyOverworldPalette_BudewAusonia[] = INCGFX_U16("graphics/pokemon/budew_ausonia/overworld_shiny.pal", ".gbapal");
+#endif
+#endif
+
+const u32 gMonFrontPic_RoseliaAusonia[] = INCGFX_U32("graphics/pokemon/roselia_ausonia/anim_front.png", ".4bpp.smol");
+const u16 gMonPalette_RoseliaAusonia[] = INCGFX_U16("graphics/pokemon/roselia_ausonia/normal.pal", ".gbapal");
+const u16 gMonShinyPalette_RoseliaAusonia[] = INCGFX_U16("graphics/pokemon/roselia_ausonia/shiny.pal", ".gbapal");
+const u32 gMonBackPic_RoseliaAusonia[] = INCGFX_U32("graphics/pokemon/roselia_ausonia/back.png", ".4bpp.smol");
+const u8 gMonIcon_RoseliaAusonia[] = INCGFX_U8("graphics/pokemon/roselia_ausonia/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_RoseliaAusonia[] = INCGFX_COMP("graphics/pokemon/roselia_ausonia/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+const u16 gOverworldPalette_RoseliaAusonia[] = INCGFX_U16("graphics/pokemon/roselia_ausonia/overworld_normal.pal", ".gbapal");
+const u16 gShinyOverworldPalette_RoseliaAusonia[] = INCGFX_U16("graphics/pokemon/roselia_ausonia/overworld_shiny.pal", ".gbapal");
+#endif
+#endif
+
+const u32 gMonFrontPic_RoseradeAusonia[] = INCGFX_U32("graphics/pokemon/roserade_ausonia/anim_front.png", ".4bpp.smol");
+const u16 gMonPalette_RoseradeAusonia[] = INCGFX_U16("graphics/pokemon/roserade_ausonia/normal.pal", ".gbapal");
+const u16 gMonShinyPalette_RoseradeAusonia[] = INCGFX_U16("graphics/pokemon/roserade_ausonia/shiny.pal", ".gbapal");
+const u32 gMonBackPic_RoseradeAusonia[] = INCGFX_U32("graphics/pokemon/roserade_ausonia/back.png", ".4bpp.smol");
+const u8 gMonIcon_RoseradeAusonia[] = INCGFX_U8("graphics/pokemon/roserade_ausonia/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_RoseradeAusonia[] = INCGFX_COMP("graphics/pokemon/roserade_ausonia/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+const u16 gOverworldPalette_RoseradeAusonia[] = INCGFX_U16("graphics/pokemon/roserade_ausonia/overworld_normal.pal", ".gbapal");
+const u16 gShinyOverworldPalette_RoseradeAusonia[] = INCGFX_U16("graphics/pokemon/roserade_ausonia/overworld_shiny.pal", ".gbapal");
+#endif
+#endif
+
 const u32 gMonFrontPic_Luscinco[] = INCGFX_U32("graphics/pokemon/luscinco/anim_front.png", ".4bpp.smol");
 const u16 gMonPalette_Luscinco[] = INCGFX_U16("graphics/pokemon/luscinco/normal.pal", ".gbapal");
 const u32 gMonBackPic_Luscinco[] = INCGFX_U32("graphics/pokemon/luscinco/back.png", ".4bpp.smol");
