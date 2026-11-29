@@ -23,8 +23,9 @@ Genzalia_Corso_CasinaRoserade_Text_ClientePassaggio:
 	.string "essere usate anche in piatti così ricercati!$"
 
 Genzalia_Corso_CasinaRoserade_EventScript_Marta::
-	checktrainerflag TRAINER_MARTA
-	goto_if_eq VAR_RESULT, TRUE, Genzalia_Corso_CasinaRoserade_EventScript_MartaRematch
+	lock
+	faceplayer
+	goto_if_defeated TRAINER_MARTA, Genzalia_Corso_CasinaRoserade_EventScript_MartaRematch
 	msgbox Genzalia_Corso_CasinaRoserade_Text_MartaOffer, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, Genzalia_Corso_CasinaRoserade_EventScript_MartaDeclined
 	trainerbattle_single TRAINER_MARTA, Genzalia_Corso_CasinaRoserade_Text_MartaBattle, Genzalia_Corso_CasinaRoserade_Text_MartaDefeat, Genzalia_Corso_CasinaRoserade_EventScript_MartaAfterBattle
@@ -33,16 +34,20 @@ Genzalia_Corso_CasinaRoserade_EventScript_Marta::
 Genzalia_Corso_CasinaRoserade_EventScript_MartaRematch::
 	msgbox Genzalia_Corso_CasinaRoserade_Text_MartaRematch, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, Genzalia_Corso_CasinaRoserade_EventScript_MartaDeclined
+	cleartrainerflag TRAINER_MARTA
 	trainerbattle_single TRAINER_MARTA, Genzalia_Corso_CasinaRoserade_Text_MartaBattle, Genzalia_Corso_CasinaRoserade_Text_MartaDefeat, Genzalia_Corso_CasinaRoserade_EventScript_MartaAfterBattle
 	end
 
 Genzalia_Corso_CasinaRoserade_EventScript_MartaAfterBattle::
-	cleartrainerflag TRAINER_MARTA
 	msgbox Genzalia_Corso_CasinaRoserade_Text_MartaVictory, MSGBOX_DEFAULT
+	closemessage
+	release
 	end
 
 Genzalia_Corso_CasinaRoserade_EventScript_MartaDeclined::
 	msgbox Genzalia_Corso_CasinaRoserade_Text_MartaDeclined, MSGBOX_DEFAULT
+	closemessage
+	release
 	end
 
 Genzalia_Corso_CasinaRoserade_Text_MartaOffer:
@@ -70,10 +75,10 @@ Genzalia_Corso_CasinaRoserade_Text_MartaDefeat:
 	.string "testarda!$"
 
 Genzalia_Corso_CasinaRoserade_Text_MartaVictory:
-	.string "Ecco cosa succede quando lasciamo i\n"
-	.string "fornelli per un po'!\p"
-	.string "Dai, non fare quella faccia. Una rivincita\n"
-	.string "non si nega a nessuno.$"
+	.string "Complimenti! Tu e i tuoi\n"
+	.string "Pokémon siete davvero una bella\n"
+	.string "squadra! Se vorrai sfidarmi ancora,\n"
+	.string "sai dove trovarmi!$"
 
 Genzalia_Corso_CasinaRoserade_Text_MartaRematch:
 	.string "Di nuovo qui?\p"

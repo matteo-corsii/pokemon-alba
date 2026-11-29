@@ -1,10 +1,11 @@
 Genzalia_Corso_CinemaSala_MapScripts::
 	map_script MAP_SCRIPT_ON_FRAME_TABLE, Genzalia_Corso_CinemaSala_OnFrame
-	.2byte 0
+	.byte 0
 
 Genzalia_Corso_CinemaSala_OnFrame:
-	goto_if_eq VAR_0x8005, 0x475A, Genzalia_Corso_CinemaSala_EventScript_StartProjection
-	goto Genzalia_Corso_CinemaSala_EventScript_RejectUnscheduledEntry
+	map_script_2 VAR_0x8005, 0x475A, Genzalia_Corso_CinemaSala_EventScript_StartProjection
+	map_script_2 VAR_0x8005, 0, Genzalia_Corso_CinemaSala_EventScript_RejectUnscheduledEntry
+	.2byte 0
 
 Genzalia_Corso_CinemaSala_EventScript_StartProjection::
 	lockall
