@@ -1361,6 +1361,7 @@
 #define FLAG_TRAINER_GALLORO_ESPLORATORE                             FLAG_UNUSED_0x4C7
 #define FLAG_TRAINER_GALLORO_GIARDINIERA                             FLAG_UNUSED_0x4C8
 #define FLAG_TRAINER_GALLORO_POKEFAN                                 FLAG_UNUSED_0x4C9
+#define FLAG_TRAINER_MARTA                                             FLAG_UNUSED_0x4CF
 #define FLAG_ITEM_GALLORO_SUPER_REPEL                                FLAG_UNUSED_0x4CA
 #define FLAG_ITEM_GALLORO_SUPER_POTION                               FLAG_UNUSED_0x4CB
 #define FLAG_ITEM_GALLORO_RAWST_BERRY                                FLAG_UNUSED_0x4CC
@@ -2517,6 +2518,8 @@
 #define FLAG_WORLD_MAP_BIRTH_ISLAND_EXTERIOR                        0
 
 #endif
+
+#define FLAG_GENZALIA_CINEMA_PROJECTION_AUTHORIZED 0x4D0
 
 #if TESTING
 #define TESTING_FLAGS_START                     0x5000

@@ -2566,9 +2566,15 @@ static const struct SpriteFrameImage sPicTable_Illumise[] = {
 static const struct SpriteFrameImage sPicTable_Budew[] = {
     overworld_ascending_frames(gObjectEventPic_Budew, 4, 4),
 };
+static const struct SpriteFrameImage sPicTable_BudewAusonia[] = {
+    overworld_ascending_frames(gObjectEventPic_BudewAusonia, 4, 4),
+};
 #endif //P_GEN_4_CROSS_EVOS
 static const struct SpriteFrameImage sPicTable_Roselia[] = {
     overworld_ascending_frames(gObjectEventPic_Roselia, 4, 4),
+};
+static const struct SpriteFrameImage sPicTable_RoseliaAusonia[] = {
+    overworld_ascending_frames(gObjectEventPic_RoseliaAusonia, 4, 4),
 };
 #if P_GENDER_DIFFERENCES
 static const struct SpriteFrameImage sPicTable_RoseliaF[] = {
@@ -2578,6 +2584,9 @@ static const struct SpriteFrameImage sPicTable_RoseliaF[] = {
 #if P_GEN_4_CROSS_EVOS
 static const struct SpriteFrameImage sPicTable_Roserade[] = {
     overworld_ascending_frames(gObjectEventPic_Roserade, 4, 4),
+};
+static const struct SpriteFrameImage sPicTable_RoseradeAusonia[] = {
+    overworld_ascending_frames(gObjectEventPic_RoseradeAusonia, 4, 4),
 };
 #if P_GENDER_DIFFERENCES
 static const struct SpriteFrameImage sPicTable_RoseradeF[] = {

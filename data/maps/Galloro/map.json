@@ -372,6 +372,27 @@
       "elevation": 3,
       "dest_map": "MAP_LARICIA",
       "dest_warp_id": "12"
+    },
+    {
+      "x": 47,
+      "y": 26,
+      "elevation": 3,
+      "dest_map": "MAP_GENZALIA_CORSO",
+      "dest_warp_id": "11"
+    },
+    {
+      "x": 47,
+      "y": 27,
+      "elevation": 3,
+      "dest_map": "MAP_GENZALIA_CORSO",
+      "dest_warp_id": "12"
+    },
+    {
+      "x": 47,
+      "y": 28,
+      "elevation": 3,
+      "dest_map": "MAP_GENZALIA_CORSO",
+      "dest_warp_id": "13"
     }
   ],
   "coord_events": [],
@@ -380,8 +401,8 @@
       "type": "secret_base",
       "x": 4,
       "y": 7,
-      "elevation": 3,
-      "secret_base_id": "SECRET_BASE_TREE1_1"
+      "elevation": 0,
+      "secret_base_id": "SECRET_BASE_GALLORO_TREE_1"
     },
     {
       "type": "sign",

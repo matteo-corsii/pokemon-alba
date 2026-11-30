@@ -3079,6 +3079,97 @@ const struct SpeciesInfo gSpeciesInfo[] =
         .eggMoveLearnset = sSudowoodoAusoniaEggMoveLearnset,
     },
 
+    // Pokémon Alba: Ausonia regional Budew.
+    [SPECIES_BUDEW_AUSONIA] =
+    {
+        .baseHP = 40, .baseAttack = 30, .baseDefense = 35, .baseSpeed = 55, .baseSpAttack = 50, .baseSpDefense = 70,
+        .types = MON_TYPES(TYPE_GRASS, TYPE_POISON), .catchRate = 255, .expYield = (P_UPDATED_EXP_YIELDS >= GEN_5) ? 56 : 68,
+        .evYield_SpAttack = 1, .itemRare = ITEM_POISON_BARB, .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
+        .abilities = { ABILITY_NATURAL_CURE, ABILITY_POISON_POINT, ABILITY_LEAF_GUARD },
+        .bodyColor = BODY_COLOR_GREEN, .noFlip = TRUE, .speciesName = _("Budew"), .cryId = CRY_BUDEW,
+        .natDexNum = NATIONAL_DEX_BUDEW_AUSONIA, .categoryName = _("Bud"), .height = 2, .weight = 12,
+        .description = COMPOUND_STRING(
+            "Over the winter, it closes its bud and\n"
+            "endures the cold. Sensitive to changing\n"
+            "temperature, the bud is said to bloom\n"
+            "when it feels the sun's warm touch."),
+        .pokemonScale = 682, .pokemonOffset = 24, .trainerScale = 256, .trainerOffset = 0,
+        .frontPic = gMonFrontPic_BudewAusonia, .frontPicSize = MON_COORDS_SIZE(32, 40), .frontPicYOffset = 14,
+        .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 30), ANIMCMD_FRAME(1, 30), ANIMCMD_FRAME(0, 20),),
+        .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE_SLOW, .backPic = gMonBackPic_BudewAusonia,
+        .backPicSize = MON_COORDS_SIZE(40, 56), .backPicYOffset = 11, .backAnimId = BACK_ANIM_CONCAVE_ARC_SMALL,
+        .palette = gMonPalette_BudewAusonia, .shinyPalette = gMonShinyPalette_BudewAusonia,
+          .iconSprite = gMonIcon_BudewAusonia, .iconPalIndex = 8, .pokemonJumpType = PKMN_JUMP_TYPE_SLOW,
+        SHADOW(-3, 0, SHADOW_SIZE_S) FOOTPRINT(Budew)
+          OVERWORLD(sPicTable_BudewAusonia, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following,
+            gOverworldPalette_BudewAusonia, gShinyOverworldPalette_BudewAusonia)
+        .levelUpLearnset = sBudewLevelUpLearnset, .teachableLearnset = sBudewTeachableLearnset,
+        .eggMoveLearnset = sBudewEggMoveLearnset,
+        .evolutions = EVOLUTION({EVO_LEVEL, 0, SPECIES_ROSELIA_AUSONIA, CONDITIONS({IF_MIN_FRIENDSHIP, FRIENDSHIP_EVO_THRESHOLD},{IF_NOT_TIME, TIME_NIGHT})}),
+    },
+
+    // Pokémon Alba: Ausonia regional Roselia.
+    [SPECIES_ROSELIA_AUSONIA] =
+    {
+        .baseHP = 50, .baseAttack = 60, .baseDefense = 45, .baseSpeed = 65, .baseSpAttack = 100, .baseSpDefense = 80,
+        .types = MON_TYPES(TYPE_GRASS, TYPE_POISON), .catchRate = 150, .expYield = (P_UPDATED_EXP_YIELDS >= GEN_5) ? 140 : 152,
+        .evYield_SpAttack = (P_UPDATED_EVS >= GEN_4) ? 2 : 1, .itemRare = ITEM_POISON_BARB, .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FAIRY, EGG_GROUP_GRASS),
+        .abilities = { ABILITY_NATURAL_CURE, ABILITY_POISON_POINT, ABILITY_LEAF_GUARD },
+        .bodyColor = BODY_COLOR_GREEN, .noFlip = TRUE, .speciesName = _("Roselia"), .cryId = CRY_ROSELIA,
+        .natDexNum = NATIONAL_DEX_ROSELIA_AUSONIA, .categoryName = _("Thorn"), .height = 3, .weight = 20,
+        .description = COMPOUND_STRING(
+            "A Roselia that drinks nutritionally rich\n"
+            "springwater blooms with lovely flowers.\n"
+            "The fragrance of its flowers has the\n"
+            "effect of making its foes careless."),
+        .pokemonScale = 677, .pokemonOffset = 20, .trainerScale = 256, .trainerOffset = 0,
+        .frontPic = gMonFrontPic_RoseliaAusonia, .frontPicSize = MON_COORDS_SIZE(56, 48), .frontPicYOffset = 11,
+        .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 18), ANIMCMD_FRAME(1, 44), ANIMCMD_FRAME(0, 22),),
+        .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE_SLOW, .backPic = gMonBackPic_RoseliaAusonia,
+        .backPicSize = MON_COORDS_SIZE(64, 56), .backPicYOffset = 8, .backAnimId = BACK_ANIM_SHAKE_GLOW_GREEN,
+        .palette = gMonPalette_RoseliaAusonia, .shinyPalette = gMonShinyPalette_RoseliaAusonia,
+          .iconSprite = gMonIcon_RoseliaAusonia, .iconPalIndex = 9, .pokemonJumpType = PKMN_JUMP_TYPE_SLOW,
+        SHADOW(-2, 3, SHADOW_SIZE_S) FOOTPRINT(Roselia)
+          OVERWORLD(sPicTable_RoseliaAusonia, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following_Asym,
+            gOverworldPalette_RoseliaAusonia, gShinyOverworldPalette_RoseliaAusonia)
+        .levelUpLearnset = sRoseliaLevelUpLearnset, .teachableLearnset = sRoseliaTeachableLearnset,
+        .eggMoveLearnset = sRoseliaEggMoveLearnset,
+        .evolutions = EVOLUTION({EVO_ITEM, ITEM_SHINY_STONE, SPECIES_ROSERADE_AUSONIA}),
+    },
+
+    // Pokémon Alba: Ausonia regional Roserade.
+    [SPECIES_ROSERADE_AUSONIA] =
+    {
+        .baseHP = 60, .baseAttack = 70, .baseDefense = P_UPDATED_STATS >= GEN_6 ? 65 : 55, .baseSpeed = 90, .baseSpAttack = 125, .baseSpDefense = 105,
+        .types = MON_TYPES(TYPE_GRASS, TYPE_POISON), .catchRate = 75,
+        .expYield = P_UPDATED_EXP_YIELDS >= GEN_8 ? 258 : P_UPDATED_EXP_YIELDS >= GEN_6 ? 232 : P_UPDATED_EXP_YIELDS >= GEN_5 ? 227 : 204,
+        .evYield_SpAttack = 3, .itemRare = ITEM_POISON_BARB, .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FAIRY, EGG_GROUP_GRASS),
+        .abilities = { ABILITY_NATURAL_CURE, ABILITY_POISON_POINT, ABILITY_TECHNICIAN },
+        .bodyColor = BODY_COLOR_GREEN, .noFlip = TRUE, .speciesName = _("Roserade"), .cryId = CRY_ROSERADE,
+        .natDexNum = NATIONAL_DEX_ROSERADE_AUSONIA, .categoryName = _("Bouquet"), .height = 9, .weight = 145,
+        .description = COMPOUND_STRING(
+            "Its sweet aroma attracts prey.\n"
+            "With the movements of a dancer,\n"
+            "it strikes with whips that are densely\n"
+            "lined with poison thorns."),
+        .pokemonScale = 338, .pokemonOffset = 10, .trainerScale = 256, .trainerOffset = 0,
+        .frontPic = gMonFrontPic_RoseradeAusonia, .frontPicSize = MON_COORDS_SIZE(48, 56), .frontPicYOffset = 7,
+        .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(1, 20), ANIMCMD_FRAME(0, 20),), .frontAnimId = ANIM_H_VIBRATE,
+        .backPic = gMonBackPic_RoseradeAusonia, .backPicSize = MON_COORDS_SIZE(64, 56), .backPicYOffset = 6,
+        .backAnimId = BACK_ANIM_SHRINK_GROW_VIBRATE, .palette = gMonPalette_RoseradeAusonia,
+          .shinyPalette = gMonShinyPalette_RoseradeAusonia, .iconSprite = gMonIcon_RoseradeAusonia, .iconPalIndex = 10,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE, SHADOW(0, 6, SHADOW_SIZE_S) FOOTPRINT(Roserade)
+          OVERWORLD(sPicTable_RoseradeAusonia, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following_Asym,
+            gOverworldPalette_RoseradeAusonia, gShinyOverworldPalette_RoseradeAusonia)
+        .levelUpLearnset = sRoseradeLevelUpLearnset, .teachableLearnset = sRoseradeTeachableLearnset,
+    },
+
     /* You may add any custom species below this point based on the following structure: */
 
     /*
