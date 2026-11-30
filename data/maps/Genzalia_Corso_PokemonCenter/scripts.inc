@@ -28,10 +28,10 @@ Genzalia_Corso_PokemonCenter_Text_Visitatore1:
 	.string "riposare un po' i miei Pokémon!$"
 
 Genzalia_Corso_PokemonCenter_Text_Visitatore2:
-	.string "Il mio Pokémon si è stancato durante la\n"
-	.string "passeggiata.\p"
-	.string "Ora sta molto meglio! Ma credo che resteremo\n"
-	.string "qui ancora un pochino.$"
+	.string "Il mio Pokémon vorrebbe continuare a\n"
+	.string "camminare anche quando è stanco.\p"
+	.string "Ma un bravo Allenatore deve capire\n"
+	.string "quando è il momento di fermarsi!$"
 
 Genzalia_Corso_PokemonCenter_Text_Visitatore3:
 	.string "Ho sentito parlare della Capopalestra\n"

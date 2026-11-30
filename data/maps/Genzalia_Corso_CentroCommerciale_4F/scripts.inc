@@ -55,8 +55,10 @@ Genzalia_Corso_CentroCommerciale_4F_Pokemart_DefenseTMs:
 	pokemartlistend
 
 Genzalia_Corso_CentroCommerciale_4F_Text_Gentleman:
-	.string "Un attacco o una difesa?\p"
-	.string "Scegliere una MT non è mai semplice.$"
+	.string "Una mossa potente non è sempre la scelta\n"
+	.string "migliore.\p"
+	.string "Dipende da come vuoi affrontare la\n"
+	.string "lotta!$"
 
 Genzalia_Corso_CentroCommerciale_4F_Text_Woman:
 	.string "Ci sono così tante MT diverse!$"

@@ -97,11 +97,14 @@ Genzalia_Corso_NegozioBacche_Pokemart:
 	pokemartlistend
 
 Genzalia_Corso_NegozioBacche_Text_Ragazza1:
-	.string "Flowers bring so much happiness to\n"
-	.string "people, don't they?$"
+	.string "Ogni anno aiuto a preparare i fiori per\n"
+	.string "l'Infiorata.\p"
+	.string "Anche i Pokémon ci danno una mano!\p"
+	.string "È il periodo dell'anno che preferisco.$"
 
 Genzalia_Corso_NegozioBacche_Text_Ragazza2:
-	.string "BERRIES grow on trees that thrive\n"
-	.string "only in soft, loamy soil.\p"
-	.string "If you take some BERRIES, be sure to\n"
-	.string "plant one in the loamy soil again.$"
+	.string "Le Bacche hanno bisogno di un terreno\n"
+	.string "adatto per crescere.\p"
+	.string "Quando ne raccogli qualcuna, ricordati di\n"
+	.string "piantarne un'altra.\p"
+	.string "La natura va rispettata!$"

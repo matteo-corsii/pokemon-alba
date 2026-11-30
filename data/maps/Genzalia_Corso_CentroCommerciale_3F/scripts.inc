@@ -60,8 +60,8 @@ Genzalia_Corso_CentroCommerciale_3F_EventScript_Woman::
 	end
 
 Genzalia_Corso_CentroCommerciale_3F_Text_TriathleteM:
-	.string "Per rendere più forti i Pokémon, gli\n"
-	.string "strumenti sono fondamentali.$"
+	.string "Gli strumenti aiutano, ma anche i Pokémon\n"
+	.string "hanno bisogno di allenarsi e riposare!$"
 
 Genzalia_Corso_CentroCommerciale_3F_Text_PokefanM:
 	.string "Vorrei che i miei Pokémon avessero più\n"

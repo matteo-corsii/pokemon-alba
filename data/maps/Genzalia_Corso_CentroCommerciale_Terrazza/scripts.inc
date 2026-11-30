@@ -7,8 +7,10 @@ Genzalia_Corso_CentroCommerciale_Terrazza_EventScript_Visitatore::
 	end
 
 Genzalia_Corso_CentroCommerciale_Terrazza_Text_Visitatore:
-	.string "Da quassù si vede tutto il Corso di\n"
-	.string "Genzalia.$"
+	.string "Da quassù il Corso sembra\n"
+	.string "molto più tranquillo!\p"
+	.string "Eppure, quando sei laggiù,\n"
+	.string "c'è sempre un gran movimento!$"
 
 Genzalia_Corso_CentroCommerciale_Terrazza_EventScript_Signore::
 	msgbox Genzalia_Corso_CentroCommerciale_Terrazza_Text_Signore, MSGBOX_NPC
@@ -19,10 +21,11 @@ Genzalia_Corso_CentroCommerciale_Terrazza_EventScript_VisitatoreAssetato::
 	end
 
 Genzalia_Corso_CentroCommerciale_Terrazza_Text_Signore:
-	.string "Don't they have set dates for their\n"
-	.string "clear-out sales?\p"
-	.string "I watch TV, but they never show any\n"
-	.string "commercials.$"
+	.string "Mia moglie è ancora dentro a fare\n"
+	.string "acquisti.\p"
+	.string "Io preferisco aspettarla qui!$"
 
 Genzalia_Corso_CentroCommerciale_Terrazza_Text_VisitatoreAssetato:
-	.string "Ohh... I'm bone-dry thirsty!$"
+	.string "Accidenti, che sete!\p"
+	.string "Mi ci vorrebbe proprio una bella Acqua\n"
+	.string "Fresca!$"

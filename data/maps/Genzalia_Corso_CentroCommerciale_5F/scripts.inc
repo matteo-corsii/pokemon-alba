@@ -111,9 +111,8 @@ Genzalia_Corso_CentroCommerciale_5F_Pokemart_Mats:
 	pokemartlistend
 
 Genzalia_Corso_CentroCommerciale_5F_Text_LittleGirl:
-	.string "Non sono ancora grande abbastanza per\n"
-	.string "allevare Pokémon, quindi scelgo una\n"
-	.string "bambola.$"
+	.string "Vorrei tanto avere un Pokémon tutto mio!\p"
+	.string "Per ora mi accontento di una bambola.$"
 
 Genzalia_Corso_CentroCommerciale_5F_Text_PokefanF:
 	.string "Qui ci sono tante bambole carine.\p"

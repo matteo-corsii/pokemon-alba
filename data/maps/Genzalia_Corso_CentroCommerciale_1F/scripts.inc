@@ -35,11 +35,15 @@ Genzalia_Corso_CentroCommerciale_1F_Text_PokefanF:
 	.string "la mia famiglia.$"
 
 Genzalia_Corso_CentroCommerciale_1F_Text_LittleGirl:
-	.string "Mamma sta scegliendo dei mobili per casa.$"
+	.string "Mamma dice che siamo qui per comprare dei\n"
+	.string "mobili.\p"
+	.string "Io volevo solo vedere le bambole\n"
+	.string "Pokémon!$"
 
 Genzalia_Corso_CentroCommerciale_1F_Text_PokefanM:
-	.string "Un centro commerciale così grande è\n"
-	.string "comodo per tutti.$"
+	.string "Mi ricordo quando qui c'erano soltanto\n"
+	.string "piccoli negozi.\p"
+	.string "Genzalia è cambiata parecchio!$"
 
 Genzalia_Corso_CentroCommerciale_1F_Text_Azumarill:
 	.string "Azu!$"

@@ -47,19 +47,17 @@ Genzalia_Corso_CinemaHall_EventScript_Ragazzo::
 
 Genzalia_Corso_CinemaHall_Text_Ernesto:
 	.string "Benvenuto al Cinema Genzanium!\p"
-	.string "Abbiamo due sale e una bella programmazione\n"
-	.string "per tutti i gusti!\p"
-	.string "Non c'è niente di meglio che godersi un bel\n"
-	.string "film sul grande schermo!$"
+	.string "Sai, questo cinema ha accompagnato\n"
+	.string "intere generazioni di genzaliani.\p"
+	.string "È bello vedere che anche i più giovani\n"
+	.string "continuano a venirci!$"
 
 Genzalia_Corso_CinemaHall_Text_Claudia:
-	.string "Benvenuto al Genzanium! Abbiamo\n"
-	.string "due sale, sai?\p"
-	.string "Non siamo un cinema enorme,\n"
-	.string "ma cerchiamo sempre di proporre\n"
-	.string "qualcosa di bello!\p"
+	.string "Benvenuto al Genzanium!\p"
 	.string "Oggi proiettiamo La leggenda di\n"
 	.string "Rayquaza.\p"
+	.string "Un racconto che arriva da una regione\n"
+	.string "lontana.\p"
 	.string "Vuoi vedere il film?$"
 
 Genzalia_Corso_CinemaHall_Text_Accept:

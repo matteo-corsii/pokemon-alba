@@ -68,8 +68,9 @@ Genzalia_Corso_CentroCommerciale_2F_Pokemart2:
 	pokemartlistend
 
 Genzalia_Corso_CentroCommerciale_2F_Text_Cook:
-	.string "I rifornimenti per il viaggio vanno scelti\n"
-	.string "con attenzione.$"
+	.string "Prima di partire porto sempre qualche\n"
+	.string "Bacca.\p"
+	.string "Non si sa mai quando viene fame!$"
 
 Genzalia_Corso_CentroCommerciale_2F_Text_PokefanF:
 	.string "Vorrei fare un regalo a mio marito.\p"

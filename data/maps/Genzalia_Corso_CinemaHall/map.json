@@ -10,7 +10,73 @@
   "show_map_name": false,
   "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
   "connections": null,
-  "object_events":[{"graphics_id":"OBJ_EVENT_GFX_GENTLEMAN","x":13,"y":5,"elevation":3,"movement_type":"MOVEMENT_TYPE_FACE_DOWN","movement_range_x":0,"movement_range_y":0,"trainer_type":"TRAINER_TYPE_NONE","trainer_sight_or_berry_tree_id":"0","script":"Genzalia_Corso_CinemaHall_EventScript_Ernesto","flag":"0"},{"graphics_id":"OBJ_EVENT_GFX_WOMAN_1","x":15,"y":5,"elevation":3,"movement_type":"MOVEMENT_TYPE_FACE_DOWN","movement_range_x":0,"movement_range_y":0,"trainer_type":"TRAINER_TYPE_NONE","trainer_sight_or_berry_tree_id":"0","script":"Genzalia_Corso_CinemaHall_EventScript_Claudia","flag":"0"},{"graphics_id":"OBJ_EVENT_GFX_OLD_MAN","x":5,"y":7,"elevation":3,"movement_type":"MOVEMENT_TYPE_FACE_RIGHT","movement_range_x":0,"movement_range_y":0,"trainer_type":"TRAINER_TYPE_NONE","trainer_sight_or_berry_tree_id":"0","script":"Genzalia_Corso_CinemaHall_EventScript_Signore","flag":"0"},{"graphics_id":"OBJ_EVENT_GFX_LITTLE_GIRL","x":18,"y":7,"elevation":3,"movement_type":"MOVEMENT_TYPE_FACE_LEFT","movement_range_x":0,"movement_range_y":0,"trainer_type":"TRAINER_TYPE_NONE","trainer_sight_or_berry_tree_id":"0","script":"Genzalia_Corso_CinemaHall_EventScript_Ragazza","flag":"0"},{"graphics_id":"OBJ_EVENT_GFX_BOY","x":25,"y":7,"elevation":3,"movement_type":"MOVEMENT_TYPE_FACE_LEFT","movement_range_x":0,"movement_range_y":0,"trainer_type":"TRAINER_TYPE_NONE","trainer_sight_or_berry_tree_id":"0","script":"Genzalia_Corso_CinemaHall_EventScript_Ragazzo","flag":"0"}],
+  "object_events": [
+    {
+      "graphics_id": "OBJ_EVENT_GFX_GENTLEMAN",
+      "x": 13,
+      "y": 5,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Genzalia_Corso_CinemaHall_EventScript_Ernesto",
+      "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_WOMAN_1",
+      "x": 15,
+      "y": 5,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Genzalia_Corso_CinemaHall_EventScript_Claudia",
+      "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_OLD_MAN",
+      "x": 8,
+      "y": 8,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Genzalia_Corso_CinemaHall_EventScript_Signore",
+      "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_LITTLE_GIRL",
+      "x": 25,
+      "y": 3,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Genzalia_Corso_CinemaHall_EventScript_Ragazza",
+      "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_BOY",
+      "x": 21,
+      "y": 8,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Genzalia_Corso_CinemaHall_EventScript_Ragazzo",
+      "flag": "0"
+    }
+  ],
   "warp_events": [
     {
       "x": 14,

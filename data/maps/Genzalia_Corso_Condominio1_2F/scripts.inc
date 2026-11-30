@@ -16,7 +16,7 @@ Genzalia_Corso_Condominio1_2F_Text_Studente:
 	.string "fuori!$"
 
 Genzalia_Corso_Condominio1_2F_Text_SignoraScale:
-	.string "Il mio Pokémon riconosce il rumore dei miei\n"
-	.string "passi sulle scale.\p"
-	.string "Appena mi sente arrivare, corre davanti alla\n"
-	.string "porta!$"
+	.string "Il mio Pokémon adora stare sul balcone.\p"
+	.string "Quando qualcuno passa per il Corso, lo\n"
+	.string "saluta tutto contento!\p"
+	.string "Ormai conosce più persone di me!$"

@@ -77,14 +77,17 @@ Genzalia_Corso_Text_RagazzinoCinema:
 
 Genzalia_Corso_Text_SignoreBelvedere:
 	.string "Vengo quassù quasi tutte le mattine.\p"
-	.string "Mi siedo un po', guardo il panorama...\p"
-	.string "E per qualche minuto non penso a niente!$"
+	.string "Anche il mio Pokémon ama questo posto.\p"
+	.string "Appena arriviamo, si mette a guardare\n"
+	.string "il panorama.\p"
+	.string "Ormai è diventata la nostra abitudine!$"
 
 Genzalia_Corso_Text_TuristaBelvedere:
-	.string "Che bel panorama!\p"
-	.string "Mi avevano parlato dell'Infiorata, ma non\n"
-	.string "immaginavo che fosse così bella anche la\n"
-	.string "città!$"
+	.string "Ero venuto a Genzalia per l'Infiorata,\n"
+	.string "qualche anno fa.\p"
+	.string "Mi era piaciuta così tanto che ho deciso\n"
+	.string "di tornarci!\p"
+	.string "Questa città ha qualcosa di speciale.$"
 
 Genzalia_Corso_Text_EntranceSign:
 	.string "GENZALIA\n"
