@@ -4,6 +4,7 @@ Genzalia_Corso_CinemaHall_MapScripts::
 
 Genzalia_Corso_CinemaHall_OnTransition:
 	setvar VAR_0x8005, 0
+	clearflag FLAG_GENZALIA_CINEMA_PROJECTION_AUTHORIZED
 	end
 
 Genzalia_Corso_CinemaHall_EventScript_Ernesto::
@@ -13,9 +14,7 @@ Genzalia_Corso_CinemaHall_EventScript_Ernesto::
 Genzalia_Corso_CinemaHall_EventScript_Claudia::
 	lock
 	faceplayer
-	message Genzalia_Corso_CinemaHall_Text_Claudia
-	waitmessage
-	multichoicedefault 20, 8, MULTI_YESNO, 1, FALSE
+	msgbox Genzalia_Corso_CinemaHall_Text_Claudia, MSGBOX_YESNO
 	switch VAR_RESULT
 	case YES, Genzalia_Corso_CinemaHall_EventScript_Claudia_Accept
 	case NO, Genzalia_Corso_CinemaHall_EventScript_Claudia_Decline
@@ -23,7 +22,7 @@ Genzalia_Corso_CinemaHall_EventScript_Claudia::
 
 Genzalia_Corso_CinemaHall_EventScript_Claudia_Accept::
 	msgbox Genzalia_Corso_CinemaHall_Text_Accept, MSGBOX_DEFAULT
-	setvar VAR_0x8005, 0x475A
+	setflag FLAG_GENZALIA_CINEMA_PROJECTION_AUTHORIZED
 	fadescreen FADE_TO_BLACK
 	warp MAP_GENZALIA_CORSO_CINEMA_SALA, 1, 14
 	waitstate
