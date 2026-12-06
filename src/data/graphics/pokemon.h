@@ -160,6 +160,126 @@ const u16 gShinyOverworldPalette_RoseradeAusonia[] = INCGFX_U16("graphics/pokemo
 #endif
 #endif
 
+// Pokémon Alba: approved Ausonia regional Oddish, Gloom and Vileplume graphics.
+const u32 gMonFrontPic_OddishAusonia[] = INCGFX_U32("graphics/pokemon/oddish_ausonia/anim_front.png", ".4bpp.smol");
+const u16 gMonPalette_OddishAusonia[] = INCGFX_U16("graphics/pokemon/oddish_ausonia/normal.pal", ".gbapal");
+const u16 gMonShinyPalette_OddishAusonia[] = INCGFX_U16("graphics/pokemon/oddish_ausonia/shiny.pal", ".gbapal");
+const u32 gMonBackPic_OddishAusonia[] = INCGFX_U32("graphics/pokemon/oddish_ausonia/back.png", ".4bpp.smol");
+const u8 gMonIcon_OddishAusonia[] = INCGFX_U8("graphics/pokemon/oddish_ausonia/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_OddishAusonia[] = INCGFX_COMP("graphics/pokemon/oddish_ausonia/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+const u16 gOverworldPalette_OddishAusonia[] = INCGFX_U16("graphics/pokemon/oddish_ausonia/overworld_normal.pal", ".gbapal");
+const u16 gShinyOverworldPalette_OddishAusonia[] = INCGFX_U16("graphics/pokemon/oddish_ausonia/overworld_shiny.pal", ".gbapal");
+#endif
+#endif
+
+const u32 gMonFrontPic_GloomAusonia[] = INCGFX_U32("graphics/pokemon/gloom_ausonia/anim_front.png", ".4bpp.smol");
+const u16 gMonPalette_GloomAusonia[] = INCGFX_U16("graphics/pokemon/gloom_ausonia/normal.pal", ".gbapal");
+const u16 gMonShinyPalette_GloomAusonia[] = INCGFX_U16("graphics/pokemon/gloom_ausonia/shiny.pal", ".gbapal");
+const u32 gMonBackPic_GloomAusonia[] = INCGFX_U32("graphics/pokemon/gloom_ausonia/back.png", ".4bpp.smol");
+const u8 gMonIcon_GloomAusonia[] = INCGFX_U8("graphics/pokemon/gloom_ausonia/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_GloomAusonia[] = INCGFX_COMP("graphics/pokemon/gloom_ausonia/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+const u16 gOverworldPalette_GloomAusonia[] = INCGFX_U16("graphics/pokemon/gloom_ausonia/overworld_normal.pal", ".gbapal");
+const u16 gShinyOverworldPalette_GloomAusonia[] = INCGFX_U16("graphics/pokemon/gloom_ausonia/overworld_shiny.pal", ".gbapal");
+#endif
+#endif
+
+const u32 gMonFrontPic_VileplumeAusonia[] = INCGFX_U32("graphics/pokemon/vileplume_ausonia/anim_front.png", ".4bpp.smol");
+const u16 gMonPalette_VileplumeAusonia[] = INCGFX_U16("graphics/pokemon/vileplume_ausonia/normal.pal", ".gbapal");
+const u16 gMonShinyPalette_VileplumeAusonia[] = INCGFX_U16("graphics/pokemon/vileplume_ausonia/shiny.pal", ".gbapal");
+const u32 gMonBackPic_VileplumeAusonia[] = INCGFX_U32("graphics/pokemon/vileplume_ausonia/back.png", ".4bpp.smol");
+const u8 gMonIcon_VileplumeAusonia[] = INCGFX_U8("graphics/pokemon/vileplume_ausonia/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_VileplumeAusonia[] = INCGFX_COMP("graphics/pokemon/vileplume_ausonia/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+const u16 gOverworldPalette_VileplumeAusonia[] = INCGFX_U16("graphics/pokemon/vileplume_ausonia/overworld_normal.pal", ".gbapal");
+const u16 gShinyOverworldPalette_VileplumeAusonia[] = INCGFX_U16("graphics/pokemon/vileplume_ausonia/overworld_shiny.pal", ".gbapal");
+#endif
+#endif
+
+// Pokémon Alba: approved Ausonia regional Trubbish and Garbodor graphics.
+const u32 gMonFrontPic_TrubbishAusonia[] = INCGFX_U32("graphics/pokemon/trubbish_ausonia/anim_front.png", ".4bpp.smol");
+const u16 gMonPalette_TrubbishAusonia[] = INCGFX_U16("graphics/pokemon/trubbish_ausonia/normal.pal", ".gbapal");
+const u16 gMonShinyPalette_TrubbishAusonia[] = INCGFX_U16("graphics/pokemon/trubbish_ausonia/shiny.pal", ".gbapal");
+const u32 gMonBackPic_TrubbishAusonia[] = INCGFX_U32("graphics/pokemon/trubbish_ausonia/back.png", ".4bpp.smol");
+const u8 gMonIcon_TrubbishAusonia[] = INCGFX_U8("graphics/pokemon/trubbish_ausonia/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_TrubbishAusonia[] = INCGFX_COMP("graphics/pokemon/trubbish_ausonia/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+const u16 gOverworldPalette_TrubbishAusonia[] = INCGFX_U16("graphics/pokemon/trubbish_ausonia/overworld_normal.pal", ".gbapal");
+const u16 gShinyOverworldPalette_TrubbishAusonia[] = INCGFX_U16("graphics/pokemon/trubbish_ausonia/overworld_shiny.pal", ".gbapal");
+#endif
+#endif
+
+const u32 gMonFrontPic_GarbodorAusonia[] = INCGFX_U32("graphics/pokemon/garbodor_ausonia/anim_front.png", ".4bpp.smol");
+const u16 gMonPalette_GarbodorAusonia[] = INCGFX_U16("graphics/pokemon/garbodor_ausonia/normal.pal", ".gbapal");
+const u16 gMonShinyPalette_GarbodorAusonia[] = INCGFX_U16("graphics/pokemon/garbodor_ausonia/shiny.pal", ".gbapal");
+const u32 gMonBackPic_GarbodorAusonia[] = INCGFX_U32("graphics/pokemon/garbodor_ausonia/back.png", ".4bpp.smol");
+const u8 gMonIcon_GarbodorAusonia[] = INCGFX_U8("graphics/pokemon/garbodor_ausonia/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_GarbodorAusonia[] = INCGFX_COMP("graphics/pokemon/garbodor_ausonia/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+const u16 gOverworldPalette_GarbodorAusonia[] = INCGFX_U16("graphics/pokemon/garbodor_ausonia/overworld_normal.pal", ".gbapal");
+const u16 gShinyOverworldPalette_GarbodorAusonia[] = INCGFX_U16("graphics/pokemon/garbodor_ausonia/overworld_shiny.pal", ".gbapal");
+#endif
+#endif
+
+// Pokémon Alba: approved Ausonia regional Smeargle and Porygon line graphics.
+const u32 gMonFrontPic_SmeargleAusonia[] = INCGFX_U32("graphics/pokemon/smeargle_ausonia/anim_front.png", ".4bpp.smol");
+const u16 gMonPalette_SmeargleAusonia[] = INCGFX_U16("graphics/pokemon/smeargle_ausonia/normal.pal", ".gbapal");
+const u16 gMonShinyPalette_SmeargleAusonia[] = INCGFX_U16("graphics/pokemon/smeargle_ausonia/shiny.pal", ".gbapal");
+const u32 gMonBackPic_SmeargleAusonia[] = INCGFX_U32("graphics/pokemon/smeargle_ausonia/back.png", ".4bpp.smol");
+const u8 gMonIcon_SmeargleAusonia[] = INCGFX_U8("graphics/pokemon/smeargle_ausonia/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_SmeargleAusonia[] = INCGFX_COMP("graphics/pokemon/smeargle_ausonia/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+const u16 gOverworldPalette_SmeargleAusonia[] = INCGFX_U16("graphics/pokemon/smeargle_ausonia/overworld_normal.pal", ".gbapal");
+const u16 gShinyOverworldPalette_SmeargleAusonia[] = INCGFX_U16("graphics/pokemon/smeargle_ausonia/overworld_shiny.pal", ".gbapal");
+#endif
+#endif
+
+const u32 gMonFrontPic_PorygonAusonia[] = INCGFX_U32("graphics/pokemon/porygon_ausonia/anim_front.png", ".4bpp.smol");
+const u16 gMonPalette_PorygonAusonia[] = INCGFX_U16("graphics/pokemon/porygon_ausonia/normal.pal", ".gbapal");
+const u16 gMonShinyPalette_PorygonAusonia[] = INCGFX_U16("graphics/pokemon/porygon_ausonia/shiny.pal", ".gbapal");
+const u32 gMonBackPic_PorygonAusonia[] = INCGFX_U32("graphics/pokemon/porygon_ausonia/back.png", ".4bpp.smol");
+const u8 gMonIcon_PorygonAusonia[] = INCGFX_U8("graphics/pokemon/porygon_ausonia/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_PorygonAusonia[] = INCGFX_COMP("graphics/pokemon/porygon_ausonia/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+const u16 gOverworldPalette_PorygonAusonia[] = INCGFX_U16("graphics/pokemon/porygon_ausonia/overworld_normal.pal", ".gbapal");
+const u16 gShinyOverworldPalette_PorygonAusonia[] = INCGFX_U16("graphics/pokemon/porygon_ausonia/overworld_shiny.pal", ".gbapal");
+#endif
+#endif
+
+const u32 gMonFrontPic_Porygon2Ausonia[] = INCGFX_U32("graphics/pokemon/porygon2_ausonia/anim_front.png", ".4bpp.smol");
+const u16 gMonPalette_Porygon2Ausonia[] = INCGFX_U16("graphics/pokemon/porygon2_ausonia/normal.pal", ".gbapal");
+const u16 gMonShinyPalette_Porygon2Ausonia[] = INCGFX_U16("graphics/pokemon/porygon2_ausonia/shiny.pal", ".gbapal");
+const u32 gMonBackPic_Porygon2Ausonia[] = INCGFX_U32("graphics/pokemon/porygon2_ausonia/back.png", ".4bpp.smol");
+const u8 gMonIcon_Porygon2Ausonia[] = INCGFX_U8("graphics/pokemon/porygon2_ausonia/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_Porygon2Ausonia[] = INCGFX_COMP("graphics/pokemon/porygon2_ausonia/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+const u16 gOverworldPalette_Porygon2Ausonia[] = INCGFX_U16("graphics/pokemon/porygon2_ausonia/overworld_normal.pal", ".gbapal");
+const u16 gShinyOverworldPalette_Porygon2Ausonia[] = INCGFX_U16("graphics/pokemon/porygon2_ausonia/overworld_shiny.pal", ".gbapal");
+#endif
+#endif
+
+const u32 gMonFrontPic_PorygonZAusonia[] = INCGFX_U32("graphics/pokemon/porygon_z_ausonia/anim_front.png", ".4bpp.smol");
+const u16 gMonPalette_PorygonZAusonia[] = INCGFX_U16("graphics/pokemon/porygon_z_ausonia/normal.pal", ".gbapal");
+const u16 gMonShinyPalette_PorygonZAusonia[] = INCGFX_U16("graphics/pokemon/porygon_z_ausonia/shiny.pal", ".gbapal");
+const u32 gMonBackPic_PorygonZAusonia[] = INCGFX_U32("graphics/pokemon/porygon_z_ausonia/back.png", ".4bpp.smol");
+const u8 gMonIcon_PorygonZAusonia[] = INCGFX_U8("graphics/pokemon/porygon_z_ausonia/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_PorygonZAusonia[] = INCGFX_COMP("graphics/pokemon/porygon_z_ausonia/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+const u16 gOverworldPalette_PorygonZAusonia[] = INCGFX_U16("graphics/pokemon/porygon_z_ausonia/overworld_normal.pal", ".gbapal");
+const u16 gShinyOverworldPalette_PorygonZAusonia[] = INCGFX_U16("graphics/pokemon/porygon_z_ausonia/overworld_shiny.pal", ".gbapal");
+#endif
+#endif
+
 const u32 gMonFrontPic_Luscinco[] = INCGFX_U32("graphics/pokemon/luscinco/anim_front.png", ".4bpp.smol");
 const u16 gMonPalette_Luscinco[] = INCGFX_U16("graphics/pokemon/luscinco/normal.pal", ".gbapal");
 const u32 gMonBackPic_Luscinco[] = INCGFX_U32("graphics/pokemon/luscinco/back.png", ".4bpp.smol");

@@ -13,7 +13,7 @@
   "object_events": [
     {
       "graphics_id": "OBJ_EVENT_GFX_BERRY_TREE",
-      "x": 28,
+      "x": 35,
       "y": 16,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_BERRY_TREE_GROWTH",
@@ -26,7 +26,7 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_BERRY_TREE",
-      "x": 29,
+      "x": 36,
       "y": 16,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_BERRY_TREE_GROWTH",
@@ -39,7 +39,7 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_BERRY_TREE",
-      "x": 30,
+      "x": 37,
       "y": 16,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_BERRY_TREE_GROWTH",
@@ -52,7 +52,7 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_BERRY_TREE",
-      "x": 31,
+      "x": 38,
       "y": 16,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_BERRY_TREE_GROWTH",
@@ -65,7 +65,7 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_BERRY_TREE",
-      "x": 4,
+      "x": 11,
       "y": 10,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_BERRY_TREE_GROWTH",
@@ -78,7 +78,7 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_BERRY_TREE",
-      "x": 5,
+      "x": 12,
       "y": 10,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_BERRY_TREE_GROWTH",
@@ -91,7 +91,7 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_BERRY_TREE",
-      "x": 6,
+      "x": 13,
       "y": 10,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_BERRY_TREE_GROWTH",
@@ -104,7 +104,7 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_BERRY_TREE",
-      "x": 7,
+      "x": 14,
       "y": 10,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_BERRY_TREE_GROWTH",
@@ -118,7 +118,7 @@
     {
       "local_id": "LOCALID_GALLORO_SUDOWOODO",
       "graphics_id": "OBJ_EVENT_GFX_SUDOWOODO",
-      "x": 35,
+      "x": 42,
       "y": 48,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
@@ -132,7 +132,7 @@
     {
       "local_id": "LOCALID_GALLORO_CUSTODE",
       "graphics_id": "OBJ_EVENT_GFX_EXPERT_M",
-      "x": 36,
+      "x": 43,
       "y": 48,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
@@ -146,7 +146,7 @@
     {
       "local_id": "LOCALID_GALLORO_VIAGGIATORE",
       "graphics_id": "OBJ_EVENT_GFX_HIKER",
-      "x": 17,
+      "x": 24,
       "y": 27,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
@@ -160,7 +160,7 @@
     {
       "local_id": "LOCALID_GALLORO_RESIDENTE",
       "graphics_id": "OBJ_EVENT_GFX_BOY_1",
-      "x": 29,
+      "x": 36,
       "y": 25,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
@@ -174,7 +174,7 @@
     {
       "local_id": "LOCALID_GALLORO_BOTANICA",
       "graphics_id": "OBJ_EVENT_GFX_LASS",
-      "x": 41,
+      "x": 48,
       "y": 21,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
@@ -188,7 +188,7 @@
     {
       "local_id": "LOCALID_GALLORO_APPRENDISTA_ELIO",
       "graphics_id": "OBJ_EVENT_GFX_HIKER",
-      "x": 26,
+      "x": 33,
       "y": 14,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
@@ -202,7 +202,7 @@
     {
       "local_id": "LOCALID_GALLORO_PELLEGRINO",
       "graphics_id": "OBJ_EVENT_GFX_GENTLEMAN",
-      "x": 17,
+      "x": 24,
       "y": 34,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
@@ -216,7 +216,7 @@
     {
       "local_id": "LOCALID_GALLORO_ESCURSIONISTA",
       "graphics_id": "OBJ_EVENT_GFX_HIKER",
-      "x": 28,
+      "x": 35,
       "y": 47,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
@@ -230,7 +230,7 @@
     {
       "local_id": "LOCALID_GALLORO_ESPLORATORE",
       "graphics_id": "OBJ_EVENT_GFX_HIKER",
-      "x": 6,
+      "x": 13,
       "y": 20,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
@@ -244,7 +244,7 @@
     {
       "local_id": "LOCALID_GALLORO_GIARDINIERA",
       "graphics_id": "OBJ_EVENT_GFX_LASS",
-      "x": 35,
+      "x": 42,
       "y": 36,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
@@ -258,7 +258,7 @@
     {
       "local_id": "LOCALID_GALLORO_POKEFAN",
       "graphics_id": "OBJ_EVENT_GFX_POKEFAN_M",
-      "x": 7,
+      "x": 14,
       "y": 44,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
@@ -271,7 +271,7 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
-      "x": 18,
+      "x": 25,
       "y": 18,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
@@ -284,7 +284,7 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
-      "x": 45,
+      "x": 52,
       "y": 49,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
@@ -297,7 +297,7 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
-      "x": 8,
+      "x": 15,
       "y": 52,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
@@ -311,84 +311,84 @@
   ],
   "warp_events": [
     {
-      "x": 24,
+      "x": 31,
       "y": 12,
       "elevation": 0,
       "dest_map": "MAP_GALLORO_LABORATORIO_ELIO",
       "dest_warp_id": "0"
     },
     {
-      "x": 25,
+      "x": 32,
       "y": 12,
       "elevation": 0,
       "dest_map": "MAP_GALLORO_LABORATORIO_ELIO",
       "dest_warp_id": "0"
     },
     {
-      "x": 20,
+      "x": 27,
       "y": 32,
       "elevation": 3,
       "dest_map": "MAP_GALLORO_SANTUARIO",
       "dest_warp_id": "0"
     },
     {
-      "x": 21,
+      "x": 28,
       "y": 32,
       "elevation": 3,
       "dest_map": "MAP_GALLORO_SANTUARIO",
       "dest_warp_id": "0"
     },
     {
-      "x": 15,
+      "x": 22,
       "y": 24,
       "elevation": 3,
       "dest_map": "MAP_GALLORO_CASA_1",
       "dest_warp_id": "0"
     },
     {
-      "x": 32,
+      "x": 39,
       "y": 24,
       "elevation": 0,
       "dest_map": "MAP_GALLORO_CASA_2",
       "dest_warp_id": "0"
     },
     {
-      "x": 0,
+      "x": 7,
       "y": 26,
       "elevation": 3,
       "dest_map": "MAP_LARICIA",
       "dest_warp_id": "10"
     },
     {
-      "x": 0,
+      "x": 7,
       "y": 27,
       "elevation": 3,
       "dest_map": "MAP_LARICIA",
       "dest_warp_id": "11"
     },
     {
-      "x": 0,
+      "x": 7,
       "y": 28,
       "elevation": 3,
       "dest_map": "MAP_LARICIA",
       "dest_warp_id": "12"
     },
     {
-      "x": 47,
+      "x": 54,
       "y": 26,
       "elevation": 3,
       "dest_map": "MAP_GENZALIA_CORSO",
       "dest_warp_id": "11"
     },
     {
-      "x": 47,
+      "x": 54,
       "y": 27,
       "elevation": 3,
       "dest_map": "MAP_GENZALIA_CORSO",
       "dest_warp_id": "12"
     },
     {
-      "x": 47,
+      "x": 54,
       "y": 28,
       "elevation": 3,
       "dest_map": "MAP_GENZALIA_CORSO",
@@ -399,14 +399,14 @@
   "bg_events": [
     {
       "type": "secret_base",
-      "x": 4,
+      "x": 11,
       "y": 7,
       "elevation": 0,
       "secret_base_id": "SECRET_BASE_GALLORO_TREE_1"
     },
     {
       "type": "sign",
-      "x": 23,
+      "x": 30,
       "y": 13,
       "elevation": 3,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
@@ -414,7 +414,7 @@
     },
     {
       "type": "sign",
-      "x": 24,
+      "x": 31,
       "y": 36,
       "elevation": 3,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
@@ -422,7 +422,7 @@
     },
     {
       "type": "sign",
-      "x": 33,
+      "x": 40,
       "y": 47,
       "elevation": 3,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
@@ -430,7 +430,7 @@
     },
     {
       "type": "sign",
-      "x": 3,
+      "x": 10,
       "y": 25,
       "elevation": 3,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
@@ -438,7 +438,7 @@
     },
     {
       "type": "sign",
-      "x": 45,
+      "x": 52,
       "y": 25,
       "elevation": 3,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",

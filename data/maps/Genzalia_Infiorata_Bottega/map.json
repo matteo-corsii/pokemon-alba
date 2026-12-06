@@ -1,0 +1,79 @@
+{
+  "id": "MAP_GENZALIA_INFIORATA_BOTTEGA",
+  "name": "Genzalia_Infiorata_Bottega",
+  "layout": "LAYOUT_GENZALIA_INFIORATA_BOTTEGA",
+  "music": "MUS_POKE_MART",
+  "region_map_section": "MAPSEC_GENZALIA",
+  "requires_flash": false,
+  "weather": "WEATHER_NONE",
+  "map_type": "MAP_TYPE_INDOOR",
+  "show_map_name": false,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": null,
+  "object_events": [
+    {
+      "local_id": "LOCALID_GENZALIA_BOTTEGA_MAESTRO",
+      "graphics_id": "OBJ_EVENT_GFX_COOK",
+      "x": 3,
+      "y": 3,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Genzalia_Bottega_EventScript_Maestro",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_GENZALIA_BOTTEGA_APPRENDISTA1",
+      "graphics_id": "OBJ_EVENT_GFX_SCHOOL_KID_M",
+      "x": 12,
+      "y": 3,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Genzalia_Bottega_EventScript_Apprendista1",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_GENZALIA_BOTTEGA_APPRENDISTA2",
+      "graphics_id": "OBJ_EVENT_GFX_SCHOOL_KID_M",
+      "x": 7,
+      "y": 4,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Genzalia_Bottega_EventScript_Apprendista2",
+      "flag": "0"
+    }
+  ],
+  "warp_events": [
+    {
+      "x": 2,
+      "y": 8,
+      "elevation": 0,
+      "dest_map": "MAP_GENZALIA_INFIORATA",
+      "dest_warp_id": "5"
+    },
+    {
+      "x": 3,
+      "y": 8,
+      "elevation": 0,
+      "dest_map": "MAP_GENZALIA_INFIORATA",
+      "dest_warp_id": "5"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": [],
+  "allow_cycling": false,
+  "allow_escaping": false,
+  "allow_running": false,
+  "region": "REGION_HOENN"
+}

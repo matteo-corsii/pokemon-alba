@@ -786,6 +786,123 @@ static const struct LevelUpMove sNaufragusLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
+// Ausonia regional learnsets. The vanilla teachable and egg-move tables remain shared.
+static const struct LevelUpMove sOddishAusoniaLevelUpLearnset[] = {
+    LEVEL_UP_MOVE( 1, MOVE_ABSORB),
+    LEVEL_UP_MOVE( 1, MOVE_GROWTH),
+    LEVEL_UP_MOVE( 4, MOVE_ACID),
+    LEVEL_UP_MOVE( 8, MOVE_SWEET_SCENT),
+    LEVEL_UP_MOVE( 9, MOVE_CONFUSION),
+    LEVEL_UP_MOVE(14, MOVE_POISON_POWDER),
+    LEVEL_UP_MOVE(16, MOVE_STUN_SPORE),
+    LEVEL_UP_MOVE(18, MOVE_SLEEP_POWDER),
+    LEVEL_UP_MOVE(22, MOVE_PSYBEAM),
+    LEVEL_UP_MOVE(26, MOVE_GIGA_DRAIN),
+    LEVEL_UP_MOVE(30, MOVE_PSYCHIC),
+    LEVEL_UP_MOVE(36, MOVE_MOONLIGHT),
+    LEVEL_UP_MOVE(40, MOVE_ENERGY_BALL),
+    LEVEL_UP_MOVE(44, MOVE_PETAL_DANCE),
+    LEVEL_UP_END
+};
+
+static const struct LevelUpMove sGloomAusoniaLevelUpLearnset[] = {
+    LEVEL_UP_MOVE( 1, MOVE_ACID),
+    LEVEL_UP_MOVE( 1, MOVE_ABSORB),
+    LEVEL_UP_MOVE( 1, MOVE_GROWTH),
+    LEVEL_UP_MOVE( 1, MOVE_SWEET_SCENT),
+    LEVEL_UP_MOVE( 1, MOVE_CONFUSION),
+    LEVEL_UP_MOVE(12, MOVE_MEGA_DRAIN),
+    LEVEL_UP_MOVE(14, MOVE_POISON_POWDER),
+    LEVEL_UP_MOVE(16, MOVE_STUN_SPORE),
+    LEVEL_UP_MOVE(18, MOVE_SLEEP_POWDER),
+    LEVEL_UP_MOVE(22, MOVE_PSYBEAM),
+    LEVEL_UP_MOVE(28, MOVE_GIGA_DRAIN),
+    LEVEL_UP_MOVE(34, MOVE_PSYCHIC),
+    LEVEL_UP_MOVE(40, MOVE_MOONLIGHT),
+    LEVEL_UP_MOVE(46, MOVE_ENERGY_BALL),
+    LEVEL_UP_MOVE(52, MOVE_PETAL_DANCE),
+    LEVEL_UP_END
+};
+
+static const struct LevelUpMove sVileplumeAusoniaLevelUpLearnset[] = {
+    LEVEL_UP_MOVE( 0, MOVE_PETAL_BLIZZARD),
+    LEVEL_UP_MOVE( 1, MOVE_ACID),
+    LEVEL_UP_MOVE( 1, MOVE_ABSORB),
+    LEVEL_UP_MOVE( 1, MOVE_MEGA_DRAIN),
+    LEVEL_UP_MOVE( 1, MOVE_GROWTH),
+    LEVEL_UP_MOVE( 1, MOVE_POISON_POWDER),
+    LEVEL_UP_MOVE( 1, MOVE_STUN_SPORE),
+    LEVEL_UP_MOVE( 1, MOVE_SLEEP_POWDER),
+    LEVEL_UP_MOVE( 1, MOVE_PETAL_DANCE),
+    LEVEL_UP_MOVE( 1, MOVE_GIGA_DRAIN),
+    LEVEL_UP_MOVE( 1, MOVE_CONFUSION),
+    LEVEL_UP_MOVE( 1, MOVE_PSYBEAM),
+    LEVEL_UP_MOVE( 1, MOVE_PSYCHIC),
+    LEVEL_UP_MOVE( 1, MOVE_ENERGY_BALL),
+    LEVEL_UP_MOVE( 1, MOVE_MOONLIGHT),
+    LEVEL_UP_END
+};
+
+static const struct LevelUpMove sPorygonAusoniaLevelUpLearnset[] = {
+    LEVEL_UP_MOVE( 1, MOVE_TACKLE),
+    LEVEL_UP_MOVE( 1, MOVE_CONVERSION),
+    LEVEL_UP_MOVE( 5, MOVE_RECYCLE),
+    LEVEL_UP_MOVE(10, MOVE_MAGNET_RISE),
+    LEVEL_UP_MOVE(15, MOVE_THUNDER_SHOCK),
+    LEVEL_UP_MOVE(20, MOVE_PSYBEAM),
+    LEVEL_UP_MOVE(25, MOVE_CONVERSION_2),
+    LEVEL_UP_MOVE(30, MOVE_AGILITY),
+    LEVEL_UP_MOVE(35, MOVE_RECOVER),
+    LEVEL_UP_MOVE(40, MOVE_NIGHT_SHADE),
+    LEVEL_UP_MOVE(45, MOVE_TRI_ATTACK),
+    LEVEL_UP_MOVE(50, MOVE_SHADOW_BALL),
+    LEVEL_UP_MOVE(55, MOVE_LOCK_ON),
+    LEVEL_UP_MOVE(60, MOVE_DARK_PULSE),
+    LEVEL_UP_END
+};
+
+static const struct LevelUpMove sPorygon2AusoniaLevelUpLearnset[] = {
+    LEVEL_UP_MOVE( 1, MOVE_TACKLE),
+    LEVEL_UP_MOVE( 1, MOVE_DEFENSE_CURL),
+    LEVEL_UP_MOVE( 1, MOVE_CONVERSION),
+    LEVEL_UP_MOVE( 1, MOVE_RECYCLE),
+    LEVEL_UP_MOVE( 1, MOVE_MAGNET_RISE),
+    LEVEL_UP_MOVE(15, MOVE_THUNDER_SHOCK),
+    LEVEL_UP_MOVE(20, MOVE_PSYBEAM),
+    LEVEL_UP_MOVE(25, MOVE_CONVERSION_2),
+    LEVEL_UP_MOVE(30, MOVE_AGILITY),
+    LEVEL_UP_MOVE(35, MOVE_RECOVER),
+    LEVEL_UP_MOVE(40, MOVE_NIGHT_SHADE),
+    LEVEL_UP_MOVE(45, MOVE_TRI_ATTACK),
+    LEVEL_UP_MOVE(50, MOVE_SHADOW_BALL),
+    LEVEL_UP_MOVE(55, MOVE_LOCK_ON),
+    LEVEL_UP_MOVE(60, MOVE_DARK_PULSE),
+    LEVEL_UP_MOVE(65, MOVE_HYPER_BEAM),
+    LEVEL_UP_END
+};
+
+static const struct LevelUpMove sPorygonZAusoniaLevelUpLearnset[] = {
+    LEVEL_UP_MOVE( 1, MOVE_CONVERSION),
+    LEVEL_UP_MOVE( 1, MOVE_NASTY_PLOT),
+    LEVEL_UP_MOVE( 1, MOVE_MAGNET_RISE),
+    LEVEL_UP_MOVE( 1, MOVE_RECYCLE),
+    LEVEL_UP_MOVE( 1, MOVE_TRICK_ROOM),
+    LEVEL_UP_MOVE( 1, MOVE_DEFENSE_CURL),
+    LEVEL_UP_MOVE( 1, MOVE_TACKLE),
+    LEVEL_UP_MOVE(15, MOVE_THUNDER_SHOCK),
+    LEVEL_UP_MOVE(20, MOVE_PSYBEAM),
+    LEVEL_UP_MOVE(25, MOVE_CONVERSION_2),
+    LEVEL_UP_MOVE(30, MOVE_AGILITY),
+    LEVEL_UP_MOVE(35, MOVE_RECOVER),
+    LEVEL_UP_MOVE(40, MOVE_NIGHT_SHADE),
+    LEVEL_UP_MOVE(45, MOVE_TRI_ATTACK),
+    LEVEL_UP_MOVE(50, MOVE_SHADOW_BALL),
+    LEVEL_UP_MOVE(55, MOVE_LOCK_ON),
+    LEVEL_UP_MOVE(60, MOVE_DARK_PULSE),
+    LEVEL_UP_MOVE(65, MOVE_HYPER_BEAM),
+    LEVEL_UP_END
+};
+
 const struct SpeciesInfo gSpeciesInfo[] =
 {
     [SPECIES_NONE] =
@@ -3168,6 +3285,260 @@ const struct SpeciesInfo gSpeciesInfo[] =
           OVERWORLD(sPicTable_RoseradeAusonia, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following_Asym,
             gOverworldPalette_RoseradeAusonia, gShinyOverworldPalette_RoseradeAusonia)
         .levelUpLearnset = sRoseradeLevelUpLearnset, .teachableLearnset = sRoseradeTeachableLearnset,
+    },
+
+    // Pokemon Alba: Ausonia regional Oddish.
+    [SPECIES_ODDISH_AUSONIA] =
+    {
+        .baseHP = 45, .baseAttack = 45, .baseDefense = 55, .baseSpeed = 30, .baseSpAttack = 85, .baseSpDefense = 60,
+        .types = MON_TYPES(TYPE_GRASS, TYPE_PSYCHIC), .catchRate = 255, .expYield = 64, .evYield_SpAttack = 1,
+        .itemRare = ITEM_ABSORB_BULB, .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_GRASS),
+        .abilities = { ABILITY_CHLOROPHYLL, ABILITY_SYNCHRONIZE, ABILITY_EARLY_BIRD },
+        .bodyColor = BODY_COLOR_BLUE, .noFlip = TRUE, .speciesName = _("Oddish"), .cryId = CRY_ODDISH,
+        .natDexNum = NATIONAL_DEX_ODDISH_AUSONIA, .categoryName = _("Weed"), .height = 5, .weight = 54,
+        .description = COMPOUND_STRING(
+            "Percepisce le emozioni delle creature vicine\n"
+            "attraverso le foglie. Di notte emette deboli\n"
+            "onde psichiche."),
+        .pokemonScale = 360, .pokemonOffset = 14, .trainerScale = 256, .trainerOffset = 0,
+        .frontPic = gMonFrontPic_OddishAusonia, .frontPicSize = MON_COORDS_SIZE(40, 40), .frontPicYOffset = 13,
+        .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(1, 15), ANIMCMD_FRAME(0, 15), ANIMCMD_FRAME(1, 15), ANIMCMD_FRAME(0, 10),),
+        .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE, .backPic = gMonBackPic_OddishAusonia,
+        .backPicSize = MON_COORDS_SIZE(40, 48), .backPicYOffset = 11, .backAnimId = BACK_ANIM_H_SLIDE,
+        .palette = gMonPalette_OddishAusonia, .shinyPalette = gMonShinyPalette_OddishAusonia,
+        .iconSprite = gMonIcon_OddishAusonia, .iconPalIndex = 4, .pokemonJumpType = PKMN_JUMP_TYPE_SLOW,
+        SHADOW(0, -2, SHADOW_SIZE_S) FOOTPRINT(Oddish)
+        OVERWORLD(sPicTable_OddishAusonia, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following,
+            gOverworldPalette_OddishAusonia, gShinyOverworldPalette_OddishAusonia)
+        .levelUpLearnset = sOddishAusoniaLevelUpLearnset, .teachableLearnset = sOddishTeachableLearnset,
+        .eggMoveLearnset = sOddishEggMoveLearnset,
+        .evolutions = EVOLUTION({EVO_LEVEL, 21, SPECIES_GLOOM_AUSONIA}),
+    },
+
+    // Pokemon Alba: Ausonia regional Gloom.
+    [SPECIES_GLOOM_AUSONIA] =
+    {
+        .baseHP = 60, .baseAttack = 55, .baseDefense = 65, .baseSpeed = 35, .baseSpAttack = 105, .baseSpDefense = 75,
+        .types = MON_TYPES(TYPE_GRASS, TYPE_PSYCHIC), .catchRate = 120, .expYield = 138, .evYield_SpAttack = 2,
+        .itemRare = ITEM_ABSORB_BULB, .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_GRASS),
+        .abilities = { ABILITY_CHLOROPHYLL, ABILITY_SYNCHRONIZE, ABILITY_EARLY_BIRD },
+        .bodyColor = BODY_COLOR_BLUE, .noFlip = TRUE, .speciesName = _("Gloom"), .cryId = CRY_GLOOM,
+        .natDexNum = NATIONAL_DEX_GLOOM_AUSONIA, .categoryName = _("Weed"), .height = 8, .weight = 86,
+        .description = COMPOUND_STRING(
+            "Il profumo dei suoi fiori altera la percezione\n"
+            "di chi lo respira. Si dice che possa mostrare\n"
+            "ricordi dimenticati."),
+        .pokemonScale = 329, .pokemonOffset = 13, .trainerScale = 256, .trainerOffset = 0,
+        .frontPic = gMonFrontPic_GloomAusonia, .frontPicSize = MON_COORDS_SIZE(56, 48), .frontPicYOffset = 11,
+        .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 21), ANIMCMD_FRAME(1, 45), ANIMCMD_FRAME(1, 10), ANIMCMD_FRAME(0, 10),),
+        .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE_SLOW, .backPic = gMonBackPic_GloomAusonia,
+        .backPicSize = MON_COORDS_SIZE(64, 48), .backPicYOffset = 11, .backAnimId = BACK_ANIM_H_SLIDE,
+        .palette = gMonPalette_GloomAusonia, .shinyPalette = gMonShinyPalette_GloomAusonia,
+        .iconSprite = gMonIcon_GloomAusonia, .iconPalIndex = 2, .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+#if P_GENDER_DIFFERENCES && !P_GBA_STYLE_SPECIES_GFX
+        .frontPicFemale = gMonFrontPic_GloomAusonia, .frontPicSizeFemale = MON_COORDS_SIZE(56, 48),
+        .backPicFemale = gMonBackPic_GloomAusonia, .backPicSizeFemale = MON_COORDS_SIZE(64, 48),
+#endif
+        SHADOW(-1, 3, SHADOW_SIZE_M) FOOTPRINT(Gloom)
+        OVERWORLD(sPicTable_GloomAusonia, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following,
+            gOverworldPalette_GloomAusonia, gShinyOverworldPalette_GloomAusonia)
+        OVERWORLD_FEMALE(sPicTable_GloomAusonia, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following)
+        .levelUpLearnset = sGloomAusoniaLevelUpLearnset, .teachableLearnset = sGloomTeachableLearnset,
+        .evolutions = EVOLUTION({EVO_ITEM, ITEM_LEAF_STONE, SPECIES_VILEPLUME_AUSONIA}),
+    },
+
+    // Pokemon Alba: Ausonia regional Vileplume.
+    [SPECIES_VILEPLUME_AUSONIA] =
+    {
+        .baseHP = 75, .baseAttack = 65, .baseDefense = 85, .baseSpeed = 50, .baseSpAttack = 120, .baseSpDefense = 95,
+        .types = MON_TYPES(TYPE_GRASS, TYPE_PSYCHIC), .catchRate = 45, .expYield = 216, .evYield_SpAttack = 3,
+        .itemRare = ITEM_ABSORB_BULB, .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_SLOW, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_GRASS),
+        .abilities = { ABILITY_CHLOROPHYLL, ABILITY_SYNCHRONIZE, ABILITY_EARLY_BIRD },
+        .bodyColor = BODY_COLOR_RED, .noFlip = TRUE, .speciesName = _("Vileplume"), .cryId = CRY_VILEPLUME,
+        .natDexNum = NATIONAL_DEX_VILEPLUME_AUSONIA, .categoryName = _("Flower"), .height = 12, .weight = 186,
+        .description = COMPOUND_STRING(
+            "Le sue spore trasportano impulsi psichici.\n"
+            "Nei boschi più antichi percepisce anche i\n"
+            "pensieri più lontani."),
+        .pokemonScale = 256, .pokemonOffset = 4, .trainerScale = 256, .trainerOffset = 0,
+        .frontPic = gMonFrontPic_VileplumeAusonia, .frontPicSize = MON_COORDS_SIZE(56, 56), .frontPicYOffset = 7,
+        .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(1, 38), ANIMCMD_FRAME(0, 1),),
+        .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE_SLOW, .backPic = gMonBackPic_VileplumeAusonia,
+        .backPicSize = MON_COORDS_SIZE(64, 56), .backPicYOffset = 6, .backAnimId = BACK_ANIM_SHRINK_GROW_VIBRATE,
+        .palette = gMonPalette_VileplumeAusonia, .shinyPalette = gMonShinyPalette_VileplumeAusonia,
+        .iconSprite = gMonIcon_VileplumeAusonia, .iconPalIndex = 2, .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+#if P_GENDER_DIFFERENCES && !P_GBA_STYLE_SPECIES_GFX
+        .frontPicFemale = gMonFrontPic_VileplumeAusonia, .frontPicSizeFemale = MON_COORDS_SIZE(56, 56),
+        .backPicFemale = gMonBackPic_VileplumeAusonia, .backPicSizeFemale = MON_COORDS_SIZE(64, 56),
+#endif
+        SHADOW(-1, 7, SHADOW_SIZE_L) FOOTPRINT(Vileplume)
+        OVERWORLD(sPicTable_VileplumeAusonia, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following,
+            gOverworldPalette_VileplumeAusonia, gShinyOverworldPalette_VileplumeAusonia)
+        OVERWORLD_FEMALE(sPicTable_VileplumeAusonia, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following)
+        .levelUpLearnset = sVileplumeAusoniaLevelUpLearnset, .teachableLearnset = sVileplumeTeachableLearnset,
+    },
+
+    // Pokemon Alba: Ausonia regional Trubbish.
+    [SPECIES_TRUBBISH_AUSONIA] =
+    {
+        .baseHP = 50, .baseAttack = 50, .baseDefense = 62, .baseSpeed = 65, .baseSpAttack = 40, .baseSpDefense = 62,
+        .types = MON_TYPES(TYPE_POISON), .catchRate = 190, .expYield = 66, .evYield_Speed = 1,
+        .itemRare = ITEM_SILK_SCARF, .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MINERAL),
+        .abilities = { ABILITY_STENCH, ABILITY_PICKUP, ABILITY_AFTERMATH }, .bodyColor = BODY_COLOR_GREEN,
+        .speciesName = _("Trubbish"), .cryId = CRY_TRUBBISH, .natDexNum = NATIONAL_DEX_TRUBBISH_AUSONIA,
+        .categoryName = _("Trash Bag"), .height = 6, .weight = 310,
+        .description = COMPOUND_STRING(
+            "Si nutre degli scarti delle attività\n"
+            "industriali. Le sostanze accumulate nel\n"
+            "corpo producono esalazioni tossiche."),
+        .pokemonScale = 422, .pokemonOffset = 14, .trainerScale = 256, .trainerOffset = 0,
+        .frontPic = gMonFrontPic_TrubbishAusonia, .frontPicSize = MON_COORDS_SIZE(48, 40), .frontPicYOffset = 15,
+        .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 15), ANIMCMD_FRAME(1, 15), ANIMCMD_FRAME(0, 10),),
+        .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE, .backPic = gMonBackPic_TrubbishAusonia,
+        .backPicSize = MON_COORDS_SIZE(48, 48), .backPicYOffset = 13, .backAnimId = BACK_ANIM_SHRINK_GROW,
+        .palette = gMonPalette_TrubbishAusonia, .shinyPalette = gMonShinyPalette_TrubbishAusonia,
+        .iconSprite = gMonIcon_TrubbishAusonia, .iconPalIndex = 7, .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL,
+        SHADOW(-2, -1, SHADOW_SIZE_S) FOOTPRINT(Trubbish)
+        OVERWORLD(sPicTable_TrubbishAusonia, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following,
+            gOverworldPalette_TrubbishAusonia, gShinyOverworldPalette_TrubbishAusonia)
+        .levelUpLearnset = sTrubbishLevelUpLearnset, .teachableLearnset = sTrubbishTeachableLearnset,
+        .eggMoveLearnset = sTrubbishEggMoveLearnset,
+        .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_GARBODOR_AUSONIA}),
+    },
+
+    // Pokemon Alba: Ausonia regional Garbodor.
+    [SPECIES_GARBODOR_AUSONIA] =
+    {
+        .baseHP = 80, .baseAttack = 100, .baseDefense = 85, .baseSpeed = 66, .baseSpAttack = 60, .baseSpDefense = 85,
+        .types = MON_TYPES(TYPE_POISON), .catchRate = 60, .expYield = 166, .evYield_Attack = 2,
+        .itemCommon = ITEM_SILK_SCARF, .itemRare = ITEM_BLACK_SLUDGE, .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MINERAL),
+        .abilities = { ABILITY_STENCH, ABILITY_WEAK_ARMOR, ABILITY_AFTERMATH }, .bodyColor = BODY_COLOR_GREEN, .noFlip = TRUE,
+        .speciesName = _("Garbodor"), .cryId = CRY_GARBODOR, .natDexNum = NATIONAL_DEX_GARBODOR_AUSONIA,
+        .categoryName = _("Trash Heap"), .height = 19, .weight = 1073,
+        .description = COMPOUND_STRING(
+            "Nel suo corpo si accumulano metalli e rifiuti\n"
+            "industriali. Quando si agita, libera potenti\n"
+            "nubi velenose."),
+        .pokemonScale = 256, .pokemonOffset = 1, .trainerScale = 326, .trainerOffset = 4,
+        .frontPic = gMonFrontPic_GarbodorAusonia, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 4,
+        .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 5), ANIMCMD_FRAME(1, 35), ANIMCMD_FRAME(0, 10),),
+        .frontAnimId = ANIM_V_STRETCH, .backPic = gMonBackPic_GarbodorAusonia,
+        .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 5, .backAnimId = BACK_ANIM_H_STRETCH,
+        .palette = gMonPalette_GarbodorAusonia, .shinyPalette = gMonShinyPalette_GarbodorAusonia,
+        .iconSprite = gMonIcon_GarbodorAusonia, .iconPalIndex = 7, .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(3, 9, SHADOW_SIZE_XL_BATTLE_ONLY) FOOTPRINT(Garbodor)
+        OVERWORLD(sPicTable_GarbodorAusonia, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following_Asym,
+            gOverworldPalette_GarbodorAusonia, gShinyOverworldPalette_GarbodorAusonia)
+        .levelUpLearnset = sGarbodorLevelUpLearnset, .teachableLearnset = sGarbodorTeachableLearnset,
+    },
+
+    // Pokemon Alba: Ausonia regional Smeargle.
+    [SPECIES_SMEARGLE_AUSONIA] =
+    {
+        .baseHP = 60, .baseAttack = 30, .baseDefense = 45, .baseSpeed = 60, .baseSpAttack = 30, .baseSpDefense = 55,
+        .types = MON_TYPES(TYPE_NORMAL), .catchRate = 45, .expYield = 88,
+        .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD), .abilities = { ABILITY_OWN_TEMPO, ABILITY_TECHNICIAN, ABILITY_MOODY },
+        .bodyColor = BODY_COLOR_WHITE, .noFlip = TRUE, .speciesName = _("Smeargle"), .cryId = CRY_SMEARGLE,
+        .natDexNum = NATIONAL_DEX_SMEARGLE_AUSONIA, .categoryName = _("Painter"), .height = 12, .weight = 580,
+        .description = COMPOUND_STRING(
+            "Utilizza i pigmenti della sua coda per lasciare\n"
+            "segni inconfondibili. Ogni esemplare sviluppa\n"
+            "uno stile personale."),
+        .pokemonScale = 287, .pokemonOffset = 5, .trainerScale = 256, .trainerOffset = 0,
+        .frontPic = gMonFrontPic_SmeargleAusonia, .frontPicSize = MON_COORDS_SIZE(64, 56), .frontPicYOffset = 6,
+        .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(1, 12), ANIMCMD_FRAME(0, 12), ANIMCMD_FRAME(1, 12), ANIMCMD_FRAME(0, 10),),
+        .frontAnimId = ANIM_H_JUMPS_V_STRETCH, .backPic = gMonBackPic_SmeargleAusonia,
+        .backPicSize = MON_COORDS_SIZE(56, 48), .backPicYOffset = 9, .backAnimId = BACK_ANIM_H_SLIDE,
+        .palette = gMonPalette_SmeargleAusonia, .shinyPalette = gMonShinyPalette_SmeargleAusonia,
+        .iconSprite = gMonIcon_SmeargleAusonia, .iconPalIndex = 0, .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(6, 7, SHADOW_SIZE_S) FOOTPRINT(Smeargle)
+        OVERWORLD(sPicTable_SmeargleAusonia, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following,
+            gOverworldPalette_SmeargleAusonia, gShinyOverworldPalette_SmeargleAusonia)
+        .teachingType = TM_ILLITERATE, .levelUpLearnset = sSmeargleLevelUpLearnset, .teachableLearnset = sSmeargleTeachableLearnset,
+    },
+
+    // Pokemon Alba: Ausonia regional Porygon, Porygon2 and Porygon-Z.
+    [SPECIES_PORYGON_AUSONIA] =
+    {
+        .baseHP = 65, .baseAttack = 60, .baseDefense = 70, .baseSpeed = 35, .baseSpAttack = 100, .baseSpDefense = 65,
+        .types = MON_TYPES(TYPE_NORMAL, TYPE_GHOST), .catchRate = 45, .expYield = 79, .evYield_SpAttack = 1,
+        .genderRatio = MON_GENDERLESS, .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MINERAL), .abilities = { ABILITY_TRACE, ABILITY_DOWNLOAD, ABILITY_ANALYTIC },
+        .bodyColor = BODY_COLOR_RED, .speciesName = _("Porygon"), .cryId = CRY_PORYGON, .natDexNum = NATIONAL_DEX_PORYGON_AUSONIA,
+        .categoryName = _("Virtual"), .height = 8, .weight = 365,
+        .description = COMPOUND_STRING(
+            "Un'anomalia nei suoi dati gli permette di\n"
+            "attraversare brevemente la materia. La sua\n"
+            "presenza disturba i dispositivi elettronici."),
+        .pokemonScale = 328, .pokemonOffset = 15, .trainerScale = 256, .trainerOffset = 0,
+        .frontPic = gMonFrontPic_PorygonAusonia, .frontPicSize = MON_COORDS_SIZE(40, 40), .frontPicYOffset = 14,
+        .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(1, 10), ANIMCMD_FRAME(0, 10), ANIMCMD_FRAME(1, 10), ANIMCMD_FRAME(0, 10),),
+        .frontAnimId = ANIM_V_JUMPS_SMALL, .backPic = gMonBackPic_PorygonAusonia,
+        .backPicSize = MON_COORDS_SIZE(56, 40), .backPicYOffset = 13, .backAnimId = BACK_ANIM_H_VIBRATE,
+        .palette = gMonPalette_PorygonAusonia, .shinyPalette = gMonShinyPalette_PorygonAusonia,
+        .iconSprite = gMonIcon_PorygonAusonia, .iconPalIndex = 3, .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(0, -2, SHADOW_SIZE_S) FOOTPRINT(Porygon)
+        OVERWORLD(sPicTable_PorygonAusonia, SIZE_32x32, SHADOW_SIZE_M, TRACKS_NONE, sAnimTable_Following,
+            gOverworldPalette_PorygonAusonia, gShinyOverworldPalette_PorygonAusonia)
+        .levelUpLearnset = sPorygonAusoniaLevelUpLearnset, .teachableLearnset = sPorygonTeachableLearnset,
+        .evolutions = EVOLUTION({EVO_ITEM, ITEM_UPGRADE, SPECIES_PORYGON2_AUSONIA}),
+    },
+
+    [SPECIES_PORYGON2_AUSONIA] =
+    {
+        .baseHP = 85, .baseAttack = 80, .baseDefense = 95, .baseSpeed = 40, .baseSpAttack = 110, .baseSpDefense = 105,
+        .types = MON_TYPES(TYPE_NORMAL, TYPE_GHOST), .catchRate = 45, .expYield = 180, .evYield_SpAttack = 2,
+        .genderRatio = MON_GENDERLESS, .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MINERAL), .abilities = { ABILITY_TRACE, ABILITY_DOWNLOAD, ABILITY_ANALYTIC },
+        .bodyColor = BODY_COLOR_RED, .speciesName = _("Porygon2"), .cryId = CRY_PORYGON2, .natDexNum = NATIONAL_DEX_PORYGON2_AUSONIA,
+        .categoryName = _("Virtual"), .height = 6, .weight = 325,
+        .description = COMPOUND_STRING(
+            "Un aggiornamento ha stabilizzato parte della\n"
+            "sua struttura anomala. Rileva presenze\n"
+            "invisibili ai normali sensori."),
+        .pokemonScale = 320, .pokemonOffset = 17, .trainerScale = 256, .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Porygon2Ausonia, .frontPicSize = MON_COORDS_SIZE(40, 40), .frontPicYOffset = 15,
+        .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 15), ANIMCMD_FRAME(1, 15), ANIMCMD_FRAME(0, 15), ANIMCMD_FRAME(1, 15), ANIMCMD_FRAME(0, 10),),
+        .frontAnimId = ANIM_V_SQUISH_AND_BOUNCE, .enemyMonElevation = 9, .backPic = gMonBackPic_Porygon2Ausonia,
+        .backPicSize = MON_COORDS_SIZE(56, 48), .backPicYOffset = 11, .backAnimId = BACK_ANIM_H_VIBRATE,
+        .palette = gMonPalette_Porygon2Ausonia, .shinyPalette = gMonShinyPalette_Porygon2Ausonia,
+        .iconSprite = gMonIcon_Porygon2Ausonia, .iconPalIndex = 7, .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL,
+        SHADOW(0, 5, SHADOW_SIZE_S) FOOTPRINT(Porygon2)
+        OVERWORLD(sPicTable_Porygon2Ausonia, SIZE_32x32, SHADOW_SIZE_M, TRACKS_NONE, sAnimTable_Following,
+            gOverworldPalette_Porygon2Ausonia, gShinyOverworldPalette_Porygon2Ausonia)
+        .levelUpLearnset = sPorygon2AusoniaLevelUpLearnset, .teachableLearnset = sPorygon2TeachableLearnset,
+        .evolutions = EVOLUTION({EVO_ITEM, ITEM_DUBIOUS_DISC, SPECIES_PORYGON_Z_AUSONIA}),
+    },
+
+    [SPECIES_PORYGON_Z_AUSONIA] =
+    {
+        .baseHP = 85, .baseAttack = 80, .baseDefense = 70, .baseSpeed = 80, .baseSpAttack = 145, .baseSpDefense = 75,
+        .types = MON_TYPES(TYPE_NORMAL, TYPE_GHOST), .catchRate = 30, .expYield = 241, .evYield_SpAttack = 3,
+        .genderRatio = MON_GENDERLESS, .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP, .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MINERAL), .abilities = { ABILITY_ADAPTABILITY, ABILITY_DOWNLOAD, ABILITY_ANALYTIC },
+        .bodyColor = BODY_COLOR_RED, .speciesName = _("Porygon-Z"), .cryId = CRY_PORYGON_Z, .natDexNum = NATIONAL_DEX_PORYGON_Z_AUSONIA,
+        .categoryName = _("Virtual"), .height = 9, .weight = 340,
+        .description = COMPOUND_STRING(
+            "Un errore nel suo codice gli ha permesso di\n"
+            "oltrepassare i confini del mondo digitale.\n"
+            "I suoi movimenti sono imprevedibili."),
+        .pokemonScale = 338, .pokemonOffset = 8, .trainerScale = 256, .trainerOffset = 0,
+        .frontPic = gMonFrontPic_PorygonZAusonia, .frontPicSize = MON_COORDS_SIZE(40, 56), .frontPicYOffset = 6,
+        .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(1, 30), ANIMCMD_FRAME(0, 30), ANIMCMD_FRAME(1, 30), ANIMCMD_FRAME(0, 40),),
+        .frontAnimId = ANIM_CIRCLE_C_CLOCKWISE_SLOW, .enemyMonElevation = 12, .backPic = gMonBackPic_PorygonZAusonia,
+        .backPicSize = MON_COORDS_SIZE(64, 56), .backPicYOffset = 6, .backAnimId = BACK_ANIM_H_VIBRATE,
+        .palette = gMonPalette_PorygonZAusonia, .shinyPalette = gMonShinyPalette_PorygonZAusonia,
+        .iconSprite = gMonIcon_PorygonZAusonia, .iconPalIndex = 7, .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(0, 17, SHADOW_SIZE_S) FOOTPRINT(PorygonZ)
+        OVERWORLD(sPicTable_PorygonZAusonia, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT, sAnimTable_Following,
+            gOverworldPalette_PorygonZAusonia, gShinyOverworldPalette_PorygonZAusonia)
+        .levelUpLearnset = sPorygonZAusoniaLevelUpLearnset, .teachableLearnset = sPorygonZTeachableLearnset,
     },
 
     /* You may add any custom species below this point based on the following structure: */

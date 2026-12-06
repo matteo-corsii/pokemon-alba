@@ -448,6 +448,28 @@ const struct Tileset gTileset_Facility =
     .callback = NULL,
 };
 
+const struct Tileset gTileset_GenzaliaBassa =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_GenzaliaBassa,
+    .palettes = gTilesetPalettes_GenzaliaBassa,
+    .metatiles = gMetatiles_GenzaliaBassa,
+    .metatileAttributes = gMetatileAttributes_GenzaliaBassa,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_GenzaliaBassaBottega =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_Shop,
+    .palettes = gTilesetPalettes_Shop,
+    .metatiles = gMetatiles_Shop,
+    .metatileAttributes = gMetatileAttributes_GenzaliaBassaBottega,
+    .callback = NULL,
+};
+
 const struct Tileset gTileset_BikeShop =
 {
     .isCompressed = TRUE,

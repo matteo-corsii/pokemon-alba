@@ -121,6 +121,16 @@
 #define FLAG_UCCELLIERA_CHEF_SEEN                        FLAG_UNUSED_0x02C
 #define FLAG_VALLE_LARICIA_BERRIES_SEEN                  FLAG_UNUSED_0x02D
 
+// Genzalia Infiorata progression and Gen 6 Exp. Share state.
+#define FLAG_GENZALIA_INFIORATA_COMPLETE                 FLAG_UNUSED_0x498
+#define FLAG_HIDE_GENZALIA_PIAZZA_LAURO                 FLAG_UNUSED_0x499
+#define FLAG_GENZALIA_EXP_SHARE_ENABLED                 FLAG_UNUSED_0x49A
+#define FLAG_GENZALIA_EXP_SHARE_RECEIVED                FLAG_UNUSED_0x49B
+#define FLAG_GENZALIA_FANTASY_PUB_FREE_COINS            FLAG_UNUSED_0x49C
+#define FLAG_GENZALIA_FANTASY_PUB_SCRAGGY               FLAG_UNUSED_0x49D
+#define FLAG_GENZALIA_FANTASY_PUB_SNEASEL               FLAG_UNUSED_0x49E
+#define FLAG_GENZALIA_FANTASY_PUB_SNEASEL_HISUI         FLAG_UNUSED_0x49F
+
 // Laricia post-Gym festival state. These were unused persistent system flags.
 #define FLAG_LARICIA_SAGRA_ACTIVE                         FLAG_UNUSED_0x91B
 #define FLAG_LARICIA_POST_GYM_PENDING                    FLAG_UNUSED_0x91C

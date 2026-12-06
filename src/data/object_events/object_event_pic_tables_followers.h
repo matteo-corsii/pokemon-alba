@@ -2596,6 +2596,34 @@ static const struct SpriteFrameImage sPicTable_RoseradeF[] = {
 #endif //P_GEN_4_CROSS_EVOS
 #endif //P_FAMILY_ROSELIA
 
+static const struct SpriteFrameImage sPicTable_OddishAusonia[] = {
+    overworld_ascending_frames(gObjectEventPic_OddishAusonia, 4, 4),
+};
+static const struct SpriteFrameImage sPicTable_GloomAusonia[] = {
+    overworld_ascending_frames(gObjectEventPic_GloomAusonia, 4, 4),
+};
+static const struct SpriteFrameImage sPicTable_VileplumeAusonia[] = {
+    overworld_ascending_frames(gObjectEventPic_VileplumeAusonia, 4, 4),
+};
+static const struct SpriteFrameImage sPicTable_TrubbishAusonia[] = {
+    overworld_ascending_frames(gObjectEventPic_TrubbishAusonia, 4, 4),
+};
+static const struct SpriteFrameImage sPicTable_GarbodorAusonia[] = {
+    overworld_ascending_frames(gObjectEventPic_GarbodorAusonia, 4, 4),
+};
+static const struct SpriteFrameImage sPicTable_SmeargleAusonia[] = {
+    overworld_ascending_frames(gObjectEventPic_SmeargleAusonia, 4, 4),
+};
+static const struct SpriteFrameImage sPicTable_PorygonAusonia[] = {
+    overworld_ascending_frames(gObjectEventPic_PorygonAusonia, 4, 4),
+};
+static const struct SpriteFrameImage sPicTable_Porygon2Ausonia[] = {
+    overworld_ascending_frames(gObjectEventPic_Porygon2Ausonia, 4, 4),
+};
+static const struct SpriteFrameImage sPicTable_PorygonZAusonia[] = {
+    overworld_ascending_frames(gObjectEventPic_PorygonZAusonia, 4, 4),
+};
+
 #if P_FAMILY_GULPIN
 static const struct SpriteFrameImage sPicTable_Gulpin[] = {
     overworld_ascending_frames(gObjectEventPic_Gulpin, 4, 4),

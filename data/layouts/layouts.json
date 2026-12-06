@@ -9745,7 +9745,7 @@
     {
       "id": "LAYOUT_GALLORO",
       "name": "Galloro_Layout",
-      "width": 48,
+      "width": 62,
       "height": 56,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Galloro",
@@ -9756,7 +9756,7 @@
     {
       "id": "LAYOUT_GENZALIA_CORSO",
       "name": "Genzalia_Corso_Layout",
-      "width": 48,
+      "width": 62,
       "height": 40,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Lilycove",
@@ -10196,6 +10196,142 @@
       "layout_version": "emerald"
     },
     {
+      "id": "LAYOUT_GENZALIA_PIAZZA",
+      "name": "Genzalia_Piazza_Layout",
+      "width": 48,
+      "height": 35,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Lilycove",
+      "border_filepath": "data/layouts/Genzalia_Piazza/border.bin",
+      "blockdata_filepath": "data/layouts/Genzalia_Piazza/map.bin",
+      "border_height": 2,
+      "border_width": 2,
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_GENZALIA_INFIORATA",
+      "name": "Genzalia_Infiorata_Layout",
+      "width": 26,
+      "height": 51,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Lilycove",
+      "border_filepath": "data/layouts/Genzalia_Infiorata/border.bin",
+      "blockdata_filepath": "data/layouts/Genzalia_Infiorata/map.bin",
+      "border_height": 2,
+      "border_width": 2,
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_GENZALIA_PIAZZA_CONDOMINIO1F",
+      "name": "Genzalia_Piazza_Condominio1F_Layout",
+      "width": 14,
+      "height": 8,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_GenericBuilding",
+      "border_filepath": "data/layouts/Genzalia_Piazza_Condominio1F/border.bin",
+      "blockdata_filepath": "data/layouts/Genzalia_Piazza_Condominio1F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_GENZALIA_PIAZZA_CONDOMINIO1_2F",
+      "name": "Genzalia_Piazza_Condominio1_2F_Layout",
+      "width": 14,
+      "height": 8,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_GenericBuilding",
+      "border_filepath": "data/layouts/Genzalia_Piazza_Condominio1_2F/border.bin",
+      "blockdata_filepath": "data/layouts/Genzalia_Piazza_Condominio1_2F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_GENZALIA_PIAZZA_CONDOMINIO2F",
+      "name": "Genzalia_Piazza_Condominio2F_Layout",
+      "width": 14,
+      "height": 8,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_GenericBuilding",
+      "border_filepath": "data/layouts/Genzalia_Piazza_Condominio2F/border.bin",
+      "blockdata_filepath": "data/layouts/Genzalia_Piazza_Condominio2F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_GENZALIA_PIAZZA_CONDOMINIO2_2F",
+      "name": "Genzalia_Piazza_Condominio2_2F_Layout",
+      "width": 14,
+      "height": 8,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_GenericBuilding",
+      "border_filepath": "data/layouts/Genzalia_Piazza_Condominio2_2F/border.bin",
+      "blockdata_filepath": "data/layouts/Genzalia_Piazza_Condominio2_2F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_GENZALIA_PIAZZA_CONDOMINIO3F",
+      "name": "Genzalia_Piazza_Condominio3F_Layout",
+      "width": 14,
+      "height": 8,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_GenericBuilding",
+      "border_filepath": "data/layouts/Genzalia_Piazza_Condominio3F/border.bin",
+      "blockdata_filepath": "data/layouts/Genzalia_Piazza_Condominio3F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_GENZALIA_PIAZZA_CONDOMINIO3_2F",
+      "name": "Genzalia_Piazza_Condominio3_2F_Layout",
+      "width": 14,
+      "height": 8,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_GenericBuilding",
+      "border_filepath": "data/layouts/Genzalia_Piazza_Condominio3_2F/border.bin",
+      "blockdata_filepath": "data/layouts/Genzalia_Piazza_Condominio3_2F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_GENZALIA_PIAZZA_FORNO",
+      "name": "Genzalia_Piazza_Forno_Layout",
+      "width": 15,
+      "height": 9,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_PrettyPetalFlowerShop",
+      "border_filepath": "data/layouts/Genzalia_Piazza_Forno/border.bin",
+      "blockdata_filepath": "data/layouts/Genzalia_Piazza_Forno/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_GENZALIA_PIAZZA_BAR",
+      "name": "Genzalia_Piazza_Bar_Layout",
+      "width": 12,
+      "height": 14,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_GenericBuilding",
+      "border_filepath": "data/layouts/Genzalia_Piazza_Bar/border.bin",
+      "blockdata_filepath": "data/layouts/Genzalia_Piazza_Bar/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_GENZALIA_INFIORATA_UFFICIO_COMUNALE",
+      "name": "Genzalia_Infiorata_UfficioComunale_Layout",
+      "width": 21,
+      "height": 14,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_GenericBuilding",
+      "border_filepath": "data/layouts/Genzalia_Infiorata_UfficioComunale/border.bin",
+      "blockdata_filepath": "data/layouts/Genzalia_Infiorata_UfficioComunale/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_GENZALIA_INFIORATA_BOTTEGA",
+      "name": "Genzalia_Infiorata_Bottega_Layout",
+      "width": 15,
+      "height": 9,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_PrettyPetalFlowerShop",
+      "border_filepath": "data/layouts/Genzalia_Infiorata_Bottega/border.bin",
+      "blockdata_filepath": "data/layouts/Genzalia_Infiorata_Bottega/map.bin",
+      "layout_version": "emerald"
+    },
+    {
       "id": "LAYOUT_ALBA_REFUGE_WOOD",
       "name": "AlbaRefuge_Wood_Layout",
       "width": 16,
@@ -10215,6 +10351,116 @@
       "secondary_tileset": "gTileset_SecretBaseBlueCave",
       "border_filepath": "data/layouts/AlbaRefuge_Rock/border.bin",
       "blockdata_filepath": "data/layouts/AlbaRefuge_Rock/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_GENZALIA_BASSA",
+      "name": "Genzalia_Bassa_Layout",
+      "width": 40,
+      "height": 55,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_GenzaliaBassa",
+      "border_filepath": "data/layouts/Genzalia_Bassa/border.bin",
+      "blockdata_filepath": "data/layouts/Genzalia_Bassa/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_GENZALIA_BASSA_FANTASY_PUB",
+      "name": "Genzalia_Bassa_FantasyPub_Layout",
+      "width": 22,
+      "height": 11,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_MauvilleGameCorner",
+      "border_filepath": "data/layouts/Genzalia_Bassa_FantasyPub/border.bin",
+      "blockdata_filepath": "data/layouts/Genzalia_Bassa_FantasyPub/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_GENZALIA_BASSA_GRANAIO",
+      "name": "Genzalia_Bassa_Granaio_Layout",
+      "width": 12,
+      "height": 14,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_GenericBuilding",
+      "border_filepath": "data/layouts/Genzalia_Bassa_Granaio/border.bin",
+      "blockdata_filepath": "data/layouts/Genzalia_Bassa_Granaio/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_GENZALIA_BASSA_CONDOMINIO1F",
+      "name": "Genzalia_Bassa_Condominio1F_Layout",
+      "width": 14,
+      "height": 8,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_GenericBuilding",
+      "border_filepath": "data/layouts/Genzalia_Bassa_Condominio1F/border.bin",
+      "blockdata_filepath": "data/layouts/Genzalia_Bassa_Condominio1F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_GENZALIA_BASSA_CONDOMINIO1_2F",
+      "name": "Genzalia_Bassa_Condominio1_2F_Layout",
+      "width": 14,
+      "height": 8,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_GenericBuilding",
+      "border_filepath": "data/layouts/Genzalia_Bassa_Condominio1_2F/border.bin",
+      "blockdata_filepath": "data/layouts/Genzalia_Bassa_Condominio1_2F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_GENZALIA_BASSA_CONDOMINIO2F",
+      "name": "Genzalia_Bassa_Condominio2F_Layout",
+      "width": 14,
+      "height": 8,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_GenericBuilding",
+      "border_filepath": "data/layouts/Genzalia_Bassa_Condominio2F/border.bin",
+      "blockdata_filepath": "data/layouts/Genzalia_Bassa_Condominio2F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_GENZALIA_BASSA_CONDOMINIO2_2F",
+      "name": "Genzalia_Bassa_Condominio2_2F_Layout",
+      "width": 14,
+      "height": 8,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_GenericBuilding",
+      "border_filepath": "data/layouts/Genzalia_Bassa_Condominio2_2F/border.bin",
+      "blockdata_filepath": "data/layouts/Genzalia_Bassa_Condominio2_2F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_GENZALIA_BASSA_BOTTEGA_PIETRE",
+      "name": "Genzalia_Bassa_BottegaPietre_Layout",
+      "width": 15,
+      "height": 9,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_GenzaliaBassaBottega",
+      "border_filepath": "data/layouts/Genzalia_Bassa_BottegaPietre/border.bin",
+      "blockdata_filepath": "data/layouts/Genzalia_Bassa_BottegaPietre/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_GENZALIA_BASSA_AIRKIN",
+      "name": "Genzalia_Bassa_AirKin_Layout",
+      "width": 19,
+      "height": 9,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_Facility",
+      "border_filepath": "data/layouts/Genzalia_Bassa_AirKin/border.bin",
+      "blockdata_filepath": "data/layouts/Genzalia_Bassa_AirKin/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_GENZALIA_BASSA_MAGAZZINO",
+      "name": "Genzalia_Bassa_Magazzino_Layout",
+      "width": 19,
+      "height": 9,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Facility",
+      "border_filepath": "data/layouts/Genzalia_Bassa_Magazzino/border.bin",
+      "blockdata_filepath": "data/layouts/Genzalia_Bassa_Magazzino/map.bin",
       "layout_version": "emerald"
     }
   ]

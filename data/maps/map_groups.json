@@ -146,7 +146,10 @@
     "Laricia",
     "Galloro",
     "ViaDellUccelliera",
-    "Genzalia_Corso"
+    "Genzalia_Corso",
+    "Genzalia_Piazza",
+    "Genzalia_Infiorata",
+    "Genzalia_Bassa"
   ],
   "gMapGroup_IndoorLittleroot": [
     "LittlerootTown_BrendansHouse_1F",
@@ -227,7 +230,26 @@
     "Genzalia_Corso_CentroCommerciale_4F",
     "Genzalia_Corso_CentroCommerciale_5F",
     "Genzalia_Corso_CentroCommerciale_Terrazza",
-    "Genzalia_Corso_CentroCommerciale_Ascensore"
+    "Genzalia_Corso_CentroCommerciale_Ascensore",
+    "Genzalia_Piazza_Condominio1F",
+    "Genzalia_Piazza_Condominio1_2F",
+    "Genzalia_Piazza_Condominio2F",
+    "Genzalia_Piazza_Condominio2_2F",
+    "Genzalia_Piazza_Condominio3F",
+    "Genzalia_Piazza_Condominio3_2F",
+    "Genzalia_Piazza_Forno",
+    "Genzalia_Piazza_Bar",
+    "Genzalia_Infiorata_UfficioComunale",
+    "Genzalia_Infiorata_Bottega",
+    "Genzalia_Bassa_FantasyPub",
+    "Genzalia_Bassa_Granaio",
+    "Genzalia_Bassa_Condominio1F",
+    "Genzalia_Bassa_Condominio1_2F",
+    "Genzalia_Bassa_Condominio2F",
+    "Genzalia_Bassa_Condominio2_2F",
+    "Genzalia_Bassa_BottegaPietre",
+    "Genzalia_Bassa_AirKin",
+    "Genzalia_Bassa_Magazzino"
   ],
   "gMapGroup_IndoorLariciaGym": [
     "Laricia_Gym_Lobby",

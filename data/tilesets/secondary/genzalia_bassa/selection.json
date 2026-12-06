@@ -1,0 +1,2041 @@
+{
+  "name": "gTileset_GenzaliaBassa",
+  "primary": "gTileset_General",
+  "tileCount": 473,
+  "metatileCount": 287,
+  "freeTiles": 39,
+  "freeMetatiles": 225,
+  "sourceSelection": {
+    "facility": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      85,
+      86,
+      87,
+      91,
+      92,
+      95,
+      96,
+      99,
+      100,
+      104,
+      107,
+      108,
+      177,
+      179,
+      180,
+      181,
+      182,
+      183,
+      187,
+      188,
+      189,
+      208,
+      209,
+      210,
+      211,
+      213,
+      214,
+      215,
+      309,
+      326,
+      327,
+      333,
+      334,
+      341,
+      342,
+      343,
+      347,
+      434,
+      438,
+      439,
+      472,
+      473,
+      474,
+      475,
+      476,
+      477,
+      478,
+      479
+    ],
+    "rustboro": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      26,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      51,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      71,
+      86,
+      87,
+      94,
+      95,
+      102,
+      103,
+      126,
+      127,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      187,
+      189,
+      190,
+      191,
+      195,
+      196,
+      198,
+      199,
+      200,
+      201,
+      202,
+      203,
+      204,
+      205,
+      208,
+      209,
+      210,
+      211,
+      212,
+      213,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      222,
+      223,
+      224,
+      225,
+      230,
+      231,
+      232,
+      233,
+      234,
+      236,
+      241,
+      242,
+      248,
+      249,
+      250,
+      252,
+      256,
+      258,
+      264,
+      265,
+      266,
+      277,
+      280,
+      281,
+      282,
+      283,
+      285,
+      288,
+      289,
+      293,
+      294,
+      300,
+      301,
+      311,
+      312,
+      313,
+      314,
+      318,
+      319,
+      320,
+      321,
+      322,
+      328,
+      329,
+      330,
+      338
+    ]
+  },
+  "paletteMapping": {
+    "facility": {
+      "6": 6,
+      "7": 7,
+      "8": 8,
+      "9": 9,
+      "11": 10
+    },
+    "rustboro": {
+      "7": 10,
+      "8": 8,
+      "9": 11,
+      "10": 9,
+      "11": 12
+    }
+  },
+  "entries": [
+    {
+      "newLocal": 0,
+      "source": "facility",
+      "sourceLocal": 2,
+      "global": "0x200"
+    },
+    {
+      "newLocal": 1,
+      "source": "facility",
+      "sourceLocal": 3,
+      "global": "0x201"
+    },
+    {
+      "newLocal": 2,
+      "source": "facility",
+      "sourceLocal": 4,
+      "global": "0x202"
+    },
+    {
+      "newLocal": 3,
+      "source": "facility",
+      "sourceLocal": 6,
+      "global": "0x203"
+    },
+    {
+      "newLocal": 4,
+      "source": "facility",
+      "sourceLocal": 7,
+      "global": "0x204"
+    },
+    {
+      "newLocal": 5,
+      "source": "facility",
+      "sourceLocal": 8,
+      "global": "0x205"
+    },
+    {
+      "newLocal": 6,
+      "source": "facility",
+      "sourceLocal": 9,
+      "global": "0x206"
+    },
+    {
+      "newLocal": 7,
+      "source": "facility",
+      "sourceLocal": 10,
+      "global": "0x207"
+    },
+    {
+      "newLocal": 8,
+      "source": "facility",
+      "sourceLocal": 11,
+      "global": "0x208"
+    },
+    {
+      "newLocal": 9,
+      "source": "facility",
+      "sourceLocal": 12,
+      "global": "0x209"
+    },
+    {
+      "newLocal": 10,
+      "source": "facility",
+      "sourceLocal": 13,
+      "global": "0x20A"
+    },
+    {
+      "newLocal": 11,
+      "source": "facility",
+      "sourceLocal": 14,
+      "global": "0x20B"
+    },
+    {
+      "newLocal": 12,
+      "source": "facility",
+      "sourceLocal": 15,
+      "global": "0x20C"
+    },
+    {
+      "newLocal": 13,
+      "source": "facility",
+      "sourceLocal": 16,
+      "global": "0x20D"
+    },
+    {
+      "newLocal": 14,
+      "source": "facility",
+      "sourceLocal": 17,
+      "global": "0x20E"
+    },
+    {
+      "newLocal": 15,
+      "source": "facility",
+      "sourceLocal": 18,
+      "global": "0x20F"
+    },
+    {
+      "newLocal": 16,
+      "source": "facility",
+      "sourceLocal": 19,
+      "global": "0x210"
+    },
+    {
+      "newLocal": 17,
+      "source": "facility",
+      "sourceLocal": 20,
+      "global": "0x211"
+    },
+    {
+      "newLocal": 18,
+      "source": "facility",
+      "sourceLocal": 21,
+      "global": "0x212"
+    },
+    {
+      "newLocal": 19,
+      "source": "facility",
+      "sourceLocal": 22,
+      "global": "0x213"
+    },
+    {
+      "newLocal": 20,
+      "source": "facility",
+      "sourceLocal": 23,
+      "global": "0x214"
+    },
+    {
+      "newLocal": 21,
+      "source": "facility",
+      "sourceLocal": 24,
+      "global": "0x215"
+    },
+    {
+      "newLocal": 22,
+      "source": "facility",
+      "sourceLocal": 25,
+      "global": "0x216"
+    },
+    {
+      "newLocal": 23,
+      "source": "facility",
+      "sourceLocal": 26,
+      "global": "0x217"
+    },
+    {
+      "newLocal": 24,
+      "source": "facility",
+      "sourceLocal": 27,
+      "global": "0x218"
+    },
+    {
+      "newLocal": 25,
+      "source": "facility",
+      "sourceLocal": 28,
+      "global": "0x219"
+    },
+    {
+      "newLocal": 26,
+      "source": "facility",
+      "sourceLocal": 29,
+      "global": "0x21A"
+    },
+    {
+      "newLocal": 27,
+      "source": "facility",
+      "sourceLocal": 31,
+      "global": "0x21B"
+    },
+    {
+      "newLocal": 28,
+      "source": "facility",
+      "sourceLocal": 32,
+      "global": "0x21C"
+    },
+    {
+      "newLocal": 29,
+      "source": "facility",
+      "sourceLocal": 33,
+      "global": "0x21D"
+    },
+    {
+      "newLocal": 30,
+      "source": "facility",
+      "sourceLocal": 34,
+      "global": "0x21E"
+    },
+    {
+      "newLocal": 31,
+      "source": "facility",
+      "sourceLocal": 35,
+      "global": "0x21F"
+    },
+    {
+      "newLocal": 32,
+      "source": "facility",
+      "sourceLocal": 36,
+      "global": "0x220"
+    },
+    {
+      "newLocal": 33,
+      "source": "facility",
+      "sourceLocal": 37,
+      "global": "0x221"
+    },
+    {
+      "newLocal": 34,
+      "source": "facility",
+      "sourceLocal": 38,
+      "global": "0x222"
+    },
+    {
+      "newLocal": 35,
+      "source": "facility",
+      "sourceLocal": 39,
+      "global": "0x223"
+    },
+    {
+      "newLocal": 36,
+      "source": "facility",
+      "sourceLocal": 40,
+      "global": "0x224"
+    },
+    {
+      "newLocal": 37,
+      "source": "facility",
+      "sourceLocal": 41,
+      "global": "0x225"
+    },
+    {
+      "newLocal": 38,
+      "source": "facility",
+      "sourceLocal": 42,
+      "global": "0x226"
+    },
+    {
+      "newLocal": 39,
+      "source": "facility",
+      "sourceLocal": 47,
+      "global": "0x227"
+    },
+    {
+      "newLocal": 40,
+      "source": "facility",
+      "sourceLocal": 48,
+      "global": "0x228"
+    },
+    {
+      "newLocal": 41,
+      "source": "facility",
+      "sourceLocal": 49,
+      "global": "0x229"
+    },
+    {
+      "newLocal": 42,
+      "source": "facility",
+      "sourceLocal": 50,
+      "global": "0x22A"
+    },
+    {
+      "newLocal": 43,
+      "source": "facility",
+      "sourceLocal": 51,
+      "global": "0x22B"
+    },
+    {
+      "newLocal": 44,
+      "source": "facility",
+      "sourceLocal": 52,
+      "global": "0x22C"
+    },
+    {
+      "newLocal": 45,
+      "source": "facility",
+      "sourceLocal": 53,
+      "global": "0x22D"
+    },
+    {
+      "newLocal": 46,
+      "source": "facility",
+      "sourceLocal": 54,
+      "global": "0x22E"
+    },
+    {
+      "newLocal": 47,
+      "source": "facility",
+      "sourceLocal": 55,
+      "global": "0x22F"
+    },
+    {
+      "newLocal": 48,
+      "source": "facility",
+      "sourceLocal": 56,
+      "global": "0x230"
+    },
+    {
+      "newLocal": 49,
+      "source": "facility",
+      "sourceLocal": 57,
+      "global": "0x231"
+    },
+    {
+      "newLocal": 50,
+      "source": "facility",
+      "sourceLocal": 58,
+      "global": "0x232"
+    },
+    {
+      "newLocal": 51,
+      "source": "facility",
+      "sourceLocal": 59,
+      "global": "0x233"
+    },
+    {
+      "newLocal": 52,
+      "source": "facility",
+      "sourceLocal": 60,
+      "global": "0x234"
+    },
+    {
+      "newLocal": 53,
+      "source": "facility",
+      "sourceLocal": 61,
+      "global": "0x235"
+    },
+    {
+      "newLocal": 54,
+      "source": "facility",
+      "sourceLocal": 62,
+      "global": "0x236"
+    },
+    {
+      "newLocal": 55,
+      "source": "facility",
+      "sourceLocal": 63,
+      "global": "0x237"
+    },
+    {
+      "newLocal": 56,
+      "source": "facility",
+      "sourceLocal": 65,
+      "global": "0x238"
+    },
+    {
+      "newLocal": 57,
+      "source": "facility",
+      "sourceLocal": 66,
+      "global": "0x239"
+    },
+    {
+      "newLocal": 58,
+      "source": "facility",
+      "sourceLocal": 67,
+      "global": "0x23A"
+    },
+    {
+      "newLocal": 59,
+      "source": "facility",
+      "sourceLocal": 68,
+      "global": "0x23B"
+    },
+    {
+      "newLocal": 60,
+      "source": "facility",
+      "sourceLocal": 69,
+      "global": "0x23C"
+    },
+    {
+      "newLocal": 61,
+      "source": "facility",
+      "sourceLocal": 70,
+      "global": "0x23D"
+    },
+    {
+      "newLocal": 62,
+      "source": "facility",
+      "sourceLocal": 71,
+      "global": "0x23E"
+    },
+    {
+      "newLocal": 63,
+      "source": "facility",
+      "sourceLocal": 73,
+      "global": "0x23F"
+    },
+    {
+      "newLocal": 64,
+      "source": "facility",
+      "sourceLocal": 74,
+      "global": "0x240"
+    },
+    {
+      "newLocal": 65,
+      "source": "facility",
+      "sourceLocal": 75,
+      "global": "0x241"
+    },
+    {
+      "newLocal": 66,
+      "source": "facility",
+      "sourceLocal": 76,
+      "global": "0x242"
+    },
+    {
+      "newLocal": 67,
+      "source": "facility",
+      "sourceLocal": 77,
+      "global": "0x243"
+    },
+    {
+      "newLocal": 68,
+      "source": "facility",
+      "sourceLocal": 78,
+      "global": "0x244"
+    },
+    {
+      "newLocal": 69,
+      "source": "facility",
+      "sourceLocal": 79,
+      "global": "0x245"
+    },
+    {
+      "newLocal": 70,
+      "source": "facility",
+      "sourceLocal": 85,
+      "global": "0x246"
+    },
+    {
+      "newLocal": 71,
+      "source": "facility",
+      "sourceLocal": 86,
+      "global": "0x247"
+    },
+    {
+      "newLocal": 72,
+      "source": "facility",
+      "sourceLocal": 87,
+      "global": "0x248"
+    },
+    {
+      "newLocal": 73,
+      "source": "facility",
+      "sourceLocal": 91,
+      "global": "0x249"
+    },
+    {
+      "newLocal": 74,
+      "source": "facility",
+      "sourceLocal": 92,
+      "global": "0x24A"
+    },
+    {
+      "newLocal": 75,
+      "source": "facility",
+      "sourceLocal": 95,
+      "global": "0x24B"
+    },
+    {
+      "newLocal": 76,
+      "source": "facility",
+      "sourceLocal": 96,
+      "global": "0x24C"
+    },
+    {
+      "newLocal": 77,
+      "source": "facility",
+      "sourceLocal": 99,
+      "global": "0x24D"
+    },
+    {
+      "newLocal": 78,
+      "source": "facility",
+      "sourceLocal": 100,
+      "global": "0x24E"
+    },
+    {
+      "newLocal": 79,
+      "source": "facility",
+      "sourceLocal": 104,
+      "global": "0x24F"
+    },
+    {
+      "newLocal": 80,
+      "source": "facility",
+      "sourceLocal": 107,
+      "global": "0x250"
+    },
+    {
+      "newLocal": 81,
+      "source": "facility",
+      "sourceLocal": 108,
+      "global": "0x251"
+    },
+    {
+      "newLocal": 82,
+      "source": "facility",
+      "sourceLocal": 177,
+      "global": "0x252"
+    },
+    {
+      "newLocal": 83,
+      "source": "facility",
+      "sourceLocal": 179,
+      "global": "0x253"
+    },
+    {
+      "newLocal": 84,
+      "source": "facility",
+      "sourceLocal": 180,
+      "global": "0x254"
+    },
+    {
+      "newLocal": 85,
+      "source": "facility",
+      "sourceLocal": 181,
+      "global": "0x255"
+    },
+    {
+      "newLocal": 86,
+      "source": "facility",
+      "sourceLocal": 182,
+      "global": "0x256"
+    },
+    {
+      "newLocal": 87,
+      "source": "facility",
+      "sourceLocal": 183,
+      "global": "0x257"
+    },
+    {
+      "newLocal": 88,
+      "source": "facility",
+      "sourceLocal": 187,
+      "global": "0x258"
+    },
+    {
+      "newLocal": 89,
+      "source": "facility",
+      "sourceLocal": 188,
+      "global": "0x259"
+    },
+    {
+      "newLocal": 90,
+      "source": "facility",
+      "sourceLocal": 189,
+      "global": "0x25A"
+    },
+    {
+      "newLocal": 91,
+      "source": "facility",
+      "sourceLocal": 208,
+      "global": "0x25B"
+    },
+    {
+      "newLocal": 92,
+      "source": "facility",
+      "sourceLocal": 209,
+      "global": "0x25C"
+    },
+    {
+      "newLocal": 93,
+      "source": "facility",
+      "sourceLocal": 210,
+      "global": "0x25D"
+    },
+    {
+      "newLocal": 94,
+      "source": "facility",
+      "sourceLocal": 211,
+      "global": "0x25E"
+    },
+    {
+      "newLocal": 95,
+      "source": "facility",
+      "sourceLocal": 213,
+      "global": "0x25F"
+    },
+    {
+      "newLocal": 96,
+      "source": "facility",
+      "sourceLocal": 214,
+      "global": "0x260"
+    },
+    {
+      "newLocal": 97,
+      "source": "facility",
+      "sourceLocal": 215,
+      "global": "0x261"
+    },
+    {
+      "newLocal": 98,
+      "source": "facility",
+      "sourceLocal": 309,
+      "global": "0x262"
+    },
+    {
+      "newLocal": 99,
+      "source": "facility",
+      "sourceLocal": 326,
+      "global": "0x263"
+    },
+    {
+      "newLocal": 100,
+      "source": "facility",
+      "sourceLocal": 327,
+      "global": "0x264"
+    },
+    {
+      "newLocal": 101,
+      "source": "facility",
+      "sourceLocal": 333,
+      "global": "0x265"
+    },
+    {
+      "newLocal": 102,
+      "source": "facility",
+      "sourceLocal": 334,
+      "global": "0x266"
+    },
+    {
+      "newLocal": 103,
+      "source": "facility",
+      "sourceLocal": 341,
+      "global": "0x267"
+    },
+    {
+      "newLocal": 104,
+      "source": "facility",
+      "sourceLocal": 342,
+      "global": "0x268"
+    },
+    {
+      "newLocal": 105,
+      "source": "facility",
+      "sourceLocal": 343,
+      "global": "0x269"
+    },
+    {
+      "newLocal": 106,
+      "source": "facility",
+      "sourceLocal": 347,
+      "global": "0x26A"
+    },
+    {
+      "newLocal": 107,
+      "source": "facility",
+      "sourceLocal": 434,
+      "global": "0x26B"
+    },
+    {
+      "newLocal": 108,
+      "source": "facility",
+      "sourceLocal": 438,
+      "global": "0x26C"
+    },
+    {
+      "newLocal": 109,
+      "source": "facility",
+      "sourceLocal": 439,
+      "global": "0x26D"
+    },
+    {
+      "newLocal": 110,
+      "source": "facility",
+      "sourceLocal": 472,
+      "global": "0x26E"
+    },
+    {
+      "newLocal": 111,
+      "source": "facility",
+      "sourceLocal": 473,
+      "global": "0x26F"
+    },
+    {
+      "newLocal": 112,
+      "source": "facility",
+      "sourceLocal": 474,
+      "global": "0x270"
+    },
+    {
+      "newLocal": 113,
+      "source": "facility",
+      "sourceLocal": 475,
+      "global": "0x271"
+    },
+    {
+      "newLocal": 114,
+      "source": "facility",
+      "sourceLocal": 476,
+      "global": "0x272"
+    },
+    {
+      "newLocal": 115,
+      "source": "facility",
+      "sourceLocal": 477,
+      "global": "0x273"
+    },
+    {
+      "newLocal": 116,
+      "source": "facility",
+      "sourceLocal": 478,
+      "global": "0x274"
+    },
+    {
+      "newLocal": 117,
+      "source": "facility",
+      "sourceLocal": 479,
+      "global": "0x275"
+    },
+    {
+      "newLocal": 118,
+      "source": "rustboro",
+      "sourceLocal": 18,
+      "global": "0x276"
+    },
+    {
+      "newLocal": 119,
+      "source": "rustboro",
+      "sourceLocal": 19,
+      "global": "0x277"
+    },
+    {
+      "newLocal": 120,
+      "source": "rustboro",
+      "sourceLocal": 20,
+      "global": "0x278"
+    },
+    {
+      "newLocal": 121,
+      "source": "rustboro",
+      "sourceLocal": 21,
+      "global": "0x279"
+    },
+    {
+      "newLocal": 122,
+      "source": "rustboro",
+      "sourceLocal": 22,
+      "global": "0x27A"
+    },
+    {
+      "newLocal": 123,
+      "source": "rustboro",
+      "sourceLocal": 23,
+      "global": "0x27B"
+    },
+    {
+      "newLocal": 124,
+      "source": "rustboro",
+      "sourceLocal": 26,
+      "global": "0x27C"
+    },
+    {
+      "newLocal": 125,
+      "source": "rustboro",
+      "sourceLocal": 28,
+      "global": "0x27D"
+    },
+    {
+      "newLocal": 126,
+      "source": "rustboro",
+      "sourceLocal": 29,
+      "global": "0x27E"
+    },
+    {
+      "newLocal": 127,
+      "source": "rustboro",
+      "sourceLocal": 30,
+      "global": "0x27F"
+    },
+    {
+      "newLocal": 128,
+      "source": "rustboro",
+      "sourceLocal": 31,
+      "global": "0x280"
+    },
+    {
+      "newLocal": 129,
+      "source": "rustboro",
+      "sourceLocal": 32,
+      "global": "0x281"
+    },
+    {
+      "newLocal": 130,
+      "source": "rustboro",
+      "sourceLocal": 33,
+      "global": "0x282"
+    },
+    {
+      "newLocal": 131,
+      "source": "rustboro",
+      "sourceLocal": 34,
+      "global": "0x283"
+    },
+    {
+      "newLocal": 132,
+      "source": "rustboro",
+      "sourceLocal": 35,
+      "global": "0x284"
+    },
+    {
+      "newLocal": 133,
+      "source": "rustboro",
+      "sourceLocal": 36,
+      "global": "0x285"
+    },
+    {
+      "newLocal": 134,
+      "source": "rustboro",
+      "sourceLocal": 37,
+      "global": "0x286"
+    },
+    {
+      "newLocal": 135,
+      "source": "rustboro",
+      "sourceLocal": 38,
+      "global": "0x287"
+    },
+    {
+      "newLocal": 136,
+      "source": "rustboro",
+      "sourceLocal": 39,
+      "global": "0x288"
+    },
+    {
+      "newLocal": 137,
+      "source": "rustboro",
+      "sourceLocal": 40,
+      "global": "0x289"
+    },
+    {
+      "newLocal": 138,
+      "source": "rustboro",
+      "sourceLocal": 41,
+      "global": "0x28A"
+    },
+    {
+      "newLocal": 139,
+      "source": "rustboro",
+      "sourceLocal": 42,
+      "global": "0x28B"
+    },
+    {
+      "newLocal": 140,
+      "source": "rustboro",
+      "sourceLocal": 43,
+      "global": "0x28C"
+    },
+    {
+      "newLocal": 141,
+      "source": "rustboro",
+      "sourceLocal": 44,
+      "global": "0x28D"
+    },
+    {
+      "newLocal": 142,
+      "source": "rustboro",
+      "sourceLocal": 45,
+      "global": "0x28E"
+    },
+    {
+      "newLocal": 143,
+      "source": "rustboro",
+      "sourceLocal": 46,
+      "global": "0x28F"
+    },
+    {
+      "newLocal": 144,
+      "source": "rustboro",
+      "sourceLocal": 47,
+      "global": "0x290"
+    },
+    {
+      "newLocal": 145,
+      "source": "rustboro",
+      "sourceLocal": 48,
+      "global": "0x291"
+    },
+    {
+      "newLocal": 146,
+      "source": "rustboro",
+      "sourceLocal": 49,
+      "global": "0x292"
+    },
+    {
+      "newLocal": 147,
+      "source": "rustboro",
+      "sourceLocal": 51,
+      "global": "0x293"
+    },
+    {
+      "newLocal": 148,
+      "source": "rustboro",
+      "sourceLocal": 54,
+      "global": "0x294"
+    },
+    {
+      "newLocal": 149,
+      "source": "rustboro",
+      "sourceLocal": 55,
+      "global": "0x295"
+    },
+    {
+      "newLocal": 150,
+      "source": "rustboro",
+      "sourceLocal": 56,
+      "global": "0x296"
+    },
+    {
+      "newLocal": 151,
+      "source": "rustboro",
+      "sourceLocal": 57,
+      "global": "0x297"
+    },
+    {
+      "newLocal": 152,
+      "source": "rustboro",
+      "sourceLocal": 58,
+      "global": "0x298"
+    },
+    {
+      "newLocal": 153,
+      "source": "rustboro",
+      "sourceLocal": 59,
+      "global": "0x299"
+    },
+    {
+      "newLocal": 154,
+      "source": "rustboro",
+      "sourceLocal": 62,
+      "global": "0x29A"
+    },
+    {
+      "newLocal": 155,
+      "source": "rustboro",
+      "sourceLocal": 63,
+      "global": "0x29B"
+    },
+    {
+      "newLocal": 156,
+      "source": "rustboro",
+      "sourceLocal": 64,
+      "global": "0x29C"
+    },
+    {
+      "newLocal": 157,
+      "source": "rustboro",
+      "sourceLocal": 65,
+      "global": "0x29D"
+    },
+    {
+      "newLocal": 158,
+      "source": "rustboro",
+      "sourceLocal": 66,
+      "global": "0x29E"
+    },
+    {
+      "newLocal": 159,
+      "source": "rustboro",
+      "sourceLocal": 67,
+      "global": "0x29F"
+    },
+    {
+      "newLocal": 160,
+      "source": "rustboro",
+      "sourceLocal": 71,
+      "global": "0x2A0"
+    },
+    {
+      "newLocal": 161,
+      "source": "rustboro",
+      "sourceLocal": 86,
+      "global": "0x2A1"
+    },
+    {
+      "newLocal": 162,
+      "source": "rustboro",
+      "sourceLocal": 87,
+      "global": "0x2A2"
+    },
+    {
+      "newLocal": 163,
+      "source": "rustboro",
+      "sourceLocal": 94,
+      "global": "0x2A3"
+    },
+    {
+      "newLocal": 164,
+      "source": "rustboro",
+      "sourceLocal": 95,
+      "global": "0x2A4"
+    },
+    {
+      "newLocal": 165,
+      "source": "rustboro",
+      "sourceLocal": 102,
+      "global": "0x2A5"
+    },
+    {
+      "newLocal": 166,
+      "source": "rustboro",
+      "sourceLocal": 103,
+      "global": "0x2A6"
+    },
+    {
+      "newLocal": 167,
+      "source": "rustboro",
+      "sourceLocal": 126,
+      "global": "0x2A7"
+    },
+    {
+      "newLocal": 168,
+      "source": "rustboro",
+      "sourceLocal": 127,
+      "global": "0x2A8"
+    },
+    {
+      "newLocal": 169,
+      "source": "rustboro",
+      "sourceLocal": 136,
+      "global": "0x2A9"
+    },
+    {
+      "newLocal": 170,
+      "source": "rustboro",
+      "sourceLocal": 137,
+      "global": "0x2AA"
+    },
+    {
+      "newLocal": 171,
+      "source": "rustboro",
+      "sourceLocal": 138,
+      "global": "0x2AB"
+    },
+    {
+      "newLocal": 172,
+      "source": "rustboro",
+      "sourceLocal": 139,
+      "global": "0x2AC"
+    },
+    {
+      "newLocal": 173,
+      "source": "rustboro",
+      "sourceLocal": 140,
+      "global": "0x2AD"
+    },
+    {
+      "newLocal": 174,
+      "source": "rustboro",
+      "sourceLocal": 141,
+      "global": "0x2AE"
+    },
+    {
+      "newLocal": 175,
+      "source": "rustboro",
+      "sourceLocal": 142,
+      "global": "0x2AF"
+    },
+    {
+      "newLocal": 176,
+      "source": "rustboro",
+      "sourceLocal": 143,
+      "global": "0x2B0"
+    },
+    {
+      "newLocal": 177,
+      "source": "rustboro",
+      "sourceLocal": 144,
+      "global": "0x2B1"
+    },
+    {
+      "newLocal": 178,
+      "source": "rustboro",
+      "sourceLocal": 145,
+      "global": "0x2B2"
+    },
+    {
+      "newLocal": 179,
+      "source": "rustboro",
+      "sourceLocal": 146,
+      "global": "0x2B3"
+    },
+    {
+      "newLocal": 180,
+      "source": "rustboro",
+      "sourceLocal": 147,
+      "global": "0x2B4"
+    },
+    {
+      "newLocal": 181,
+      "source": "rustboro",
+      "sourceLocal": 148,
+      "global": "0x2B5"
+    },
+    {
+      "newLocal": 182,
+      "source": "rustboro",
+      "sourceLocal": 149,
+      "global": "0x2B6"
+    },
+    {
+      "newLocal": 183,
+      "source": "rustboro",
+      "sourceLocal": 150,
+      "global": "0x2B7"
+    },
+    {
+      "newLocal": 184,
+      "source": "rustboro",
+      "sourceLocal": 151,
+      "global": "0x2B8"
+    },
+    {
+      "newLocal": 185,
+      "source": "rustboro",
+      "sourceLocal": 152,
+      "global": "0x2B9"
+    },
+    {
+      "newLocal": 186,
+      "source": "rustboro",
+      "sourceLocal": 153,
+      "global": "0x2BA"
+    },
+    {
+      "newLocal": 187,
+      "source": "rustboro",
+      "sourceLocal": 154,
+      "global": "0x2BB"
+    },
+    {
+      "newLocal": 188,
+      "source": "rustboro",
+      "sourceLocal": 155,
+      "global": "0x2BC"
+    },
+    {
+      "newLocal": 189,
+      "source": "rustboro",
+      "sourceLocal": 156,
+      "global": "0x2BD"
+    },
+    {
+      "newLocal": 190,
+      "source": "rustboro",
+      "sourceLocal": 157,
+      "global": "0x2BE"
+    },
+    {
+      "newLocal": 191,
+      "source": "rustboro",
+      "sourceLocal": 158,
+      "global": "0x2BF"
+    },
+    {
+      "newLocal": 192,
+      "source": "rustboro",
+      "sourceLocal": 160,
+      "global": "0x2C0"
+    },
+    {
+      "newLocal": 193,
+      "source": "rustboro",
+      "sourceLocal": 161,
+      "global": "0x2C1"
+    },
+    {
+      "newLocal": 194,
+      "source": "rustboro",
+      "sourceLocal": 162,
+      "global": "0x2C2"
+    },
+    {
+      "newLocal": 195,
+      "source": "rustboro",
+      "sourceLocal": 163,
+      "global": "0x2C3"
+    },
+    {
+      "newLocal": 196,
+      "source": "rustboro",
+      "sourceLocal": 164,
+      "global": "0x2C4"
+    },
+    {
+      "newLocal": 197,
+      "source": "rustboro",
+      "sourceLocal": 165,
+      "global": "0x2C5"
+    },
+    {
+      "newLocal": 198,
+      "source": "rustboro",
+      "sourceLocal": 166,
+      "global": "0x2C6"
+    },
+    {
+      "newLocal": 199,
+      "source": "rustboro",
+      "sourceLocal": 167,
+      "global": "0x2C7"
+    },
+    {
+      "newLocal": 200,
+      "source": "rustboro",
+      "sourceLocal": 168,
+      "global": "0x2C8"
+    },
+    {
+      "newLocal": 201,
+      "source": "rustboro",
+      "sourceLocal": 169,
+      "global": "0x2C9"
+    },
+    {
+      "newLocal": 202,
+      "source": "rustboro",
+      "sourceLocal": 170,
+      "global": "0x2CA"
+    },
+    {
+      "newLocal": 203,
+      "source": "rustboro",
+      "sourceLocal": 171,
+      "global": "0x2CB"
+    },
+    {
+      "newLocal": 204,
+      "source": "rustboro",
+      "sourceLocal": 172,
+      "global": "0x2CC"
+    },
+    {
+      "newLocal": 205,
+      "source": "rustboro",
+      "sourceLocal": 173,
+      "global": "0x2CD"
+    },
+    {
+      "newLocal": 206,
+      "source": "rustboro",
+      "sourceLocal": 174,
+      "global": "0x2CE"
+    },
+    {
+      "newLocal": 207,
+      "source": "rustboro",
+      "sourceLocal": 176,
+      "global": "0x2CF"
+    },
+    {
+      "newLocal": 208,
+      "source": "rustboro",
+      "sourceLocal": 177,
+      "global": "0x2D0"
+    },
+    {
+      "newLocal": 209,
+      "source": "rustboro",
+      "sourceLocal": 178,
+      "global": "0x2D1"
+    },
+    {
+      "newLocal": 210,
+      "source": "rustboro",
+      "sourceLocal": 179,
+      "global": "0x2D2"
+    },
+    {
+      "newLocal": 211,
+      "source": "rustboro",
+      "sourceLocal": 180,
+      "global": "0x2D3"
+    },
+    {
+      "newLocal": 212,
+      "source": "rustboro",
+      "sourceLocal": 181,
+      "global": "0x2D4"
+    },
+    {
+      "newLocal": 213,
+      "source": "rustboro",
+      "sourceLocal": 182,
+      "global": "0x2D5"
+    },
+    {
+      "newLocal": 214,
+      "source": "rustboro",
+      "sourceLocal": 183,
+      "global": "0x2D6"
+    },
+    {
+      "newLocal": 215,
+      "source": "rustboro",
+      "sourceLocal": 187,
+      "global": "0x2D7"
+    },
+    {
+      "newLocal": 216,
+      "source": "rustboro",
+      "sourceLocal": 189,
+      "global": "0x2D8"
+    },
+    {
+      "newLocal": 217,
+      "source": "rustboro",
+      "sourceLocal": 190,
+      "global": "0x2D9"
+    },
+    {
+      "newLocal": 218,
+      "source": "rustboro",
+      "sourceLocal": 191,
+      "global": "0x2DA"
+    },
+    {
+      "newLocal": 219,
+      "source": "rustboro",
+      "sourceLocal": 195,
+      "global": "0x2DB"
+    },
+    {
+      "newLocal": 220,
+      "source": "rustboro",
+      "sourceLocal": 196,
+      "global": "0x2DC"
+    },
+    {
+      "newLocal": 221,
+      "source": "rustboro",
+      "sourceLocal": 198,
+      "global": "0x2DD"
+    },
+    {
+      "newLocal": 222,
+      "source": "rustboro",
+      "sourceLocal": 199,
+      "global": "0x2DE"
+    },
+    {
+      "newLocal": 223,
+      "source": "rustboro",
+      "sourceLocal": 200,
+      "global": "0x2DF"
+    },
+    {
+      "newLocal": 224,
+      "source": "rustboro",
+      "sourceLocal": 201,
+      "global": "0x2E0"
+    },
+    {
+      "newLocal": 225,
+      "source": "rustboro",
+      "sourceLocal": 202,
+      "global": "0x2E1"
+    },
+    {
+      "newLocal": 226,
+      "source": "rustboro",
+      "sourceLocal": 203,
+      "global": "0x2E2"
+    },
+    {
+      "newLocal": 227,
+      "source": "rustboro",
+      "sourceLocal": 204,
+      "global": "0x2E3"
+    },
+    {
+      "newLocal": 228,
+      "source": "rustboro",
+      "sourceLocal": 205,
+      "global": "0x2E4"
+    },
+    {
+      "newLocal": 229,
+      "source": "rustboro",
+      "sourceLocal": 208,
+      "global": "0x2E5"
+    },
+    {
+      "newLocal": 230,
+      "source": "rustboro",
+      "sourceLocal": 209,
+      "global": "0x2E6"
+    },
+    {
+      "newLocal": 231,
+      "source": "rustboro",
+      "sourceLocal": 210,
+      "global": "0x2E7"
+    },
+    {
+      "newLocal": 232,
+      "source": "rustboro",
+      "sourceLocal": 211,
+      "global": "0x2E8"
+    },
+    {
+      "newLocal": 233,
+      "source": "rustboro",
+      "sourceLocal": 212,
+      "global": "0x2E9"
+    },
+    {
+      "newLocal": 234,
+      "source": "rustboro",
+      "sourceLocal": 213,
+      "global": "0x2EA"
+    },
+    {
+      "newLocal": 235,
+      "source": "rustboro",
+      "sourceLocal": 215,
+      "global": "0x2EB"
+    },
+    {
+      "newLocal": 236,
+      "source": "rustboro",
+      "sourceLocal": 216,
+      "global": "0x2EC"
+    },
+    {
+      "newLocal": 237,
+      "source": "rustboro",
+      "sourceLocal": 217,
+      "global": "0x2ED"
+    },
+    {
+      "newLocal": 238,
+      "source": "rustboro",
+      "sourceLocal": 218,
+      "global": "0x2EE"
+    },
+    {
+      "newLocal": 239,
+      "source": "rustboro",
+      "sourceLocal": 219,
+      "global": "0x2EF"
+    },
+    {
+      "newLocal": 240,
+      "source": "rustboro",
+      "sourceLocal": 220,
+      "global": "0x2F0"
+    },
+    {
+      "newLocal": 241,
+      "source": "rustboro",
+      "sourceLocal": 222,
+      "global": "0x2F1"
+    },
+    {
+      "newLocal": 242,
+      "source": "rustboro",
+      "sourceLocal": 223,
+      "global": "0x2F2"
+    },
+    {
+      "newLocal": 243,
+      "source": "rustboro",
+      "sourceLocal": 224,
+      "global": "0x2F3"
+    },
+    {
+      "newLocal": 244,
+      "source": "rustboro",
+      "sourceLocal": 225,
+      "global": "0x2F4"
+    },
+    {
+      "newLocal": 245,
+      "source": "rustboro",
+      "sourceLocal": 230,
+      "global": "0x2F5"
+    },
+    {
+      "newLocal": 246,
+      "source": "rustboro",
+      "sourceLocal": 231,
+      "global": "0x2F6"
+    },
+    {
+      "newLocal": 247,
+      "source": "rustboro",
+      "sourceLocal": 232,
+      "global": "0x2F7"
+    },
+    {
+      "newLocal": 248,
+      "source": "rustboro",
+      "sourceLocal": 233,
+      "global": "0x2F8"
+    },
+    {
+      "newLocal": 249,
+      "source": "rustboro",
+      "sourceLocal": 234,
+      "global": "0x2F9"
+    },
+    {
+      "newLocal": 250,
+      "source": "rustboro",
+      "sourceLocal": 236,
+      "global": "0x2FA"
+    },
+    {
+      "newLocal": 251,
+      "source": "rustboro",
+      "sourceLocal": 241,
+      "global": "0x2FB"
+    },
+    {
+      "newLocal": 252,
+      "source": "rustboro",
+      "sourceLocal": 242,
+      "global": "0x2FC"
+    },
+    {
+      "newLocal": 253,
+      "source": "rustboro",
+      "sourceLocal": 248,
+      "global": "0x2FD"
+    },
+    {
+      "newLocal": 254,
+      "source": "rustboro",
+      "sourceLocal": 249,
+      "global": "0x2FE"
+    },
+    {
+      "newLocal": 255,
+      "source": "rustboro",
+      "sourceLocal": 250,
+      "global": "0x2FF"
+    },
+    {
+      "newLocal": 256,
+      "source": "rustboro",
+      "sourceLocal": 252,
+      "global": "0x300"
+    },
+    {
+      "newLocal": 257,
+      "source": "rustboro",
+      "sourceLocal": 256,
+      "global": "0x301"
+    },
+    {
+      "newLocal": 258,
+      "source": "rustboro",
+      "sourceLocal": 258,
+      "global": "0x302"
+    },
+    {
+      "newLocal": 259,
+      "source": "rustboro",
+      "sourceLocal": 264,
+      "global": "0x303"
+    },
+    {
+      "newLocal": 260,
+      "source": "rustboro",
+      "sourceLocal": 265,
+      "global": "0x304"
+    },
+    {
+      "newLocal": 261,
+      "source": "rustboro",
+      "sourceLocal": 266,
+      "global": "0x305"
+    },
+    {
+      "newLocal": 262,
+      "source": "rustboro",
+      "sourceLocal": 277,
+      "global": "0x306"
+    },
+    {
+      "newLocal": 263,
+      "source": "rustboro",
+      "sourceLocal": 280,
+      "global": "0x307"
+    },
+    {
+      "newLocal": 264,
+      "source": "rustboro",
+      "sourceLocal": 281,
+      "global": "0x308"
+    },
+    {
+      "newLocal": 265,
+      "source": "rustboro",
+      "sourceLocal": 282,
+      "global": "0x309"
+    },
+    {
+      "newLocal": 266,
+      "source": "rustboro",
+      "sourceLocal": 283,
+      "global": "0x30A"
+    },
+    {
+      "newLocal": 267,
+      "source": "rustboro",
+      "sourceLocal": 285,
+      "global": "0x30B"
+    },
+    {
+      "newLocal": 268,
+      "source": "rustboro",
+      "sourceLocal": 288,
+      "global": "0x30C"
+    },
+    {
+      "newLocal": 269,
+      "source": "rustboro",
+      "sourceLocal": 289,
+      "global": "0x30D"
+    },
+    {
+      "newLocal": 270,
+      "source": "rustboro",
+      "sourceLocal": 293,
+      "global": "0x30E"
+    },
+    {
+      "newLocal": 271,
+      "source": "rustboro",
+      "sourceLocal": 294,
+      "global": "0x30F"
+    },
+    {
+      "newLocal": 272,
+      "source": "rustboro",
+      "sourceLocal": 300,
+      "global": "0x310"
+    },
+    {
+      "newLocal": 273,
+      "source": "rustboro",
+      "sourceLocal": 301,
+      "global": "0x311"
+    },
+    {
+      "newLocal": 274,
+      "source": "rustboro",
+      "sourceLocal": 311,
+      "global": "0x312"
+    },
+    {
+      "newLocal": 275,
+      "source": "rustboro",
+      "sourceLocal": 312,
+      "global": "0x313"
+    },
+    {
+      "newLocal": 276,
+      "source": "rustboro",
+      "sourceLocal": 313,
+      "global": "0x314"
+    },
+    {
+      "newLocal": 277,
+      "source": "rustboro",
+      "sourceLocal": 314,
+      "global": "0x315"
+    },
+    {
+      "newLocal": 278,
+      "source": "rustboro",
+      "sourceLocal": 318,
+      "global": "0x316"
+    },
+    {
+      "newLocal": 279,
+      "source": "rustboro",
+      "sourceLocal": 319,
+      "global": "0x317"
+    },
+    {
+      "newLocal": 280,
+      "source": "rustboro",
+      "sourceLocal": 320,
+      "global": "0x318"
+    },
+    {
+      "newLocal": 281,
+      "source": "rustboro",
+      "sourceLocal": 321,
+      "global": "0x319"
+    },
+    {
+      "newLocal": 282,
+      "source": "rustboro",
+      "sourceLocal": 322,
+      "global": "0x31A"
+    },
+    {
+      "newLocal": 283,
+      "source": "rustboro",
+      "sourceLocal": 328,
+      "global": "0x31B"
+    },
+    {
+      "newLocal": 284,
+      "source": "rustboro",
+      "sourceLocal": 329,
+      "global": "0x31C"
+    },
+    {
+      "newLocal": 285,
+      "source": "rustboro",
+      "sourceLocal": 330,
+      "global": "0x31D"
+    },
+    {
+      "newLocal": 286,
+      "source": "rustboro",
+      "sourceLocal": 338,
+      "global": "0x31E"
+    }
+  ]
+}

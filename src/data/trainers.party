@@ -17314,3 +17314,66 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 SPECIES_ROSERADE_AUSONIA
 Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+
+=== TRAINER_NICO_GENZALIA_GRASS ===
+Name: NICO
+Class: Rival
+Pic: Brendan
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_BRILLAZZA
+Level: 31
+
+SPECIES_PASTUFO
+Level: 32
+
+SPECIES_FELIVATES
+Level: 32
+
+SPECIES_VIPERCEN
+Level: 34
+
+=== TRAINER_NICO_GENZALIA_FIRE ===
+Name: NICO
+Class: Rival
+Pic: Brendan
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_BRILLAZZA
+Level: 31
+
+SPECIES_PASTUFO
+Level: 32
+
+SPECIES_FELIVATES
+Level: 32
+
+SPECIES_VELAIRONE
+Level: 34
+
+=== TRAINER_NICO_GENZALIA_WATER ===
+Name: NICO
+Class: Rival
+Pic: Brendan
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+SPECIES_BRILLAZZA
+Level: 31
+
+SPECIES_PASTUFO
+Level: 32
+
+SPECIES_FELIVATES
+Level: 32
+
+SPECIES_ROVASCO
+Level: 34
