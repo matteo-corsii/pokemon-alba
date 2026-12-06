@@ -3298,8 +3298,8 @@ const struct SpeciesInfo gSpeciesInfo[] =
         .bodyColor = BODY_COLOR_BLUE, .noFlip = TRUE, .speciesName = _("Oddish"), .cryId = CRY_ODDISH,
         .natDexNum = NATIONAL_DEX_ODDISH_AUSONIA, .categoryName = _("Weed"), .height = 5, .weight = 54,
         .description = COMPOUND_STRING(
-            "Percepisce le emozioni delle creature vicine\n"
-            "attraverso le foglie. Di notte emette deboli\n"
+            "Percepisce emozioni delle creature vicine\n"
+            "attraverso le foglie. Di notte emette lievi\n"
             "onde psichiche."),
         .pokemonScale = 360, .pokemonOffset = 14, .trainerScale = 256, .trainerOffset = 0,
         .frontPic = gMonFrontPic_OddishAusonia, .frontPicSize = MON_COORDS_SIZE(40, 40), .frontPicYOffset = 13,

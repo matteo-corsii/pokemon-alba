@@ -28,7 +28,7 @@
 // Exp. Share config
 // To use this feature, replace the 0 with the flag ID you're assigning it to.
 // Eg: Replace with FLAG_UNUSED_0x264 so you can use that flag to toggle the feature.
-#if IS_FRLG
+#if defined(FIRERED) || defined(LEAFGREEN)
 #define I_EXP_SHARE_FLAG        0           // FRLG retains the held-item behavior.
 #define I_EXP_SHARE_ITEM        GEN_5
 #else
