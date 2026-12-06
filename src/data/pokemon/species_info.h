@@ -3327,9 +3327,9 @@ const struct SpeciesInfo gSpeciesInfo[] =
         .bodyColor = BODY_COLOR_BLUE, .noFlip = TRUE, .speciesName = _("Gloom"), .cryId = CRY_GLOOM,
         .natDexNum = NATIONAL_DEX_GLOOM_AUSONIA, .categoryName = _("Weed"), .height = 8, .weight = 86,
         .description = COMPOUND_STRING(
-            "Il profumo dei suoi fiori altera la percezione\n"
-            "di chi lo respira. Si dice che possa mostrare\n"
-            "ricordi dimenticati."),
+            "Il profumo dei suoi fiori altera\n"
+            "la percezione di chi lo respira. Si dice\n"
+            "che possa mostrare ricordi dimenticati."),
         .pokemonScale = 329, .pokemonOffset = 13, .trainerScale = 256, .trainerOffset = 0,
         .frontPic = gMonFrontPic_GloomAusonia, .frontPicSize = MON_COORDS_SIZE(56, 48), .frontPicYOffset = 11,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 21), ANIMCMD_FRAME(1, 45), ANIMCMD_FRAME(1, 10), ANIMCMD_FRAME(0, 10),),
@@ -3421,9 +3421,9 @@ const struct SpeciesInfo gSpeciesInfo[] =
         .speciesName = _("Garbodor"), .cryId = CRY_GARBODOR, .natDexNum = NATIONAL_DEX_GARBODOR_AUSONIA,
         .categoryName = _("Trash Heap"), .height = 19, .weight = 1073,
         .description = COMPOUND_STRING(
-            "Nel suo corpo si accumulano metalli e rifiuti\n"
-            "industriali. Quando si agita, libera potenti\n"
-            "nubi velenose."),
+            "Nel suo corpo si accumulano metalli e\n"
+            "rifiuti industriali. Quando si agita,\n"
+            "libera potenti nubi velenose."),
         .pokemonScale = 256, .pokemonOffset = 1, .trainerScale = 326, .trainerOffset = 4,
         .frontPic = gMonFrontPic_GarbodorAusonia, .frontPicSize = MON_COORDS_SIZE(64, 64), .frontPicYOffset = 4,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 5), ANIMCMD_FRAME(1, 35), ANIMCMD_FRAME(0, 10),),
@@ -3447,9 +3447,9 @@ const struct SpeciesInfo gSpeciesInfo[] =
         .bodyColor = BODY_COLOR_WHITE, .noFlip = TRUE, .speciesName = _("Smeargle"), .cryId = CRY_SMEARGLE,
         .natDexNum = NATIONAL_DEX_SMEARGLE_AUSONIA, .categoryName = _("Painter"), .height = 12, .weight = 580,
         .description = COMPOUND_STRING(
-            "Utilizza i pigmenti della sua coda per lasciare\n"
-            "segni inconfondibili. Ogni esemplare sviluppa\n"
-            "uno stile personale."),
+            "Utilizza i pigmenti della sua coda per\n"
+            "lasciare segni inconfondibili. Ogni\n"
+            "esemplare sviluppa uno stile personale."),
         .pokemonScale = 287, .pokemonOffset = 5, .trainerScale = 256, .trainerOffset = 0,
         .frontPic = gMonFrontPic_SmeargleAusonia, .frontPicSize = MON_COORDS_SIZE(64, 56), .frontPicYOffset = 6,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(1, 12), ANIMCMD_FRAME(0, 12), ANIMCMD_FRAME(1, 12), ANIMCMD_FRAME(0, 10),),
@@ -3474,8 +3474,8 @@ const struct SpeciesInfo gSpeciesInfo[] =
         .categoryName = _("Virtual"), .height = 8, .weight = 365,
         .description = COMPOUND_STRING(
             "Un'anomalia nei suoi dati gli permette di\n"
-            "attraversare brevemente la materia. La sua\n"
-            "presenza disturba i dispositivi elettronici."),
+            "attraversare brevemente la materia.\n"
+            "La sua presenza disturba l'elettronica."),
         .pokemonScale = 328, .pokemonOffset = 15, .trainerScale = 256, .trainerOffset = 0,
         .frontPic = gMonFrontPic_PorygonAusonia, .frontPicSize = MON_COORDS_SIZE(40, 40), .frontPicYOffset = 14,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(1, 10), ANIMCMD_FRAME(0, 10), ANIMCMD_FRAME(1, 10), ANIMCMD_FRAME(0, 10),),
@@ -3499,9 +3499,9 @@ const struct SpeciesInfo gSpeciesInfo[] =
         .bodyColor = BODY_COLOR_RED, .speciesName = _("Porygon2"), .cryId = CRY_PORYGON2, .natDexNum = NATIONAL_DEX_PORYGON2_AUSONIA,
         .categoryName = _("Virtual"), .height = 6, .weight = 325,
         .description = COMPOUND_STRING(
-            "Un aggiornamento ha stabilizzato parte della\n"
-            "sua struttura anomala. Rileva presenze\n"
-            "invisibili ai normali sensori."),
+            "Un aggiornamento ha stabilizzato\n"
+            "parte della sua struttura anomala. Rileva\n"
+            "presenze invisibili ai normali sensori."),
         .pokemonScale = 320, .pokemonOffset = 17, .trainerScale = 256, .trainerOffset = 0,
         .frontPic = gMonFrontPic_Porygon2Ausonia, .frontPicSize = MON_COORDS_SIZE(40, 40), .frontPicYOffset = 15,
         .frontAnimFrames = ANIM_FRAMES(ANIMCMD_FRAME(0, 15), ANIMCMD_FRAME(1, 15), ANIMCMD_FRAME(0, 15), ANIMCMD_FRAME(1, 15), ANIMCMD_FRAME(0, 10),),
