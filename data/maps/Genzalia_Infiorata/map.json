@@ -88,28 +88,28 @@
       "y": 43,
       "elevation": 3,
       "dest_map": "MAP_GENZALIA_PIAZZA",
-      "dest_warp_id": "8"
+      "dest_warp_id": "31"
     },
     {
       "x": 12,
       "y": 43,
       "elevation": 3,
       "dest_map": "MAP_GENZALIA_PIAZZA",
-      "dest_warp_id": "9"
+      "dest_warp_id": "32"
     },
     {
       "x": 13,
       "y": 43,
       "elevation": 3,
       "dest_map": "MAP_GENZALIA_PIAZZA",
-      "dest_warp_id": "10"
+      "dest_warp_id": "33"
     },
     {
       "x": 14,
       "y": 43,
       "elevation": 3,
       "dest_map": "MAP_GENZALIA_PIAZZA",
-      "dest_warp_id": "11"
+      "dest_warp_id": "34"
     },
     {
       "x": 2,
@@ -124,6 +124,34 @@
       "elevation": 3,
       "dest_map": "MAP_GENZALIA_INFIORATA_BOTTEGA",
       "dest_warp_id": "0"
+    },
+    {
+      "x": 11,
+      "y": 42,
+      "elevation": 3,
+      "dest_map": "MAP_GENZALIA_PIAZZA",
+      "dest_warp_id": "8"
+    },
+    {
+      "x": 12,
+      "y": 42,
+      "elevation": 3,
+      "dest_map": "MAP_GENZALIA_PIAZZA",
+      "dest_warp_id": "9"
+    },
+    {
+      "x": 13,
+      "y": 42,
+      "elevation": 3,
+      "dest_map": "MAP_GENZALIA_PIAZZA",
+      "dest_warp_id": "10"
+    },
+    {
+      "x": 14,
+      "y": 42,
+      "elevation": 3,
+      "dest_map": "MAP_GENZALIA_PIAZZA",
+      "dest_warp_id": "11"
     }
   ],
   "coord_events": [],

@@ -378,19 +378,61 @@
       "y": 26,
       "elevation": 3,
       "dest_map": "MAP_GENZALIA_CORSO",
-      "dest_warp_id": "11"
+      "dest_warp_id": "19"
     },
     {
       "x": 54,
       "y": 27,
       "elevation": 3,
       "dest_map": "MAP_GENZALIA_CORSO",
-      "dest_warp_id": "12"
+      "dest_warp_id": "20"
     },
     {
       "x": 54,
       "y": 28,
       "elevation": 3,
+      "dest_map": "MAP_GENZALIA_CORSO",
+      "dest_warp_id": "21"
+    },
+    {
+      "x": 8,
+      "y": 26,
+      "elevation": 0,
+      "dest_map": "MAP_LARICIA",
+      "dest_warp_id": "10"
+    },
+    {
+      "x": 8,
+      "y": 27,
+      "elevation": 0,
+      "dest_map": "MAP_LARICIA",
+      "dest_warp_id": "11"
+    },
+    {
+      "x": 8,
+      "y": 28,
+      "elevation": 0,
+      "dest_map": "MAP_LARICIA",
+      "dest_warp_id": "12"
+    },
+    {
+      "x": 53,
+      "y": 26,
+      "elevation": 0,
+      "dest_map": "MAP_GENZALIA_CORSO",
+      "dest_warp_id": "11"
+    },
+    {
+      "x": 53,
+      "y": 27,
+      "elevation": 0,
+      "dest_map": "MAP_GENZALIA_CORSO",
+      "dest_warp_id": "12"
+    },
+    {
+      "x": 53,
+      "y": 28,
+      "elevation": 0,
       "dest_map": "MAP_GENZALIA_CORSO",
       "dest_warp_id": "13"
     }

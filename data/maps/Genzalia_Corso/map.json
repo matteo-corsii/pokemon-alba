@@ -199,52 +199,108 @@
       "y": 18,
       "elevation": 3,
       "dest_map": "MAP_GALLORO",
-      "dest_warp_id": "9"
+      "dest_warp_id": "15"
     },
     {
       "x": 7,
       "y": 19,
       "elevation": 3,
       "dest_map": "MAP_GALLORO",
-      "dest_warp_id": "10"
+      "dest_warp_id": "16"
     },
     {
       "x": 7,
       "y": 20,
       "elevation": 3,
       "dest_map": "MAP_GALLORO",
-      "dest_warp_id": "11"
+      "dest_warp_id": "17"
     },
     {
       "x": 54,
       "y": 17,
       "elevation": 3,
       "dest_map": "MAP_GENZALIA_PIAZZA",
-      "dest_warp_id": "12"
+      "dest_warp_id": "22"
     },
     {
       "x": 54,
       "y": 18,
       "elevation": 3,
       "dest_map": "MAP_GENZALIA_PIAZZA",
-      "dest_warp_id": "13"
+      "dest_warp_id": "23"
     },
     {
       "x": 54,
       "y": 19,
       "elevation": 3,
       "dest_map": "MAP_GENZALIA_PIAZZA",
-      "dest_warp_id": "14"
+      "dest_warp_id": "24"
     },
     {
       "x": 54,
       "y": 20,
       "elevation": 3,
       "dest_map": "MAP_GENZALIA_PIAZZA",
-      "dest_warp_id": "15"
+      "dest_warp_id": "25"
     },
     {
       "x": 54,
+      "y": 21,
+      "elevation": 3,
+      "dest_map": "MAP_GENZALIA_PIAZZA",
+      "dest_warp_id": "26"
+    },
+    {
+      "x": 8,
+      "y": 18,
+      "elevation": 3,
+      "dest_map": "MAP_GALLORO",
+      "dest_warp_id": "9"
+    },
+    {
+      "x": 8,
+      "y": 19,
+      "elevation": 3,
+      "dest_map": "MAP_GALLORO",
+      "dest_warp_id": "10"
+    },
+    {
+      "x": 8,
+      "y": 20,
+      "elevation": 3,
+      "dest_map": "MAP_GALLORO",
+      "dest_warp_id": "11"
+    },
+    {
+      "x": 53,
+      "y": 17,
+      "elevation": 3,
+      "dest_map": "MAP_GENZALIA_PIAZZA",
+      "dest_warp_id": "12"
+    },
+    {
+      "x": 53,
+      "y": 18,
+      "elevation": 3,
+      "dest_map": "MAP_GENZALIA_PIAZZA",
+      "dest_warp_id": "13"
+    },
+    {
+      "x": 53,
+      "y": 19,
+      "elevation": 3,
+      "dest_map": "MAP_GENZALIA_PIAZZA",
+      "dest_warp_id": "14"
+    },
+    {
+      "x": 53,
+      "y": 20,
+      "elevation": 3,
+      "dest_map": "MAP_GENZALIA_PIAZZA",
+      "dest_warp_id": "15"
+    },
+    {
+      "x": 53,
       "y": 21,
       "elevation": 3,
       "dest_map": "MAP_GENZALIA_PIAZZA",
