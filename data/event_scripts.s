@@ -224,6 +224,8 @@ gStdScripts_End::
 	.include "data/maps/Genzalia_Piazza_Condominio2_2F/scripts.inc"
 	.include "data/maps/Genzalia_Piazza_Condominio3F/scripts.inc"
 	.include "data/maps/Genzalia_Piazza_Condominio3_2F/scripts.inc"
+	.include "data/maps/Genzalia_Piazza_Condominio4F/scripts.inc"
+	.include "data/maps/Genzalia_Piazza_Condominio4_2F/scripts.inc"
 	.include "data/maps/Genzalia_Piazza_Forno/scripts.inc"
 	.include "data/maps/Genzalia_Piazza_Bar/scripts.inc"
 	.include "data/maps/Genzalia_Infiorata_UfficioComunale/scripts.inc"

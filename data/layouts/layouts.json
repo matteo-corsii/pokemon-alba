@@ -10288,6 +10288,28 @@
       "layout_version": "emerald"
     },
     {
+      "id": "LAYOUT_GENZALIA_PIAZZA_CONDOMINIO4F",
+      "name": "Genzalia_Piazza_Condominio4F_Layout",
+      "width": 14,
+      "height": 8,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_GenericBuilding",
+      "border_filepath": "data/layouts/Genzalia_Piazza_Condominio4F/border.bin",
+      "blockdata_filepath": "data/layouts/Genzalia_Piazza_Condominio4F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_GENZALIA_PIAZZA_CONDOMINIO4_2F",
+      "name": "Genzalia_Piazza_Condominio4_2F_Layout",
+      "width": 14,
+      "height": 8,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_GenericBuilding",
+      "border_filepath": "data/layouts/Genzalia_Piazza_Condominio4_2F/border.bin",
+      "blockdata_filepath": "data/layouts/Genzalia_Piazza_Condominio4_2F/map.bin",
+      "layout_version": "emerald"
+    },
+    {
       "id": "LAYOUT_GENZALIA_PIAZZA_FORNO",
       "name": "Genzalia_Piazza_Forno_Layout",
       "width": 15,
