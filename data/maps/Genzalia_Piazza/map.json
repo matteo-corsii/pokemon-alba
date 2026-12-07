@@ -192,7 +192,7 @@
       "x": 33,
       "y": 31,
       "elevation": 0,
-      "dest_map": "MAP_GENZALIA_PIAZZA_CONDOMINIO4F",
+      "dest_map": "MAP_GENZALIA_PIAZZA_CONDOMINIO2F",
       "dest_warp_id": "1"
     },
     {
@@ -206,7 +206,7 @@
       "x": 14,
       "y": 31,
       "elevation": 0,
-      "dest_map": "MAP_GENZALIA_PIAZZA_CONDOMINIO3F",
+      "dest_map": "MAP_GENZALIA_PIAZZA_CONDOMINIO4F",
       "dest_warp_id": "1"
     },
     {

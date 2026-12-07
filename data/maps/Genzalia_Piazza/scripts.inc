@@ -64,6 +64,8 @@ Genzalia_Piazza_EventScript_Lauro::
 
 Genzalia_Piazza_EventScript_StartInfiorata::
 	lockall
+	clearflag FLAG_HIDE_GENZALIA_PIAZZA_LAURO
+	addobject LOCALID_GENZALIA_PIAZZA_LAURO
 	applymovement LOCALID_PLAYER, Common_Movement_FaceUp
 	applymovement LOCALID_GENZALIA_PIAZZA_NICO, Common_Movement_FacePlayer
 	applymovement LOCALID_GENZALIA_PIAZZA_LIA, Common_Movement_FacePlayer
@@ -101,8 +103,6 @@ Genzalia_Piazza_EventScript_AfterLoss::
 
 Genzalia_Piazza_EventScript_GiveExpShare::
 	setvar VAR_GENZALIA_INFIORATA_STATE, 1
-	clearflag FLAG_HIDE_GENZALIA_PIAZZA_LAURO
-	addobject LOCALID_GENZALIA_PIAZZA_LAURO
 	applymovement LOCALID_GENZALIA_PIAZZA_LAURO, Common_Movement_FacePlayer
 	waitmovement 0
 	msgbox Genzalia_Piazza_Text_LauroArrival, MSGBOX_DEFAULT
