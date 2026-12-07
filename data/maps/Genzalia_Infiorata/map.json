@@ -1,0 +1,163 @@
+{
+  "id": "MAP_GENZALIA_INFIORATA",
+  "name": "Genzalia_Infiorata",
+  "layout": "LAYOUT_GENZALIA_INFIORATA",
+  "music": "MUS_ROUTE101",
+  "region_map_section": "MAPSEC_GENZALIA",
+  "requires_flash": false,
+  "weather": "WEATHER_SUNNY",
+  "map_type": "MAP_TYPE_TOWN",
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": null,
+  "object_events": [
+    {
+      "local_id": "LOCALID_GENZALIA_INFIORATA_INFIORATRICE",
+      "graphics_id": "OBJ_EVENT_GFX_WOMAN_2",
+      "x": 5,
+      "y": 10,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Genzalia_Infiorata_EventScript_Infioratrice",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_GENZALIA_INFIORATA_ANZIANA",
+      "graphics_id": "OBJ_EVENT_GFX_OLD_WOMAN",
+      "x": 20,
+      "y": 10,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Genzalia_Infiorata_EventScript_Anziana",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_GENZALIA_INFIORATA_BAMBINA",
+      "graphics_id": "OBJ_EVENT_GFX_LITTLE_GIRL",
+      "x": 5,
+      "y": 25,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Genzalia_Infiorata_EventScript_Bambina",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_GENZALIA_INFIORATA_GIOVANE",
+      "graphics_id": "OBJ_EVENT_GFX_YOUNGSTER",
+      "x": 20,
+      "y": 25,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Genzalia_Infiorata_EventScript_Giovane",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_GENZALIA_INFIORATA_VISITATORE",
+      "graphics_id": "OBJ_EVENT_GFX_GENTLEMAN",
+      "x": 5,
+      "y": 35,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Genzalia_Infiorata_EventScript_Visitatore",
+      "flag": "0"
+    }
+  ],
+  "warp_events": [
+    {
+      "x": 11,
+      "y": 43,
+      "elevation": 3,
+      "dest_map": "MAP_GENZALIA_PIAZZA",
+      "dest_warp_id": "31"
+    },
+    {
+      "x": 12,
+      "y": 43,
+      "elevation": 3,
+      "dest_map": "MAP_GENZALIA_PIAZZA",
+      "dest_warp_id": "32"
+    },
+    {
+      "x": 13,
+      "y": 43,
+      "elevation": 3,
+      "dest_map": "MAP_GENZALIA_PIAZZA",
+      "dest_warp_id": "33"
+    },
+    {
+      "x": 14,
+      "y": 43,
+      "elevation": 3,
+      "dest_map": "MAP_GENZALIA_PIAZZA",
+      "dest_warp_id": "34"
+    },
+    {
+      "x": 2,
+      "y": 38,
+      "elevation": 3,
+      "dest_map": "MAP_GENZALIA_INFIORATA_UFFICIOCOMUNALE",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 23,
+      "y": 38,
+      "elevation": 3,
+      "dest_map": "MAP_GENZALIA_INFIORATA_BOTTEGA",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 11,
+      "y": 42,
+      "elevation": 3,
+      "dest_map": "MAP_GENZALIA_PIAZZA",
+      "dest_warp_id": "8"
+    },
+    {
+      "x": 12,
+      "y": 42,
+      "elevation": 3,
+      "dest_map": "MAP_GENZALIA_PIAZZA",
+      "dest_warp_id": "9"
+    },
+    {
+      "x": 13,
+      "y": 42,
+      "elevation": 3,
+      "dest_map": "MAP_GENZALIA_PIAZZA",
+      "dest_warp_id": "10"
+    },
+    {
+      "x": 14,
+      "y": 42,
+      "elevation": 3,
+      "dest_map": "MAP_GENZALIA_PIAZZA",
+      "dest_warp_id": "11"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": [],
+  "allow_cycling": true,
+  "allow_escaping": false,
+  "allow_running": true,
+  "region": "REGION_HOENN"
+}

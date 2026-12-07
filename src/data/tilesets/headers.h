@@ -65,7 +65,7 @@ const struct Tileset gTileset_PortaPretoria =
 
 const struct Tileset gTileset_PonteValleLaricia =
 {
-    .isCompressed = TRUE,
+    .isCompressed = FALSE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_PonteValleLaricia,
     .palettes = gTilesetPalettes_PonteValleLaricia,
@@ -252,7 +252,7 @@ const struct Tileset gTileset_Laricia =
 
 const struct Tileset gTileset_LariciaPonte =
 {
-    .isCompressed = TRUE,
+    .isCompressed = FALSE,
     .isSecondary = TRUE,
     .tiles = gTilesetTiles_LariciaPonte,
     .palettes = gTilesetPalettes_LariciaPonte,
@@ -445,6 +445,28 @@ const struct Tileset gTileset_Facility =
     .palettes = gTilesetPalettes_Facility,
     .metatiles = gMetatiles_Facility,
     .metatileAttributes = gMetatileAttributes_Facility,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_GenzaliaBassa =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_GenzaliaBassa,
+    .palettes = gTilesetPalettes_GenzaliaBassa,
+    .metatiles = gMetatiles_GenzaliaBassa,
+    .metatileAttributes = gMetatileAttributes_GenzaliaBassa,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_GenzaliaBassaBottega =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_Shop,
+    .palettes = gTilesetPalettes_Shop,
+    .metatiles = gMetatiles_Shop,
+    .metatileAttributes = gMetatileAttributes_GenzaliaBassaBottega,
     .callback = NULL,
 };
 

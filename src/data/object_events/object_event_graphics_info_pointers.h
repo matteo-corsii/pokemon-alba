@@ -667,6 +667,7 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_CINGERM]                = &gObjectEventGraphicsInfo_Cingerm,
     [OBJ_EVENT_GFX_ARDEINO]                = &gObjectEventGraphicsInfo_Ardeino,
     [OBJ_EVENT_GFX_SERBRACE]               = &gObjectEventGraphicsInfo_Serbrace,
+    [OBJ_EVENT_GFX_BOY]                    = &gObjectEventGraphicsInfo_Boy,
 
 #if IS_FRLG
     [OBJ_EVENT_GFX_RED_NORMAL] =               &gObjectEventGraphicsInfo_RedNormal,
@@ -686,7 +687,6 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_LITTLE_BOY_FRLG]          = &gObjectEventGraphicsInfo_LittleBoyFrlg,
     [OBJ_EVENT_GFX_LITTLE_GIRL_FRLG]         = &gObjectEventGraphicsInfo_LittleGirlFrlg,
     [OBJ_EVENT_GFX_YOUNGSTER_FRLG]           = &gObjectEventGraphicsInfo_YoungsterFrlg,
-    [OBJ_EVENT_GFX_BOY]                      = &gObjectEventGraphicsInfo_Boy,
     [OBJ_EVENT_GFX_BUG_CATCHER_FRLG]         = &gObjectEventGraphicsInfo_BugCatcherFrlg,
     [OBJ_EVENT_GFX_LASS_FRLG]                = &gObjectEventGraphicsInfo_LassFrlg,
     [OBJ_EVENT_GFX_WOMAN_1_FRLG]             = &gObjectEventGraphicsInfo_Woman1Frlg,
