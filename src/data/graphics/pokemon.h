@@ -285,6 +285,13 @@ const u16 gMonPalette_Luscinco[] = INCGFX_U16("graphics/pokemon/luscinco/normal.
 const u32 gMonBackPic_Luscinco[] = INCGFX_U32("graphics/pokemon/luscinco/back.png", ".4bpp.smol");
 const u16 gMonShinyPalette_Luscinco[] = INCGFX_U16("graphics/pokemon/luscinco/shiny.pal", ".gbapal");
 const u8 gMonIcon_Luscinco[] = INCGFX_U8("graphics/pokemon/luscinco/icon.png", ".4bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+const u32 gObjectEventPic_Luscinco[] = INCGFX_COMP("graphics/pokemon/luscinco/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+#if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
+const u16 gOverworldPalette_Luscinco[] = INCGFX_U16("graphics/pokemon/luscinco/overworld_normal.pal", ".gbapal");
+const u16 gShinyOverworldPalette_Luscinco[] = INCGFX_U16("graphics/pokemon/luscinco/overworld_shiny.pal", ".gbapal");
+#endif
+#endif
 const u32 gMonFrontPic_Luscerp[] = INCGFX_U32("graphics/pokemon/luscerp/anim_front.png", ".4bpp.smol");
 const u16 gMonPalette_Luscerp[] = INCGFX_U16("graphics/pokemon/luscerp/normal.pal", ".gbapal");
 const u32 gMonBackPic_Luscerp[] = INCGFX_U32("graphics/pokemon/luscerp/back.png", ".4bpp.smol");

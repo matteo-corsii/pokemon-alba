@@ -11,6 +11,10 @@ static const struct SpriteFrameImage sPicTable_Lenghelis[] = {
     overworld_ascending_frames(gObjectEventPic_Lenghelis, 4, 4),
 };
 
+static const struct SpriteFrameImage sPicTable_Luscinco[] = {
+    overworld_ascending_frames(gObjectEventPic_Luscinco, 4, 4),
+};
+
 static const struct SpriteFrameImage sPicTable_Frascotto[] = {
     overworld_ascending_frames(gObjectEventPic_Frascotto, 8, 8),
 };

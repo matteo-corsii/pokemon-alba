@@ -2586,7 +2586,11 @@ const struct SpeciesInfo gSpeciesInfo[] =
             "coda e fugge rapido tra l'erba."),
         .pokemonScale = 300, .pokemonOffset = 10, .trainerScale = 256, .trainerOffset = 0,
         .frontPic = gMonFrontPic_Luscinco, .frontPicSize = MON_COORDS_SIZE(64, 64),
-        .frontPicYOffset = 4, .frontAnimFrames = sAnims_SingleFramePlaceHolder,
+        .frontPicYOffset = 4, .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 30),
+            ANIMCMD_FRAME(1, 30),
+            ANIMCMD_FRAME(0, 20),
+        ),
         .frontAnimId = ANIM_H_SLIDE, .backPic = gMonBackPic_Luscinco,
         .backPicSize = MON_COORDS_SIZE(64, 64), .backPicYOffset = 4,
         .backAnimId = BACK_ANIM_H_SLIDE, .palette = gMonPalette_Luscinco,
@@ -2594,8 +2598,8 @@ const struct SpeciesInfo gSpeciesInfo[] =
         .iconPalIndex = 1, .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(0, 4, SHADOW_SIZE_M)
         FOOTPRINT(Treecko)
-        OVERWORLD(sPicTable_Treecko, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
-            sAnimTable_Following, gOverworldPalette_Treecko, gShinyOverworldPalette_Treecko)
+        OVERWORLD(sPicTable_Luscinco, SIZE_32x32, SHADOW_SIZE_M, TRACKS_FOOT,
+            sAnimTable_Following, gOverworldPalette_Luscinco, gShinyOverworldPalette_Luscinco)
         .levelUpLearnset = sLuscincoLevelUpLearnset, .teachingType = EXPLICIT_TEACHABLES,
         .teachableLearnset = sLuscincoTeachableLearnset, .eggMoveLearnset = sLuscincoEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 24, SPECIES_LUSCERP}),
