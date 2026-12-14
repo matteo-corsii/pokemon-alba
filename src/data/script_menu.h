@@ -994,6 +994,36 @@ static const struct MenuAction sMultichoiceList_GameCornerCoinPurchaseCounter[] 
     {gText_Exit}
 };
 
+static const struct MenuAction sMultichoiceList_GenzaliaFantasyPubCoins[] = {
+    {COMPOUND_STRING("{FONT_SMALL} 50 COINS{CLEAR_TO 69}¥500")},
+    {COMPOUND_STRING("500 COINS{CLEAR_TO 64}¥5,000")},
+    {gText_Exit}
+};
+
+static const struct MenuAction sMultichoiceList_GenzaliaFantasyPubPokemon[] = {
+    {COMPOUND_STRING("SCRAGGY{CLEAR_TO 78}{FONT_SMALL}800 COINS")},
+    {COMPOUND_STRING("SNEASEL{CLEAR_TO 78}{FONT_SMALL}2,000 COINS")},
+    {COMPOUND_STRING("SNEASEL-H{CLEAR_TO 78}{FONT_SMALL}2,000 COINS")},
+    {gText_Exit}
+};
+
+static const struct MenuAction sMultichoiceList_GenzaliaFantasyPubPrizes[] = {
+    {COMPOUND_STRING("POKEMON")},
+    {COMPOUND_STRING("MT")},
+    {COMPOUND_STRING("STRUMENTI")},
+    {gText_Exit}
+};
+
+static const struct MenuAction sMultichoiceList_GenzaliaFantasyPubTMs[] = {
+    {COMPOUND_STRING("DOPPIOTEAM{CLEAR_TO 72}{FONT_SMALL}1,500 COINS")},
+    {COMPOUND_STRING("PSICHICO{CLEAR_TO 72}{FONT_SMALL}3,500 COINS")},
+    {COMPOUND_STRING("LANCIAFIAMME{CLEAR_TO 72}{FONT_SMALL}4,000 COINS")},
+    {COMPOUND_STRING("FULMINE{CLEAR_TO 72}{FONT_SMALL}4,000 COINS")},
+    {COMPOUND_STRING("GELORAGGIO{CLEAR_TO 72}{FONT_SMALL}4,000 COINS")},
+    {COMPOUND_STRING("PALLA OMBRA{CLEAR_TO 72}{FONT_SMALL}4,500 COINS")},
+    {gText_Exit}
+};
+
 static const struct MenuAction sMultichoiceList_LinkedDirectUnion[] = {
     {COMPOUND_STRING("LINKED GAME PLAY")},
     {COMPOUND_STRING("DIRECT CORNER")},
@@ -1309,6 +1339,10 @@ static const struct MultichoiceListStruct sMultichoiceLists[] =
     [MULTI_GAME_CORNER_BATTLE_ITEM_PRIZES] = MULTICHOICE(sMultichoiceList_GameCornerBattleItemPrizes),
     [MULTI_DEPT_STORE_ELEVATOR]            = MULTICHOICE(sMultichoiceList_DeptStoreElevator),
     [MULTI_GAME_CORNER_COIN_PURCHASE_COUNTER] = MULTICHOICE(sMultichoiceList_GameCornerCoinPurchaseCounter),
+    [MULTI_GENZALIA_FANTASY_PUB_COINS]       = MULTICHOICE(sMultichoiceList_GenzaliaFantasyPubCoins),
+    [MULTI_GENZALIA_FANTASY_PUB_POKEMON]     = MULTICHOICE(sMultichoiceList_GenzaliaFantasyPubPokemon),
+    [MULTI_GENZALIA_FANTASY_PUB_PRIZES]      = MULTICHOICE(sMultichoiceList_GenzaliaFantasyPubPrizes),
+    [MULTI_GENZALIA_FANTASY_PUB_TMS]         = MULTICHOICE(sMultichoiceList_GenzaliaFantasyPubTMs),
     [MULTI_LINKED_DIRECT_UNION]         = MULTICHOICE(sMultichoiceList_LinkedDirectUnion),
     [MULTI_CELADON_VENDING_MACHINE]           = MULTICHOICE(sMultichoiceList_CeladonVendingMachine),
     [MULTI_THIRSTY_GIRL_FRESH_WATER]                   = MULTICHOICE(sMultichoiceList_ThirstyGirlFreshWater),

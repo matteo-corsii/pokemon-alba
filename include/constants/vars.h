@@ -273,6 +273,7 @@
 #define VAR_ORIGINAL_STARTER_PERSONALITY_LO               0x40FB
 #define VAR_ORIGINAL_STARTER_PERSONALITY_HI               0x40FC
 #define VAR_UNUSED_0x40FD                                0x40FD // Unused Var
+#define VAR_GENZALIA_INFIORATA_STATE                     VAR_UNUSED_0x40FD
 #define VAR_UNUSED_0x40FE                                0x40FE // Unused Var
 #define VAR_UNUSED_0x40FF                                0x40FF // Unused Var
 

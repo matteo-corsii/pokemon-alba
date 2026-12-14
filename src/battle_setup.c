@@ -1047,6 +1047,8 @@ u16 GetTrainerFlagId(u16 trainerId)
         return FLAG_TRAINER_LARICIA_GYM_TRAINER_4;
     case TRAINER_AUGUSTO:
         return FLAG_TRAINER_AUGUSTO;
+    case TRAINER_MARTA:
+        return FLAG_TRAINER_MARTA;
     }
 #endif
     return TRAINER_FLAGS_START + trainerId;

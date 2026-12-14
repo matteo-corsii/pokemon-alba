@@ -293,7 +293,19 @@ TEST("Ausonia starter IDs are append-only and distinct")
     EXPECT_EQ(SPECIES_CARPULETUM, SPECIES_FRASCOTTO + 1);
     EXPECT_EQ(SPECIES_LUTELLUS, SPECIES_CARPULETUM + 1);
     EXPECT_EQ(SPECIES_SUDOWOODO_AUSONIA, SPECIES_LUTELLUS + 1);
-    EXPECT_EQ(SPECIES_EGG, SPECIES_SUDOWOODO_AUSONIA + 1);
+    EXPECT_EQ(SPECIES_BUDEW_AUSONIA, SPECIES_SUDOWOODO_AUSONIA + 1);
+    EXPECT_EQ(SPECIES_ROSELIA_AUSONIA, SPECIES_BUDEW_AUSONIA + 1);
+    EXPECT_EQ(SPECIES_ROSERADE_AUSONIA, SPECIES_ROSELIA_AUSONIA + 1);
+    EXPECT_EQ(SPECIES_ODDISH_AUSONIA, SPECIES_ROSERADE_AUSONIA + 1);
+    EXPECT_EQ(SPECIES_GLOOM_AUSONIA, SPECIES_ODDISH_AUSONIA + 1);
+    EXPECT_EQ(SPECIES_VILEPLUME_AUSONIA, SPECIES_GLOOM_AUSONIA + 1);
+    EXPECT_EQ(SPECIES_TRUBBISH_AUSONIA, SPECIES_VILEPLUME_AUSONIA + 1);
+    EXPECT_EQ(SPECIES_GARBODOR_AUSONIA, SPECIES_TRUBBISH_AUSONIA + 1);
+    EXPECT_EQ(SPECIES_SMEARGLE_AUSONIA, SPECIES_GARBODOR_AUSONIA + 1);
+    EXPECT_EQ(SPECIES_PORYGON_AUSONIA, SPECIES_SMEARGLE_AUSONIA + 1);
+    EXPECT_EQ(SPECIES_PORYGON2_AUSONIA, SPECIES_PORYGON_AUSONIA + 1);
+    EXPECT_EQ(SPECIES_PORYGON_Z_AUSONIA, SPECIES_PORYGON2_AUSONIA + 1);
+    EXPECT_EQ(SPECIES_EGG, SPECIES_PORYGON_Z_AUSONIA + 1);
     EXPECT_EQ(NUM_SPECIES, SPECIES_EGG);
 
     EXPECT_EQ(NATIONAL_DEX_PECHARUNT, 1025);
@@ -344,7 +356,19 @@ TEST("Ausonia starter IDs are append-only and distinct")
     EXPECT_EQ(NATIONAL_DEX_CARPULETUM, NATIONAL_DEX_FRASCOTTO + 1);
     EXPECT_EQ(NATIONAL_DEX_LUTELLUS, NATIONAL_DEX_CARPULETUM + 1);
     EXPECT_EQ(NATIONAL_DEX_SUDOWOODO_AUSONIA, NATIONAL_DEX_LUTELLUS + 1);
-    EXPECT_EQ(NATIONAL_DEX_COUNT, NATIONAL_DEX_SUDOWOODO_AUSONIA);
+    EXPECT_EQ(NATIONAL_DEX_BUDEW_AUSONIA, NATIONAL_DEX_SUDOWOODO_AUSONIA + 1);
+    EXPECT_EQ(NATIONAL_DEX_ROSELIA_AUSONIA, NATIONAL_DEX_BUDEW_AUSONIA + 1);
+    EXPECT_EQ(NATIONAL_DEX_ROSERADE_AUSONIA, NATIONAL_DEX_ROSELIA_AUSONIA + 1);
+    EXPECT_EQ(NATIONAL_DEX_ODDISH_AUSONIA, NATIONAL_DEX_ROSERADE_AUSONIA + 1);
+    EXPECT_EQ(NATIONAL_DEX_GLOOM_AUSONIA, NATIONAL_DEX_ODDISH_AUSONIA + 1);
+    EXPECT_EQ(NATIONAL_DEX_VILEPLUME_AUSONIA, NATIONAL_DEX_GLOOM_AUSONIA + 1);
+    EXPECT_EQ(NATIONAL_DEX_TRUBBISH_AUSONIA, NATIONAL_DEX_VILEPLUME_AUSONIA + 1);
+    EXPECT_EQ(NATIONAL_DEX_GARBODOR_AUSONIA, NATIONAL_DEX_TRUBBISH_AUSONIA + 1);
+    EXPECT_EQ(NATIONAL_DEX_SMEARGLE_AUSONIA, NATIONAL_DEX_GARBODOR_AUSONIA + 1);
+    EXPECT_EQ(NATIONAL_DEX_PORYGON_AUSONIA, NATIONAL_DEX_SMEARGLE_AUSONIA + 1);
+    EXPECT_EQ(NATIONAL_DEX_PORYGON2_AUSONIA, NATIONAL_DEX_PORYGON_AUSONIA + 1);
+    EXPECT_EQ(NATIONAL_DEX_PORYGON_Z_AUSONIA, NATIONAL_DEX_PORYGON2_AUSONIA + 1);
+    EXPECT_EQ(NATIONAL_DEX_COUNT, NATIONAL_DEX_PORYGON_Z_AUSONIA);
 
     EXPECT_EQ(StringCompare(GetSpeciesName(SPECIES_CINGERM), COMPOUND_STRING("Cingerm")), 0);
     EXPECT_EQ(StringCompare(GetSpeciesName(SPECIES_ROVASCO), COMPOUND_STRING("Rovasco")), 0);
@@ -390,11 +414,20 @@ TEST("Ausonia starter IDs are append-only and distinct")
     EXPECT_EQ(StringCompare(GetSpeciesName(SPECIES_BRONZOVERRO), COMPOUND_STRING("Bronzoverro")), 0);
     EXPECT_EQ(StringCompare(GetSpeciesName(SPECIES_FRASCHIETTO), COMPOUND_STRING("Fraschietto")), 0);
     EXPECT_EQ(StringCompare(GetSpeciesName(SPECIES_FRASCOTTO), COMPOUND_STRING("Frascotto")), 0);
+    EXPECT_EQ(StringCompare(GetSpeciesName(SPECIES_ODDISH_AUSONIA), COMPOUND_STRING("Oddish")), 0);
+    EXPECT_EQ(StringCompare(GetSpeciesName(SPECIES_GLOOM_AUSONIA), COMPOUND_STRING("Gloom")), 0);
+    EXPECT_EQ(StringCompare(GetSpeciesName(SPECIES_VILEPLUME_AUSONIA), COMPOUND_STRING("Vileplume")), 0);
+    EXPECT_EQ(StringCompare(GetSpeciesName(SPECIES_TRUBBISH_AUSONIA), COMPOUND_STRING("Trubbish")), 0);
+    EXPECT_EQ(StringCompare(GetSpeciesName(SPECIES_GARBODOR_AUSONIA), COMPOUND_STRING("Garbodor")), 0);
+    EXPECT_EQ(StringCompare(GetSpeciesName(SPECIES_SMEARGLE_AUSONIA), COMPOUND_STRING("Smeargle")), 0);
+    EXPECT_EQ(StringCompare(GetSpeciesName(SPECIES_PORYGON_AUSONIA), COMPOUND_STRING("Porygon")), 0);
+    EXPECT_EQ(StringCompare(GetSpeciesName(SPECIES_PORYGON2_AUSONIA), COMPOUND_STRING("Porygon2")), 0);
+    EXPECT_EQ(StringCompare(GetSpeciesName(SPECIES_PORYGON_Z_AUSONIA), COMPOUND_STRING("Porygon-Z")), 0);
 }
 
 TEST("Ausonia Regional Dex uses the canonical data table")
 {
-    EXPECT_EQ(AUSONIA_DEX_COUNT, 47);
+    EXPECT_EQ(AUSONIA_DEX_COUNT, 59);
     EXPECT_EQ(SpeciesToAusoniaPokedexNum(SPECIES_CINGERM), 1);
     EXPECT_EQ(SpeciesToAusoniaPokedexNum(SPECIES_SELVAZANNA), 3);
     EXPECT_EQ(SpeciesToAusoniaPokedexNum(SPECIES_ARDEINO), 7);
@@ -403,6 +436,18 @@ TEST("Ausonia Regional Dex uses the canonical data table")
     EXPECT_EQ(SpeciesToAusoniaPokedexNum(SPECIES_LUTELLUS), 38);
     EXPECT_EQ(SpeciesToAusoniaPokedexNum(SPECIES_FRASCOTTO), 46);
     EXPECT_EQ(SpeciesToAusoniaPokedexNum(SPECIES_SUDOWOODO_AUSONIA), 47);
+    EXPECT_EQ(SpeciesToAusoniaPokedexNum(SPECIES_BUDEW_AUSONIA), 48);
+    EXPECT_EQ(SpeciesToAusoniaPokedexNum(SPECIES_ROSELIA_AUSONIA), 49);
+    EXPECT_EQ(SpeciesToAusoniaPokedexNum(SPECIES_ROSERADE_AUSONIA), 50);
+    EXPECT_EQ(SpeciesToAusoniaPokedexNum(SPECIES_ODDISH_AUSONIA), 51);
+    EXPECT_EQ(SpeciesToAusoniaPokedexNum(SPECIES_GLOOM_AUSONIA), 52);
+    EXPECT_EQ(SpeciesToAusoniaPokedexNum(SPECIES_VILEPLUME_AUSONIA), 53);
+    EXPECT_EQ(SpeciesToAusoniaPokedexNum(SPECIES_TRUBBISH_AUSONIA), 54);
+    EXPECT_EQ(SpeciesToAusoniaPokedexNum(SPECIES_GARBODOR_AUSONIA), 55);
+    EXPECT_EQ(SpeciesToAusoniaPokedexNum(SPECIES_SMEARGLE_AUSONIA), 56);
+    EXPECT_EQ(SpeciesToAusoniaPokedexNum(SPECIES_PORYGON_AUSONIA), 57);
+    EXPECT_EQ(SpeciesToAusoniaPokedexNum(SPECIES_PORYGON2_AUSONIA), 58);
+    EXPECT_EQ(SpeciesToAusoniaPokedexNum(SPECIES_PORYGON_Z_AUSONIA), 59);
     EXPECT_EQ(SpeciesToAusoniaPokedexNum(SPECIES_PIKACHU), 0);
 
     EXPECT_EQ(AusoniaToNationalOrder(0), NATIONAL_DEX_NONE);
@@ -411,6 +456,18 @@ TEST("Ausonia Regional Dex uses the canonical data table")
     EXPECT_EQ(AusoniaToNationalOrder(38), NATIONAL_DEX_LUTELLUS);
     EXPECT_EQ(AusoniaToNationalOrder(46), NATIONAL_DEX_FRASCOTTO);
     EXPECT_EQ(AusoniaToNationalOrder(47), NATIONAL_DEX_SUDOWOODO_AUSONIA);
+    EXPECT_EQ(AusoniaToNationalOrder(48), NATIONAL_DEX_BUDEW_AUSONIA);
+    EXPECT_EQ(AusoniaToNationalOrder(49), NATIONAL_DEX_ROSELIA_AUSONIA);
+    EXPECT_EQ(AusoniaToNationalOrder(50), NATIONAL_DEX_ROSERADE_AUSONIA);
+    EXPECT_EQ(AusoniaToNationalOrder(51), NATIONAL_DEX_ODDISH_AUSONIA);
+    EXPECT_EQ(AusoniaToNationalOrder(52), NATIONAL_DEX_GLOOM_AUSONIA);
+    EXPECT_EQ(AusoniaToNationalOrder(53), NATIONAL_DEX_VILEPLUME_AUSONIA);
+    EXPECT_EQ(AusoniaToNationalOrder(54), NATIONAL_DEX_TRUBBISH_AUSONIA);
+    EXPECT_EQ(AusoniaToNationalOrder(55), NATIONAL_DEX_GARBODOR_AUSONIA);
+    EXPECT_EQ(AusoniaToNationalOrder(56), NATIONAL_DEX_SMEARGLE_AUSONIA);
+    EXPECT_EQ(AusoniaToNationalOrder(57), NATIONAL_DEX_PORYGON_AUSONIA);
+    EXPECT_EQ(AusoniaToNationalOrder(58), NATIONAL_DEX_PORYGON2_AUSONIA);
+    EXPECT_EQ(AusoniaToNationalOrder(59), NATIONAL_DEX_PORYGON_Z_AUSONIA);
     EXPECT_EQ(AusoniaToNationalOrder(AUSONIA_DEX_COUNT + 1), NATIONAL_DEX_NONE);
 }
 
@@ -1760,7 +1817,7 @@ TEST("Ausonia early falcon fauna teachables Egg Moves graphics and auxiliary pla
         EXPECT_EQ((u32)info->cryId, (u32)placeholder->cryId);
         EXPECT_EQ(info->frontAnimId, placeholder->frontAnimId);
         EXPECT_EQ(info->backAnimId, placeholder->backAnimId);
-        EXPECT_EQ(info->enemyMonElevation, placeholder->enemyMonElevation);
+        EXPECT_EQ((u32)info->enemyMonElevation, (u32)placeholder->enemyMonElevation);
         EXPECT_EQ(info->enemyShadowXOffset, placeholder->enemyShadowXOffset);
         EXPECT_EQ(info->enemyShadowYOffset, placeholder->enemyShadowYOffset);
         EXPECT_EQ((u32)info->enemyShadowSize, (u32)placeholder->enemyShadowSize);
@@ -1805,7 +1862,7 @@ TEST("Ausonia early magpie fauna graphics retain only approved auxiliary placeho
         EXPECT(info->frontAnimFrames != placeholder->frontAnimFrames);
         EXPECT_EQ(info->frontAnimId, placeholder->frontAnimId);
         EXPECT_EQ(info->backAnimId, placeholder->backAnimId);
-        EXPECT_EQ(info->enemyMonElevation, placeholder->enemyMonElevation);
+        EXPECT_EQ((u32)info->enemyMonElevation, (u32)placeholder->enemyMonElevation);
         EXPECT_EQ(info->enemyShadowXOffset, placeholder->enemyShadowXOffset);
         EXPECT_EQ(info->enemyShadowYOffset, placeholder->enemyShadowYOffset);
         EXPECT_EQ((u32)info->enemyShadowSize, (u32)placeholder->enemyShadowSize);

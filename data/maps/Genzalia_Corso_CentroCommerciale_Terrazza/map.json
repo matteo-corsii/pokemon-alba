@@ -1,0 +1,56 @@
+{
+  "id": "MAP_GENZALIA_CORSO_CENTRO_COMMERCIALE_TERRAZZA",
+  "name": "Genzalia_Corso_CentroCommerciale_Terrazza",
+  "layout": "LAYOUT_GENZALIA_CORSO_CENTRO_COMMERCIALE_TERRAZZA",
+  "music": "MUS_LILYCOVE",
+  "region_map_section": "MAPSEC_GENZALIA",
+  "requires_flash": false,
+  "weather": "WEATHER_NONE",
+  "map_type": "MAP_TYPE_INDOOR",
+  "show_map_name": false,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": null,
+  "object_events": [
+    {
+      "graphics_id": "OBJ_EVENT_GFX_MAN_2",
+      "x": 4,
+      "y": 4,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Genzalia_Corso_CentroCommerciale_Terrazza_EventScript_Signore",
+      "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_MAN_3",
+      "x": 7,
+      "y": 5,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_WANDER_LEFT_AND_RIGHT",
+      "movement_range_x": 1,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Genzalia_Corso_CentroCommerciale_Terrazza_EventScript_VisitatoreAssetato",
+      "flag": "0"
+    }
+  ],
+  "warp_events": [
+    {
+      "x": 13,
+      "y": 3,
+      "elevation": 0,
+      "dest_map": "MAP_GENZALIA_CORSO_CENTRO_COMMERCIALE_5F",
+      "dest_warp_id": "2"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": [],
+  "allow_cycling": false,
+  "allow_escaping": false,
+  "allow_running": false,
+  "region": "REGION_HOENN"
+}
